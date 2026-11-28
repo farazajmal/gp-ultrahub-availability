@@ -407,11 +407,11 @@
           "date": "2026-11-29",
           "day_name": "Sunday",
           "date_label": "Sunday, Nov 29",
-          "start_time": "12:45 pm",
+          "start_time": "1:45 pm",
           "end_time": "3:45 pm",
-          "time_range": "12:45 pm - 3:45 pm",
-          "display": "12:45 pm - 3:45 pm",
-          "display_full": "Sunday, Nov 29: 12:45 pm - 3:45 pm"
+          "time_range": "1:45 pm - 3:45 pm",
+          "display": "1:45 pm - 3:45 pm",
+          "display_full": "Sunday, Nov 29: 1:45 pm - 3:45 pm"
         },
         {
           "date": "2026-11-30",
@@ -449,11 +449,11 @@
           "date": "2026-11-29",
           "day_name": "Sunday",
           "date_label": "Sunday, Nov 29",
-          "start_time": "12:45 pm",
+          "start_time": "1:45 pm",
           "end_time": "3:45 pm",
-          "time_range": "12:45 pm - 3:45 pm",
-          "display": "12:45 pm - 3:45 pm",
-          "display_full": "Sunday, Nov 29: 12:45 pm - 3:45 pm"
+          "time_range": "1:45 pm - 3:45 pm",
+          "display": "1:45 pm - 3:45 pm",
+          "display_full": "Sunday, Nov 29: 1:45 pm - 3:45 pm"
         },
         {
           "date": "2026-11-30",
@@ -487,7 +487,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Sunday, Nov 29 from 12:45 pm - 3:45 pm"
+      "availability": "Sunday, Nov 29 from 1:45 pm - 3:45 pm"
     },
     "Dr. Arif": {
       "doctor_id": 231388,
