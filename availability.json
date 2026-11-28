@@ -110,8 +110,8 @@
       "provider_type": "GP",
       "gender": "Male",
       "qualifications": [
-        "Dip Occ Med (RCPI)",
         "MBBS",
+        "Dip Occ Med (RCPI)",
         "MRCGP"
       ],
       "areas_of_interest": [
@@ -142,11 +142,11 @@
           "date": "2026-11-29",
           "day_name": "Sunday",
           "date_label": "Sunday, Nov 29",
-          "start_time": "12:45 pm",
+          "start_time": "1:00 pm",
           "end_time": "3:15 pm",
-          "time_range": "12:45 pm - 3:15 pm",
-          "display": "12:45 pm - 3:15 pm",
-          "display_full": "Sunday, Nov 29: 12:45 pm - 3:15 pm"
+          "time_range": "1:00 pm - 3:15 pm",
+          "display": "1:00 pm - 3:15 pm",
+          "display_full": "Sunday, Nov 29: 1:00 pm - 3:15 pm"
         },
         {
           "date": "2026-11-30",
@@ -194,11 +194,11 @@
           "date": "2026-11-29",
           "day_name": "Sunday",
           "date_label": "Sunday, Nov 29",
-          "start_time": "12:45 pm",
+          "start_time": "1:00 pm",
           "end_time": "3:15 pm",
-          "time_range": "12:45 pm - 3:15 pm",
-          "display": "12:45 pm - 3:15 pm",
-          "display_full": "Sunday, Nov 29: 12:45 pm - 3:15 pm"
+          "time_range": "1:00 pm - 3:15 pm",
+          "display": "1:00 pm - 3:15 pm",
+          "display_full": "Sunday, Nov 29: 1:00 pm - 3:15 pm"
         },
         {
           "date": "2026-11-30",
@@ -242,7 +242,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Sunday, Nov 29 from 12:45 pm - 3:15 pm"
+      "availability": "Sunday, Nov 29 from 1:00 pm - 3:15 pm"
     },
     "Practice Nurse": {
       "doctor_id": 198821,
@@ -272,10 +272,10 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MCPS",
-        "MCPS (Family Medicine)",
         "MBBS",
-        "MRCGP"
+        "MCPS",
+        "MRCGP",
+        "MCPS (Family Medicine)"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -365,11 +365,11 @@
       "provider_type": "GP",
       "gender": "Male",
       "qualifications": [
-        "DFM",
-        "General Practitioner",
+        "MCPS",
         "MBBS",
+        "General Practitioner",
         "MRCGP",
-        "MCPS"
+        "DFM"
       ],
       "areas_of_interest": [
         "Chronic disease management",
@@ -584,9 +584,9 @@
       "provider_type": "Physiotherapist",
       "gender": "Female",
       "qualifications": [
-        "MCPS (Family Medicine)",
         "MBBS",
-        "MRCGP"
+        "MRCGP",
+        "MCPS (Family Medicine)"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -1536,11 +1536,11 @@
           "date": "2026-11-30",
           "day_name": "Monday",
           "date_label": "Monday, Nov 30",
-          "start_time": "5:10 pm",
+          "start_time": "3:40 pm",
           "end_time": "6:40 pm",
-          "time_range": "5:10 pm - 6:40 pm",
-          "display": "5:10 pm - 6:40 pm",
-          "display_full": "Monday, Nov 30: 5:10 pm - 6:40 pm"
+          "time_range": "3:40 pm - 6:40 pm",
+          "display": "3:40 pm - 6:40 pm",
+          "display_full": "Monday, Nov 30: 3:40 pm - 6:40 pm"
         },
         {
           "date": "2026-12-01",
@@ -1578,11 +1578,11 @@
           "date": "2026-11-30",
           "day_name": "Monday",
           "date_label": "Monday, Nov 30",
-          "start_time": "5:10 pm",
+          "start_time": "3:40 pm",
           "end_time": "6:40 pm",
-          "time_range": "5:10 pm - 6:40 pm",
-          "display": "5:10 pm - 6:40 pm",
-          "display_full": "Monday, Nov 30: 5:10 pm - 6:40 pm"
+          "time_range": "3:40 pm - 6:40 pm",
+          "display": "3:40 pm - 6:40 pm",
+          "display_full": "Monday, Nov 30: 3:40 pm - 6:40 pm"
         },
         {
           "date": "2026-12-01",
@@ -1616,7 +1616,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Nov 30 from 5:10 pm - 6:40 pm"
+      "availability": "Monday, Nov 30 from 3:40 pm - 6:40 pm"
     },
     "Dr. Jahangir Khan": {
       "doctor_id": 228958,
