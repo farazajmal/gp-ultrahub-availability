@@ -296,11 +296,11 @@
           "date": "2026-12-02",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 02",
-          "start_time": "9:15 am",
+          "start_time": "11:15 am",
           "end_time": "3:00 pm",
-          "time_range": "9:15 am - 3:00 pm",
-          "display": "9:15 am - 3:00 pm",
-          "display_full": "Wednesday, Dec 02: 9:15 am - 3:00 pm"
+          "time_range": "11:15 am - 3:00 pm",
+          "display": "11:15 am - 3:00 pm",
+          "display_full": "Wednesday, Dec 02: 11:15 am - 3:00 pm"
         },
         {
           "date": "2026-12-03",
@@ -318,11 +318,11 @@
           "date": "2026-12-02",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 02",
-          "start_time": "9:15 am",
+          "start_time": "11:15 am",
           "end_time": "3:00 pm",
-          "time_range": "9:15 am - 3:00 pm",
-          "display": "9:15 am - 3:00 pm",
-          "display_full": "Wednesday, Dec 02: 9:15 am - 3:00 pm"
+          "time_range": "11:15 am - 3:00 pm",
+          "display": "11:15 am - 3:00 pm",
+          "display_full": "Wednesday, Dec 02: 11:15 am - 3:00 pm"
         },
         {
           "date": "2026-12-03",
@@ -336,7 +336,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 02 from 9:15 am - 3:00 pm"
+      "availability": "Wednesday, Dec 02 from 11:15 am - 3:00 pm"
     },
     "Dr. Nasim Ullah": {
       "doctor_id": 246027,
@@ -387,11 +387,11 @@
           "date": "2026-11-30",
           "day_name": "Monday",
           "date_label": "Monday, Nov 30",
-          "start_time": "11:30 am",
+          "start_time": "12:15 pm",
           "end_time": "6:45 pm",
-          "time_range": "11:30 am - 6:45 pm",
-          "display": "11:30 am - 6:45 pm",
-          "display_full": "Monday, Nov 30: 11:30 am - 6:45 pm"
+          "time_range": "12:15 pm - 6:45 pm",
+          "display": "12:15 pm - 6:45 pm",
+          "display_full": "Monday, Nov 30: 12:15 pm - 6:45 pm"
         },
         {
           "date": "2026-12-01",
@@ -419,11 +419,11 @@
           "date": "2026-11-30",
           "day_name": "Monday",
           "date_label": "Monday, Nov 30",
-          "start_time": "11:30 am",
+          "start_time": "12:15 pm",
           "end_time": "6:45 pm",
-          "time_range": "11:30 am - 6:45 pm",
-          "display": "11:30 am - 6:45 pm",
-          "display_full": "Monday, Nov 30: 11:30 am - 6:45 pm"
+          "time_range": "12:15 pm - 6:45 pm",
+          "display": "12:15 pm - 6:45 pm",
+          "display_full": "Monday, Nov 30: 12:15 pm - 6:45 pm"
         },
         {
           "date": "2026-12-01",
@@ -447,7 +447,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Nov 30 from 11:30 am - 6:45 pm"
+      "availability": "Monday, Nov 30 from 12:15 pm - 6:45 pm"
     },
     "Dr. Arif": {
       "doctor_id": 231388,
@@ -677,10 +677,10 @@
           "day_name": "Monday",
           "date_label": "Monday, Nov 30",
           "start_time": "8:45 am",
-          "end_time": "2:15 pm",
-          "time_range": "8:45 am - 2:15 pm",
-          "display": "8:45 am - 2:15 pm",
-          "display_full": "Monday, Nov 30: 8:45 am - 2:15 pm"
+          "end_time": "1:15 pm",
+          "time_range": "8:45 am - 1:15 pm",
+          "display": "8:45 am - 1:15 pm",
+          "display_full": "Monday, Nov 30: 8:45 am - 1:15 pm"
         },
         {
           "date": "2026-12-01",
@@ -709,10 +709,10 @@
           "day_name": "Monday",
           "date_label": "Monday, Nov 30",
           "start_time": "8:45 am",
-          "end_time": "2:15 pm",
-          "time_range": "8:45 am - 2:15 pm",
-          "display": "8:45 am - 2:15 pm",
-          "display_full": "Monday, Nov 30: 8:45 am - 2:15 pm"
+          "end_time": "1:15 pm",
+          "time_range": "8:45 am - 1:15 pm",
+          "display": "8:45 am - 1:15 pm",
+          "display_full": "Monday, Nov 30: 8:45 am - 1:15 pm"
         },
         {
           "date": "2026-12-01",
@@ -736,7 +736,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Nov 30 from 8:45 am - 2:15 pm"
+      "availability": "Monday, Nov 30 from 8:45 am - 1:15 pm"
     },
     "Dr. Aisha Asghar": {
       "doctor_id": 150207,
