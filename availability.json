@@ -139,16 +139,6 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-elsadig-hassan",
       "availability_patches": [
         {
-          "date": "2026-11-29",
-          "day_name": "Sunday",
-          "date_label": "Sunday, Nov 29",
-          "start_time": "1:00 pm",
-          "end_time": "3:15 pm",
-          "time_range": "1:00 pm - 3:15 pm",
-          "display": "1:00 pm - 3:15 pm",
-          "display_full": "Sunday, Nov 29: 1:00 pm - 3:15 pm"
-        },
-        {
           "date": "2026-11-30",
           "day_name": "Monday",
           "date_label": "Monday, Nov 30",
@@ -191,16 +181,6 @@
       ],
       "patches": [
         {
-          "date": "2026-11-29",
-          "day_name": "Sunday",
-          "date_label": "Sunday, Nov 29",
-          "start_time": "1:00 pm",
-          "end_time": "3:15 pm",
-          "time_range": "1:00 pm - 3:15 pm",
-          "display": "1:00 pm - 3:15 pm",
-          "display_full": "Sunday, Nov 29: 1:00 pm - 3:15 pm"
-        },
-        {
           "date": "2026-11-30",
           "day_name": "Monday",
           "date_label": "Monday, Nov 30",
@@ -242,7 +222,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Sunday, Nov 29 from 1:00 pm - 3:15 pm"
+      "availability": "Monday, Nov 30 from 9:00 am - 4:15 pm"
     },
     "Practice Nurse": {
       "doctor_id": 198821,
@@ -407,11 +387,11 @@
           "date": "2026-11-29",
           "day_name": "Sunday",
           "date_label": "Sunday, Nov 29",
-          "start_time": "2:15 pm",
+          "start_time": "2:30 pm",
           "end_time": "3:45 pm",
-          "time_range": "2:15 pm - 3:45 pm",
-          "display": "2:15 pm - 3:45 pm",
-          "display_full": "Sunday, Nov 29: 2:15 pm - 3:45 pm"
+          "time_range": "2:30 pm - 3:45 pm",
+          "display": "2:30 pm - 3:45 pm",
+          "display_full": "Sunday, Nov 29: 2:30 pm - 3:45 pm"
         },
         {
           "date": "2026-11-30",
@@ -449,11 +429,11 @@
           "date": "2026-11-29",
           "day_name": "Sunday",
           "date_label": "Sunday, Nov 29",
-          "start_time": "2:15 pm",
+          "start_time": "2:30 pm",
           "end_time": "3:45 pm",
-          "time_range": "2:15 pm - 3:45 pm",
-          "display": "2:15 pm - 3:45 pm",
-          "display_full": "Sunday, Nov 29: 2:15 pm - 3:45 pm"
+          "time_range": "2:30 pm - 3:45 pm",
+          "display": "2:30 pm - 3:45 pm",
+          "display_full": "Sunday, Nov 29: 2:30 pm - 3:45 pm"
         },
         {
           "date": "2026-11-30",
@@ -487,7 +467,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Sunday, Nov 29 from 2:15 pm - 3:45 pm"
+      "availability": "Sunday, Nov 29 from 2:30 pm - 3:45 pm"
     },
     "Dr. Arif": {
       "doctor_id": 231388,
