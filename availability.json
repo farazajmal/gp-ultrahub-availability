@@ -1130,11 +1130,11 @@
           "date": "2026-12-03",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 03",
-          "start_time": "9:45 am",
+          "start_time": "10:15 am",
           "end_time": "2:15 pm",
-          "time_range": "9:45 am - 2:15 pm",
-          "display": "9:45 am - 2:15 pm",
-          "display_full": "Thursday, Dec 03: 9:45 am - 2:15 pm"
+          "time_range": "10:15 am - 2:15 pm",
+          "display": "10:15 am - 2:15 pm",
+          "display_full": "Thursday, Dec 03: 10:15 am - 2:15 pm"
         }
       ],
       "patches": [
@@ -1142,15 +1142,15 @@
           "date": "2026-12-03",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 03",
-          "start_time": "9:45 am",
+          "start_time": "10:15 am",
           "end_time": "2:15 pm",
-          "time_range": "9:45 am - 2:15 pm",
-          "display": "9:45 am - 2:15 pm",
-          "display_full": "Thursday, Dec 03: 9:45 am - 2:15 pm"
+          "time_range": "10:15 am - 2:15 pm",
+          "display": "10:15 am - 2:15 pm",
+          "display_full": "Thursday, Dec 03: 10:15 am - 2:15 pm"
         }
       ],
       "scrape_status": "ok",
-      "availability": "Thursday, Dec 03 from 9:45 am - 2:15 pm"
+      "availability": "Thursday, Dec 03 from 10:15 am - 2:15 pm"
     },
     "Dr. Rezwan Alam": {
       "doctor_id": 239619,
@@ -1591,11 +1591,11 @@
           "date": "2026-11-30",
           "day_name": "Monday",
           "date_label": "Monday, Nov 30",
-          "start_time": "10:10 am",
+          "start_time": "11:10 am",
           "end_time": "4:00 pm",
-          "time_range": "10:10 am - 4:00 pm",
-          "display": "10:10 am - 4:00 pm",
-          "display_full": "Monday, Nov 30: 10:10 am - 4:00 pm"
+          "time_range": "11:10 am - 4:00 pm",
+          "display": "11:10 am - 4:00 pm",
+          "display_full": "Monday, Nov 30: 11:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-01",
@@ -1633,11 +1633,11 @@
           "date": "2026-11-30",
           "day_name": "Monday",
           "date_label": "Monday, Nov 30",
-          "start_time": "10:10 am",
+          "start_time": "11:10 am",
           "end_time": "4:00 pm",
-          "time_range": "10:10 am - 4:00 pm",
-          "display": "10:10 am - 4:00 pm",
-          "display_full": "Monday, Nov 30: 10:10 am - 4:00 pm"
+          "time_range": "11:10 am - 4:00 pm",
+          "display": "11:10 am - 4:00 pm",
+          "display_full": "Monday, Nov 30: 11:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-01",
@@ -1671,7 +1671,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Nov 30 from 10:10 am - 4:00 pm"
+      "availability": "Monday, Nov 30 from 11:10 am - 4:00 pm"
     },
     "Dr. Umair Siddiqui": {
       "doctor_id": 218037,
