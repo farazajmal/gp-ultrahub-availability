@@ -387,11 +387,11 @@
           "date": "2026-11-30",
           "day_name": "Monday",
           "date_label": "Monday, Nov 30",
-          "start_time": "12:15 pm",
+          "start_time": "12:30 pm",
           "end_time": "6:45 pm",
-          "time_range": "12:15 pm - 6:45 pm",
-          "display": "12:15 pm - 6:45 pm",
-          "display_full": "Monday, Nov 30: 12:15 pm - 6:45 pm"
+          "time_range": "12:30 pm - 6:45 pm",
+          "display": "12:30 pm - 6:45 pm",
+          "display_full": "Monday, Nov 30: 12:30 pm - 6:45 pm"
         },
         {
           "date": "2026-12-01",
@@ -419,11 +419,11 @@
           "date": "2026-11-30",
           "day_name": "Monday",
           "date_label": "Monday, Nov 30",
-          "start_time": "12:15 pm",
+          "start_time": "12:30 pm",
           "end_time": "6:45 pm",
-          "time_range": "12:15 pm - 6:45 pm",
-          "display": "12:15 pm - 6:45 pm",
-          "display_full": "Monday, Nov 30: 12:15 pm - 6:45 pm"
+          "time_range": "12:30 pm - 6:45 pm",
+          "display": "12:30 pm - 6:45 pm",
+          "display_full": "Monday, Nov 30: 12:30 pm - 6:45 pm"
         },
         {
           "date": "2026-12-01",
@@ -447,7 +447,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Nov 30 from 12:15 pm - 6:45 pm"
+      "availability": "Monday, Nov 30 from 12:30 pm - 6:45 pm"
     },
     "Dr. Arif": {
       "doctor_id": 231388,
@@ -1014,10 +1014,10 @@
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 02",
           "start_time": "10:15 am",
-          "end_time": "5:00 pm",
-          "time_range": "10:15 am - 5:00 pm",
-          "display": "10:15 am - 5:00 pm",
-          "display_full": "Wednesday, Dec 02: 10:15 am - 5:00 pm"
+          "end_time": "4:45 pm",
+          "time_range": "10:15 am - 4:45 pm",
+          "display": "10:15 am - 4:45 pm",
+          "display_full": "Wednesday, Dec 02: 10:15 am - 4:45 pm"
         },
         {
           "date": "2026-12-03",
@@ -1036,10 +1036,10 @@
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 02",
           "start_time": "10:15 am",
-          "end_time": "5:00 pm",
-          "time_range": "10:15 am - 5:00 pm",
-          "display": "10:15 am - 5:00 pm",
-          "display_full": "Wednesday, Dec 02: 10:15 am - 5:00 pm"
+          "end_time": "4:45 pm",
+          "time_range": "10:15 am - 4:45 pm",
+          "display": "10:15 am - 4:45 pm",
+          "display_full": "Wednesday, Dec 02: 10:15 am - 4:45 pm"
         },
         {
           "date": "2026-12-03",
@@ -1053,7 +1053,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 02 from 10:15 am - 5:00 pm"
+      "availability": "Wednesday, Dec 02 from 10:15 am - 4:45 pm"
     }
   },
   "Burnett Heads": {
@@ -1476,11 +1476,11 @@
           "date": "2026-11-30",
           "day_name": "Monday",
           "date_label": "Monday, Nov 30",
-          "start_time": "5:40 pm",
+          "start_time": "12:50 pm",
           "end_time": "6:40 pm",
-          "time_range": "5:40 pm - 6:40 pm",
-          "display": "5:40 pm - 6:40 pm",
-          "display_full": "Monday, Nov 30: 5:40 pm - 6:40 pm"
+          "time_range": "12:50 pm - 6:40 pm",
+          "display": "12:50 pm - 6:40 pm",
+          "display_full": "Monday, Nov 30: 12:50 pm - 6:40 pm"
         },
         {
           "date": "2026-12-01",
@@ -1518,11 +1518,11 @@
           "date": "2026-11-30",
           "day_name": "Monday",
           "date_label": "Monday, Nov 30",
-          "start_time": "5:40 pm",
+          "start_time": "12:50 pm",
           "end_time": "6:40 pm",
-          "time_range": "5:40 pm - 6:40 pm",
-          "display": "5:40 pm - 6:40 pm",
-          "display_full": "Monday, Nov 30: 5:40 pm - 6:40 pm"
+          "time_range": "12:50 pm - 6:40 pm",
+          "display": "12:50 pm - 6:40 pm",
+          "display_full": "Monday, Nov 30: 12:50 pm - 6:40 pm"
         },
         {
           "date": "2026-12-01",
@@ -1556,7 +1556,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Nov 30 from 5:40 pm - 6:40 pm"
+      "availability": "Monday, Nov 30 from 12:50 pm - 6:40 pm"
     },
     "Dr. Jahangir Khan": {
       "doctor_id": 228958,
@@ -1591,11 +1591,11 @@
           "date": "2026-11-30",
           "day_name": "Monday",
           "date_label": "Monday, Nov 30",
-          "start_time": "9:10 am",
+          "start_time": "10:10 am",
           "end_time": "4:00 pm",
-          "time_range": "9:10 am - 4:00 pm",
-          "display": "9:10 am - 4:00 pm",
-          "display_full": "Monday, Nov 30: 9:10 am - 4:00 pm"
+          "time_range": "10:10 am - 4:00 pm",
+          "display": "10:10 am - 4:00 pm",
+          "display_full": "Monday, Nov 30: 10:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-01",
@@ -1633,11 +1633,11 @@
           "date": "2026-11-30",
           "day_name": "Monday",
           "date_label": "Monday, Nov 30",
-          "start_time": "9:10 am",
+          "start_time": "10:10 am",
           "end_time": "4:00 pm",
-          "time_range": "9:10 am - 4:00 pm",
-          "display": "9:10 am - 4:00 pm",
-          "display_full": "Monday, Nov 30: 9:10 am - 4:00 pm"
+          "time_range": "10:10 am - 4:00 pm",
+          "display": "10:10 am - 4:00 pm",
+          "display_full": "Monday, Nov 30: 10:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-01",
@@ -1671,7 +1671,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Nov 30 from 9:10 am - 4:00 pm"
+      "availability": "Monday, Nov 30 from 10:10 am - 4:00 pm"
     },
     "Dr. Umair Siddiqui": {
       "doctor_id": 218037,
