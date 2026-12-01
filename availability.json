@@ -281,6 +281,16 @@
           "time_range": "1:30 pm - 4:00 pm",
           "display": "1:30 pm - 4:00 pm",
           "display_full": "Friday, Dec 04: 1:30 pm - 4:00 pm"
+        },
+        {
+          "date": "2026-12-06",
+          "day_name": "Sunday",
+          "date_label": "Sunday, Dec 06",
+          "start_time": "10:00 am",
+          "end_time": "3:30 pm",
+          "time_range": "10:00 am - 3:30 pm",
+          "display": "10:00 am - 3:30 pm",
+          "display_full": "Sunday, Dec 06: 10:00 am - 3:30 pm"
         }
       ],
       "patches": [
@@ -293,6 +303,16 @@
           "time_range": "1:30 pm - 4:00 pm",
           "display": "1:30 pm - 4:00 pm",
           "display_full": "Friday, Dec 04: 1:30 pm - 4:00 pm"
+        },
+        {
+          "date": "2026-12-06",
+          "day_name": "Sunday",
+          "date_label": "Sunday, Dec 06",
+          "start_time": "10:00 am",
+          "end_time": "3:30 pm",
+          "time_range": "10:00 am - 3:30 pm",
+          "display": "10:00 am - 3:30 pm",
+          "display_full": "Sunday, Dec 06: 10:00 am - 3:30 pm"
         }
       ],
       "scrape_status": "ok",
@@ -443,10 +463,32 @@
       ],
       "profile_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-arif-1",
       "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-arif-1",
-      "availability_patches": [],
-      "patches": [],
-      "scrape_status": "no_availability",
-      "availability": "Call clinic to book"
+      "availability_patches": [
+        {
+          "date": "2026-12-06",
+          "day_name": "Sunday",
+          "date_label": "Sunday, Dec 06",
+          "start_time": "10:30 am",
+          "end_time": "3:45 pm",
+          "time_range": "10:30 am - 3:45 pm",
+          "display": "10:30 am - 3:45 pm",
+          "display_full": "Sunday, Dec 06: 10:30 am - 3:45 pm"
+        }
+      ],
+      "patches": [
+        {
+          "date": "2026-12-06",
+          "day_name": "Sunday",
+          "date_label": "Sunday, Dec 06",
+          "start_time": "10:30 am",
+          "end_time": "3:45 pm",
+          "time_range": "10:30 am - 3:45 pm",
+          "display": "10:30 am - 3:45 pm",
+          "display_full": "Sunday, Dec 06: 10:30 am - 3:45 pm"
+        }
+      ],
+      "scrape_status": "ok",
+      "availability": "Sunday, Dec 06 from 10:30 am - 3:45 pm"
     },
     "Dr. Bushra Khan": {
       "doctor_id": 195622,
@@ -1469,11 +1511,11 @@
           "date": "2026-12-02",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 02",
-          "start_time": "11:10 am",
+          "start_time": "12:10 pm",
           "end_time": "4:00 pm",
-          "time_range": "11:10 am - 4:00 pm",
-          "display": "11:10 am - 4:00 pm",
-          "display_full": "Wednesday, Dec 02: 11:10 am - 4:00 pm"
+          "time_range": "12:10 pm - 4:00 pm",
+          "display": "12:10 pm - 4:00 pm",
+          "display_full": "Wednesday, Dec 02: 12:10 pm - 4:00 pm"
         },
         {
           "date": "2026-12-03",
@@ -1501,11 +1543,11 @@
           "date": "2026-12-02",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 02",
-          "start_time": "11:10 am",
+          "start_time": "12:10 pm",
           "end_time": "4:00 pm",
-          "time_range": "11:10 am - 4:00 pm",
-          "display": "11:10 am - 4:00 pm",
-          "display_full": "Wednesday, Dec 02: 11:10 am - 4:00 pm"
+          "time_range": "12:10 pm - 4:00 pm",
+          "display": "12:10 pm - 4:00 pm",
+          "display_full": "Wednesday, Dec 02: 12:10 pm - 4:00 pm"
         },
         {
           "date": "2026-12-03",
@@ -1529,7 +1571,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 02 from 11:10 am - 4:00 pm"
+      "availability": "Wednesday, Dec 02 from 12:10 pm - 4:00 pm"
     },
     "Dr. Umair Siddiqui": {
       "doctor_id": 218037,
