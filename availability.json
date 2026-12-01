@@ -45,11 +45,11 @@
           "date": "2026-12-02",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 02",
-          "start_time": "12:45 pm",
+          "start_time": "1:15 pm",
           "end_time": "4:15 pm",
-          "time_range": "12:45 pm - 4:15 pm",
-          "display": "12:45 pm - 4:15 pm",
-          "display_full": "Wednesday, Dec 02: 12:45 pm - 4:15 pm"
+          "time_range": "1:15 pm - 4:15 pm",
+          "display": "1:15 pm - 4:15 pm",
+          "display_full": "Wednesday, Dec 02: 1:15 pm - 4:15 pm"
         }
       ],
       "patches": [
@@ -57,15 +57,15 @@
           "date": "2026-12-02",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 02",
-          "start_time": "12:45 pm",
+          "start_time": "1:15 pm",
           "end_time": "4:15 pm",
-          "time_range": "12:45 pm - 4:15 pm",
-          "display": "12:45 pm - 4:15 pm",
-          "display_full": "Wednesday, Dec 02: 12:45 pm - 4:15 pm"
+          "time_range": "1:15 pm - 4:15 pm",
+          "display": "1:15 pm - 4:15 pm",
+          "display_full": "Wednesday, Dec 02: 1:15 pm - 4:15 pm"
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 02 from 12:45 pm - 4:15 pm"
+      "availability": "Wednesday, Dec 02 from 1:15 pm - 4:15 pm"
     },
     "Saiqa Syeda": {
       "doctor_id": 194582,
@@ -357,11 +357,11 @@
           "date": "2026-12-04",
           "day_name": "Friday",
           "date_label": "Friday, Dec 04",
-          "start_time": "11:30 am",
+          "start_time": "11:45 am",
           "end_time": "6:45 pm",
-          "time_range": "11:30 am - 6:45 pm",
-          "display": "11:30 am - 6:45 pm",
-          "display_full": "Friday, Dec 04: 11:30 am - 6:45 pm"
+          "time_range": "11:45 am - 6:45 pm",
+          "display": "11:45 am - 6:45 pm",
+          "display_full": "Friday, Dec 04: 11:45 am - 6:45 pm"
         },
         {
           "date": "2026-12-05",
@@ -389,11 +389,11 @@
           "date": "2026-12-04",
           "day_name": "Friday",
           "date_label": "Friday, Dec 04",
-          "start_time": "11:30 am",
+          "start_time": "11:45 am",
           "end_time": "6:45 pm",
-          "time_range": "11:30 am - 6:45 pm",
-          "display": "11:30 am - 6:45 pm",
-          "display_full": "Friday, Dec 04: 11:30 am - 6:45 pm"
+          "time_range": "11:45 am - 6:45 pm",
+          "display": "11:45 am - 6:45 pm",
+          "display_full": "Friday, Dec 04: 11:45 am - 6:45 pm"
         },
         {
           "date": "2026-12-05",
@@ -646,11 +646,11 @@
           "date": "2026-12-04",
           "day_name": "Friday",
           "date_label": "Friday, Dec 04",
-          "start_time": "9:15 am",
+          "start_time": "9:30 am",
           "end_time": "12:45 pm",
-          "time_range": "9:15 am - 12:45 pm",
-          "display": "9:15 am - 12:45 pm",
-          "display_full": "Friday, Dec 04: 9:15 am - 12:45 pm"
+          "time_range": "9:30 am - 12:45 pm",
+          "display": "9:30 am - 12:45 pm",
+          "display_full": "Friday, Dec 04: 9:30 am - 12:45 pm"
         }
       ],
       "patches": [
@@ -668,11 +668,11 @@
           "date": "2026-12-04",
           "day_name": "Friday",
           "date_label": "Friday, Dec 04",
-          "start_time": "9:15 am",
+          "start_time": "9:30 am",
           "end_time": "12:45 pm",
-          "time_range": "9:15 am - 12:45 pm",
-          "display": "9:15 am - 12:45 pm",
-          "display_full": "Friday, Dec 04: 9:15 am - 12:45 pm"
+          "time_range": "9:30 am - 12:45 pm",
+          "display": "9:30 am - 12:45 pm",
+          "display_full": "Friday, Dec 04: 9:30 am - 12:45 pm"
         }
       ],
       "scrape_status": "ok",
@@ -1447,11 +1447,11 @@
           "date": "2026-12-02",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 02",
-          "start_time": "9:10 am",
+          "start_time": "10:10 am",
           "end_time": "4:00 pm",
-          "time_range": "9:10 am - 4:00 pm",
-          "display": "9:10 am - 4:00 pm",
-          "display_full": "Wednesday, Dec 02: 9:10 am - 4:00 pm"
+          "time_range": "10:10 am - 4:00 pm",
+          "display": "10:10 am - 4:00 pm",
+          "display_full": "Wednesday, Dec 02: 10:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-03",
@@ -1479,11 +1479,11 @@
           "date": "2026-12-02",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 02",
-          "start_time": "9:10 am",
+          "start_time": "10:10 am",
           "end_time": "4:00 pm",
-          "time_range": "9:10 am - 4:00 pm",
-          "display": "9:10 am - 4:00 pm",
-          "display_full": "Wednesday, Dec 02: 9:10 am - 4:00 pm"
+          "time_range": "10:10 am - 4:00 pm",
+          "display": "10:10 am - 4:00 pm",
+          "display_full": "Wednesday, Dec 02: 10:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-03",
@@ -1507,7 +1507,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 02 from 9:10 am - 4:00 pm"
+      "availability": "Wednesday, Dec 02 from 10:10 am - 4:00 pm"
     },
     "Dr. Umair Siddiqui": {
       "doctor_id": 218037,
