@@ -45,11 +45,11 @@
           "date": "2026-12-02",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 02",
-          "start_time": "12:00 pm",
+          "start_time": "12:45 pm",
           "end_time": "4:15 pm",
-          "time_range": "12:00 pm - 4:15 pm",
-          "display": "12:00 pm - 4:15 pm",
-          "display_full": "Wednesday, Dec 02: 12:00 pm - 4:15 pm"
+          "time_range": "12:45 pm - 4:15 pm",
+          "display": "12:45 pm - 4:15 pm",
+          "display_full": "Wednesday, Dec 02: 12:45 pm - 4:15 pm"
         }
       ],
       "patches": [
@@ -57,15 +57,15 @@
           "date": "2026-12-02",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 02",
-          "start_time": "12:00 pm",
+          "start_time": "12:45 pm",
           "end_time": "4:15 pm",
-          "time_range": "12:00 pm - 4:15 pm",
-          "display": "12:00 pm - 4:15 pm",
-          "display_full": "Wednesday, Dec 02: 12:00 pm - 4:15 pm"
+          "time_range": "12:45 pm - 4:15 pm",
+          "display": "12:45 pm - 4:15 pm",
+          "display_full": "Wednesday, Dec 02: 12:45 pm - 4:15 pm"
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 02 from 12:00 pm - 4:15 pm"
+      "availability": "Wednesday, Dec 02 from 12:45 pm - 4:15 pm"
     },
     "Saiqa Syeda": {
       "doctor_id": 194582,
@@ -110,9 +110,9 @@
       "provider_type": "GP",
       "gender": "Male",
       "qualifications": [
-        "Dip Occ Med (RCPI)",
+        "MBBS",
         "MRCGP",
-        "MBBS"
+        "Dip Occ Med (RCPI)"
       ],
       "areas_of_interest": [
         "Family Medicine",
@@ -232,10 +232,10 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MCPS",
-        "MCPS (Family Medicine)",
+        "MBBS",
         "MRCGP",
-        "MBBS"
+        "MCPS (Family Medicine)",
+        "MCPS"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -273,50 +273,30 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-mehwish-javaid",
       "availability_patches": [
         {
-          "date": "2026-12-03",
-          "day_name": "Thursday",
-          "date_label": "Thursday, Dec 03",
-          "start_time": "5:30 pm",
-          "end_time": "5:30 pm",
-          "time_range": "5:30 pm",
-          "display": "5:30 pm",
-          "display_full": "Thursday, Dec 03: 5:30 pm"
-        },
-        {
           "date": "2026-12-04",
           "day_name": "Friday",
           "date_label": "Friday, Dec 04",
-          "start_time": "12:15 pm",
+          "start_time": "1:30 pm",
           "end_time": "4:00 pm",
-          "time_range": "12:15 pm - 4:00 pm",
-          "display": "12:15 pm - 4:00 pm",
-          "display_full": "Friday, Dec 04: 12:15 pm - 4:00 pm"
+          "time_range": "1:30 pm - 4:00 pm",
+          "display": "1:30 pm - 4:00 pm",
+          "display_full": "Friday, Dec 04: 1:30 pm - 4:00 pm"
         }
       ],
       "patches": [
         {
-          "date": "2026-12-03",
-          "day_name": "Thursday",
-          "date_label": "Thursday, Dec 03",
-          "start_time": "5:30 pm",
-          "end_time": "5:30 pm",
-          "time_range": "5:30 pm",
-          "display": "5:30 pm",
-          "display_full": "Thursday, Dec 03: 5:30 pm"
-        },
-        {
           "date": "2026-12-04",
           "day_name": "Friday",
           "date_label": "Friday, Dec 04",
-          "start_time": "12:15 pm",
+          "start_time": "1:30 pm",
           "end_time": "4:00 pm",
-          "time_range": "12:15 pm - 4:00 pm",
-          "display": "12:15 pm - 4:00 pm",
-          "display_full": "Friday, Dec 04: 12:15 pm - 4:00 pm"
+          "time_range": "1:30 pm - 4:00 pm",
+          "display": "1:30 pm - 4:00 pm",
+          "display_full": "Friday, Dec 04: 1:30 pm - 4:00 pm"
         }
       ],
       "scrape_status": "ok",
-      "availability": "Thursday, Dec 03 from 5:30 pm"
+      "availability": "Friday, Dec 04 from 1:30 pm - 4:00 pm"
     },
     "Dr. Nasim Ullah": {
       "doctor_id": 246027,
@@ -325,9 +305,9 @@
       "provider_type": "GP",
       "gender": "Male",
       "qualifications": [
-        "General Practitioner",
         "DFM",
         "MBBS",
+        "General Practitioner",
         "MCPS",
         "MRCGP"
       ],
@@ -367,11 +347,11 @@
           "date": "2026-12-02",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 02",
-          "start_time": "12:45 pm",
-          "end_time": "6:45 pm",
-          "time_range": "12:45 pm - 6:45 pm",
-          "display": "12:45 pm - 6:45 pm",
-          "display_full": "Wednesday, Dec 02: 12:45 pm - 6:45 pm"
+          "start_time": "12:15 pm",
+          "end_time": "6:30 pm",
+          "time_range": "12:15 pm - 6:30 pm",
+          "display": "12:15 pm - 6:30 pm",
+          "display_full": "Wednesday, Dec 02: 12:15 pm - 6:30 pm"
         },
         {
           "date": "2026-12-04",
@@ -387,11 +367,11 @@
           "date": "2026-12-05",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 05",
-          "start_time": "10:15 am",
+          "start_time": "10:30 am",
           "end_time": "3:45 pm",
-          "time_range": "10:15 am - 3:45 pm",
-          "display": "10:15 am - 3:45 pm",
-          "display_full": "Saturday, Dec 05: 10:15 am - 3:45 pm"
+          "time_range": "10:30 am - 3:45 pm",
+          "display": "10:30 am - 3:45 pm",
+          "display_full": "Saturday, Dec 05: 10:30 am - 3:45 pm"
         }
       ],
       "patches": [
@@ -399,11 +379,11 @@
           "date": "2026-12-02",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 02",
-          "start_time": "12:45 pm",
-          "end_time": "6:45 pm",
-          "time_range": "12:45 pm - 6:45 pm",
-          "display": "12:45 pm - 6:45 pm",
-          "display_full": "Wednesday, Dec 02: 12:45 pm - 6:45 pm"
+          "start_time": "12:15 pm",
+          "end_time": "6:30 pm",
+          "time_range": "12:15 pm - 6:30 pm",
+          "display": "12:15 pm - 6:30 pm",
+          "display_full": "Wednesday, Dec 02: 12:15 pm - 6:30 pm"
         },
         {
           "date": "2026-12-04",
@@ -419,15 +399,15 @@
           "date": "2026-12-05",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 05",
-          "start_time": "10:15 am",
+          "start_time": "10:30 am",
           "end_time": "3:45 pm",
-          "time_range": "10:15 am - 3:45 pm",
-          "display": "10:15 am - 3:45 pm",
-          "display_full": "Saturday, Dec 05: 10:15 am - 3:45 pm"
+          "time_range": "10:30 am - 3:45 pm",
+          "display": "10:30 am - 3:45 pm",
+          "display_full": "Saturday, Dec 05: 10:30 am - 3:45 pm"
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 02 from 12:45 pm - 6:45 pm"
+      "availability": "Wednesday, Dec 02 from 12:15 pm - 6:30 pm"
     },
     "Dr. Arif": {
       "doctor_id": 231388,
@@ -524,9 +504,9 @@
       "provider_type": "Physiotherapist",
       "gender": "Female",
       "qualifications": [
-        "MCPS (Family Medicine)",
+        "MBBS",
         "MRCGP",
-        "MBBS"
+        "MCPS (Family Medicine)"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -744,32 +724,10 @@
       ],
       "profile_url": "https://www.hotdoc.com.au/medical-centres/calliope-QLD-4680/outback-gp/doctors/dr-aisha-asghar-1",
       "booking_url": "https://www.hotdoc.com.au/medical-centres/calliope-QLD-4680/outback-gp/doctors/dr-aisha-asghar-1",
-      "availability_patches": [
-        {
-          "date": "2026-12-02",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 02",
-          "start_time": "3:15 pm",
-          "end_time": "3:15 pm",
-          "time_range": "3:15 pm",
-          "display": "3:15 pm",
-          "display_full": "Wednesday, Dec 02: 3:15 pm"
-        }
-      ],
-      "patches": [
-        {
-          "date": "2026-12-02",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 02",
-          "start_time": "3:15 pm",
-          "end_time": "3:15 pm",
-          "time_range": "3:15 pm",
-          "display": "3:15 pm",
-          "display_full": "Wednesday, Dec 02: 3:15 pm"
-        }
-      ],
-      "scrape_status": "ok",
-      "availability": "Wednesday, Dec 02 from 3:15 pm"
+      "availability_patches": [],
+      "patches": [],
+      "scrape_status": "no_availability",
+      "availability": "Call clinic to book"
     },
     "Dr. Arif": {
       "doctor_id": 232607,
@@ -914,8 +872,8 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MRCGP",
-        "MBBS"
+        "MBBS",
+        "MRCGP"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -1159,11 +1117,11 @@
           "date": "2026-12-02",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 02",
-          "start_time": "3:30 pm",
+          "start_time": "4:00 pm",
           "end_time": "4:15 pm",
-          "time_range": "3:30 pm - 4:15 pm",
-          "display": "3:30 pm - 4:15 pm",
-          "display_full": "Wednesday, Dec 02: 3:30 pm - 4:15 pm"
+          "time_range": "4:00 pm - 4:15 pm",
+          "display": "4:00 pm - 4:15 pm",
+          "display_full": "Wednesday, Dec 02: 4:00 pm - 4:15 pm"
         },
         {
           "date": "2026-12-03",
@@ -1191,11 +1149,11 @@
           "date": "2026-12-02",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 02",
-          "start_time": "3:30 pm",
+          "start_time": "4:00 pm",
           "end_time": "4:15 pm",
-          "time_range": "3:30 pm - 4:15 pm",
-          "display": "3:30 pm - 4:15 pm",
-          "display_full": "Wednesday, Dec 02: 3:30 pm - 4:15 pm"
+          "time_range": "4:00 pm - 4:15 pm",
+          "display": "4:00 pm - 4:15 pm",
+          "display_full": "Wednesday, Dec 02: 4:00 pm - 4:15 pm"
         },
         {
           "date": "2026-12-03",
@@ -1219,7 +1177,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 02 from 3:30 pm - 4:15 pm"
+      "availability": "Wednesday, Dec 02 from 4:00 pm - 4:15 pm"
     }
   },
   "Toowoomba": {
@@ -1370,9 +1328,9 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
+        "MBBS",
         "MRCPG",
-        "MRCGP",
-        "MBBS"
+        "MRCGP"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -1411,16 +1369,6 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/kearneys-spring-QLD-4350/gp-ultra-hub-toowoomba-plaza/doctors/dr-aasma-sheraz",
       "availability_patches": [
         {
-          "date": "2026-12-01",
-          "day_name": "Tuesday",
-          "date_label": "Tuesday, Dec 01",
-          "start_time": "6:00 pm",
-          "end_time": "6:30 pm",
-          "time_range": "6:00 pm - 6:30 pm",
-          "display": "6:00 pm - 6:30 pm",
-          "display_full": "Tuesday, Dec 01: 6:00 pm - 6:30 pm"
-        },
-        {
           "date": "2026-12-02",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 02",
@@ -1453,16 +1401,6 @@
       ],
       "patches": [
         {
-          "date": "2026-12-01",
-          "day_name": "Tuesday",
-          "date_label": "Tuesday, Dec 01",
-          "start_time": "6:00 pm",
-          "end_time": "6:30 pm",
-          "time_range": "6:00 pm - 6:30 pm",
-          "display": "6:00 pm - 6:30 pm",
-          "display_full": "Tuesday, Dec 01: 6:00 pm - 6:30 pm"
-        },
-        {
           "date": "2026-12-02",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 02",
@@ -1494,7 +1432,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Tuesday, Dec 01 from 6:00 pm - 6:30 pm"
+      "availability": "Wednesday, Dec 02 from 12:50 pm - 6:40 pm"
     },
     "Dr. Jahangir Khan": {
       "doctor_id": 228958,
