@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-11-30 07:00:56 PM",
+    "last_updated": "2026-12-01 06:16:03 AM",
     "total_clinics": 4,
     "clinics": {
         "Gladstone": [
@@ -135,10 +135,10 @@
                 "provider_type": "GP",
                 "gender": "Female",
                 "qualifications": [
-                    "MCPS",
                     "MCPS (Family Medicine)",
                     "MRCGP",
-                    "MBBS"
+                    "MBBS",
+                    "MCPS"
                 ],
                 "areas_of_interest": [
                     "Women’s health",
@@ -183,10 +183,10 @@
                 "gender": "Male",
                 "qualifications": [
                     "General Practitioner",
-                    "DFM",
-                    "MBBS",
                     "MCPS",
-                    "MRCGP"
+                    "MRCGP",
+                    "MBBS",
+                    "DFM"
                 ],
                 "areas_of_interest": [
                     "Chronic disease management",
@@ -307,8 +307,8 @@
                 "provider_type": "Physiotherapist",
                 "gender": "Female",
                 "qualifications": [
-                    "MCPS (Family Medicine)",
                     "MRCGP",
+                    "MCPS (Family Medicine)",
                     "MBBS"
                 ],
                 "areas_of_interest": [
@@ -789,9 +789,9 @@
                 "provider_type": "GP",
                 "gender": "Female",
                 "qualifications": [
-                    "MRCPG",
                     "MRCGP",
-                    "MBBS"
+                    "MBBS",
+                    "MRCPG"
                 ],
                 "areas_of_interest": [
                     "Women’s health",
