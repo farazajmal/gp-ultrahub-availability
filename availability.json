@@ -46,10 +46,10 @@
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 02",
           "start_time": "12:45 pm",
-          "end_time": "4:15 pm",
-          "time_range": "12:45 pm - 4:15 pm",
-          "display": "12:45 pm - 4:15 pm",
-          "display_full": "Wednesday, Dec 02: 12:45 pm - 4:15 pm"
+          "end_time": "2:00 pm",
+          "time_range": "12:45 pm - 2:00 pm",
+          "display": "12:45 pm - 2:00 pm",
+          "display_full": "Wednesday, Dec 02: 12:45 pm - 2:00 pm"
         }
       ],
       "patches": [
@@ -58,14 +58,14 @@
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 02",
           "start_time": "12:45 pm",
-          "end_time": "4:15 pm",
-          "time_range": "12:45 pm - 4:15 pm",
-          "display": "12:45 pm - 4:15 pm",
-          "display_full": "Wednesday, Dec 02: 12:45 pm - 4:15 pm"
+          "end_time": "2:00 pm",
+          "time_range": "12:45 pm - 2:00 pm",
+          "display": "12:45 pm - 2:00 pm",
+          "display_full": "Wednesday, Dec 02: 12:45 pm - 2:00 pm"
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 02 from 12:45 pm - 4:15 pm"
+      "availability": "Wednesday, Dec 02 from 12:45 pm - 2:00 pm"
     },
     "Saiqa Syeda": {
       "doctor_id": 194582,
@@ -110,9 +110,9 @@
       "provider_type": "GP",
       "gender": "Male",
       "qualifications": [
-        "MBBS",
         "MRCGP",
-        "Dip Occ Med (RCPI)"
+        "Dip Occ Med (RCPI)",
+        "MBBS"
       ],
       "areas_of_interest": [
         "Family Medicine",
@@ -212,10 +212,10 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MBBS",
         "MRCGP",
-        "MCPS (Family Medicine)",
-        "MCPS"
+        "MCPS",
+        "MBBS",
+        "MCPS (Family Medicine)"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -305,8 +305,8 @@
       "provider_type": "GP",
       "gender": "Male",
       "qualifications": [
-        "DFM",
         "MBBS",
+        "DFM",
         "General Practitioner",
         "MCPS",
         "MRCGP"
@@ -526,8 +526,8 @@
       "provider_type": "Physiotherapist",
       "gender": "Female",
       "qualifications": [
-        "MBBS",
         "MRCGP",
+        "MBBS",
         "MCPS (Family Medicine)"
       ],
       "areas_of_interest": [
@@ -874,8 +874,8 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MBBS",
-        "MRCGP"
+        "MRCGP",
+        "MBBS"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -1241,11 +1241,11 @@
           "date": "2026-12-02",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 02",
-          "start_time": "9:40 am",
+          "start_time": "10:10 am",
           "end_time": "3:30 pm",
-          "time_range": "9:40 am - 3:30 pm",
-          "display": "9:40 am - 3:30 pm",
-          "display_full": "Wednesday, Dec 02: 9:40 am - 3:30 pm"
+          "time_range": "10:10 am - 3:30 pm",
+          "display": "10:10 am - 3:30 pm",
+          "display_full": "Wednesday, Dec 02: 10:10 am - 3:30 pm"
         },
         {
           "date": "2026-12-03",
@@ -1273,11 +1273,11 @@
           "date": "2026-12-02",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 02",
-          "start_time": "9:40 am",
+          "start_time": "10:10 am",
           "end_time": "3:30 pm",
-          "time_range": "9:40 am - 3:30 pm",
-          "display": "9:40 am - 3:30 pm",
-          "display_full": "Wednesday, Dec 02: 9:40 am - 3:30 pm"
+          "time_range": "10:10 am - 3:30 pm",
+          "display": "10:10 am - 3:30 pm",
+          "display_full": "Wednesday, Dec 02: 10:10 am - 3:30 pm"
         },
         {
           "date": "2026-12-03",
@@ -1301,7 +1301,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 02 from 9:40 am - 3:30 pm"
+      "availability": "Wednesday, Dec 02 from 10:10 am - 3:30 pm"
     },
     "Dr. Aasma Sheraz": {
       "doctor_id": 242874,
@@ -1310,9 +1310,9 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MBBS",
+        "MRCGP",
         "MRCPG",
-        "MRCGP"
+        "MBBS"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
