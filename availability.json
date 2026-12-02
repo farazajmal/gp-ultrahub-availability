@@ -337,10 +337,72 @@
       ],
       "profile_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-elsadig-hassan",
       "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-elsadig-hassan",
-      "availability_patches": [],
-      "patches": [],
-      "scrape_status": "no_availability",
-      "availability": "Call clinic to book"
+      "availability_patches": [
+        {
+          "date": "2026-12-03",
+          "day_name": "Thursday",
+          "date_label": "Thursday, Dec 03",
+          "start_time": "3:30 pm",
+          "end_time": "3:30 pm",
+          "time_range": "3:30 pm",
+          "display": "3:30 pm",
+          "display_full": "Thursday, Dec 03: 3:30 pm"
+        },
+        {
+          "date": "2026-12-04",
+          "day_name": "Friday",
+          "date_label": "Friday, Dec 04",
+          "start_time": "11:30 am",
+          "end_time": "2:30 pm",
+          "time_range": "11:30 am - 2:30 pm",
+          "display": "11:30 am - 2:30 pm",
+          "display_full": "Friday, Dec 04: 11:30 am - 2:30 pm"
+        },
+        {
+          "date": "2026-12-07",
+          "day_name": "Monday",
+          "date_label": "Monday, Dec 07",
+          "start_time": "7:30 am",
+          "end_time": "2:45 pm",
+          "time_range": "7:30 am - 2:45 pm",
+          "display": "7:30 am - 2:45 pm",
+          "display_full": "Monday, Dec 07: 7:30 am - 2:45 pm"
+        }
+      ],
+      "patches": [
+        {
+          "date": "2026-12-03",
+          "day_name": "Thursday",
+          "date_label": "Thursday, Dec 03",
+          "start_time": "3:30 pm",
+          "end_time": "3:30 pm",
+          "time_range": "3:30 pm",
+          "display": "3:30 pm",
+          "display_full": "Thursday, Dec 03: 3:30 pm"
+        },
+        {
+          "date": "2026-12-04",
+          "day_name": "Friday",
+          "date_label": "Friday, Dec 04",
+          "start_time": "11:30 am",
+          "end_time": "2:30 pm",
+          "time_range": "11:30 am - 2:30 pm",
+          "display": "11:30 am - 2:30 pm",
+          "display_full": "Friday, Dec 04: 11:30 am - 2:30 pm"
+        },
+        {
+          "date": "2026-12-07",
+          "day_name": "Monday",
+          "date_label": "Monday, Dec 07",
+          "start_time": "7:30 am",
+          "end_time": "2:45 pm",
+          "time_range": "7:30 am - 2:45 pm",
+          "display": "7:30 am - 2:45 pm",
+          "display_full": "Monday, Dec 07: 7:30 am - 2:45 pm"
+        }
+      ],
+      "scrape_status": "ok",
+      "availability": "Thursday, Dec 03 from 3:30 pm"
     },
     "Practice Nurse": {
       "doctor_id": 198821,
@@ -1687,11 +1749,11 @@
           "date": "2026-12-03",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 03",
-          "start_time": "2:10 pm",
+          "start_time": "3:10 pm",
           "end_time": "4:00 pm",
-          "time_range": "2:10 pm - 4:00 pm",
-          "display": "2:10 pm - 4:00 pm",
-          "display_full": "Thursday, Dec 03: 2:10 pm - 4:00 pm"
+          "time_range": "3:10 pm - 4:00 pm",
+          "display": "3:10 pm - 4:00 pm",
+          "display_full": "Thursday, Dec 03: 3:10 pm - 4:00 pm"
         },
         {
           "date": "2026-12-04",
@@ -1719,11 +1781,11 @@
           "date": "2026-12-03",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 03",
-          "start_time": "2:10 pm",
+          "start_time": "3:10 pm",
           "end_time": "4:00 pm",
-          "time_range": "2:10 pm - 4:00 pm",
-          "display": "2:10 pm - 4:00 pm",
-          "display_full": "Thursday, Dec 03: 2:10 pm - 4:00 pm"
+          "time_range": "3:10 pm - 4:00 pm",
+          "display": "3:10 pm - 4:00 pm",
+          "display_full": "Thursday, Dec 03: 3:10 pm - 4:00 pm"
         },
         {
           "date": "2026-12-04",
@@ -1747,7 +1809,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Thursday, Dec 03 from 2:10 pm - 4:00 pm"
+      "availability": "Thursday, Dec 03 from 3:10 pm - 4:00 pm"
     },
     "Dr. Umair Siddiqui": {
       "doctor_id": 218037,
