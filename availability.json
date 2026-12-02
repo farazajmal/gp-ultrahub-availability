@@ -633,16 +633,6 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/calliope-QLD-4680/outback-gp/doctors/dr-arooj-fatima-1",
       "availability_patches": [
         {
-          "date": "2026-12-03",
-          "day_name": "Thursday",
-          "date_label": "Thursday, Dec 03",
-          "start_time": "12:45 pm",
-          "end_time": "12:45 pm",
-          "time_range": "12:45 pm",
-          "display": "12:45 pm",
-          "display_full": "Thursday, Dec 03: 12:45 pm"
-        },
-        {
           "date": "2026-12-04",
           "day_name": "Friday",
           "date_label": "Friday, Dec 04",
@@ -655,16 +645,6 @@
       ],
       "patches": [
         {
-          "date": "2026-12-03",
-          "day_name": "Thursday",
-          "date_label": "Thursday, Dec 03",
-          "start_time": "12:45 pm",
-          "end_time": "12:45 pm",
-          "time_range": "12:45 pm",
-          "display": "12:45 pm",
-          "display_full": "Thursday, Dec 03: 12:45 pm"
-        },
-        {
           "date": "2026-12-04",
           "day_name": "Friday",
           "date_label": "Friday, Dec 04",
@@ -676,7 +656,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Thursday, Dec 03 from 12:45 pm"
+      "availability": "Friday, Dec 04 from 10:15 am"
     },
     "Dr. Aisha Asghar": {
       "doctor_id": 150207,
