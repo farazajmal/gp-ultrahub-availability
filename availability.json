@@ -40,32 +40,10 @@
       ],
       "profile_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-arooj-fatima",
       "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-arooj-fatima",
-      "availability_patches": [
-        {
-          "date": "2026-12-02",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 02",
-          "start_time": "11:45 am",
-          "end_time": "12:15 pm",
-          "time_range": "11:45 am - 12:15 pm",
-          "display": "11:45 am - 12:15 pm",
-          "display_full": "Wednesday, Dec 02: 11:45 am - 12:15 pm"
-        }
-      ],
-      "patches": [
-        {
-          "date": "2026-12-02",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 02",
-          "start_time": "11:45 am",
-          "end_time": "12:15 pm",
-          "time_range": "11:45 am - 12:15 pm",
-          "display": "11:45 am - 12:15 pm",
-          "display_full": "Wednesday, Dec 02: 11:45 am - 12:15 pm"
-        }
-      ],
-      "scrape_status": "ok",
-      "availability": "Wednesday, Dec 02 from 11:45 am - 12:15 pm"
+      "availability_patches": [],
+      "patches": [],
+      "scrape_status": "no_availability",
+      "availability": "Call clinic to book"
     },
     "Saiqa Syeda": {
       "doctor_id": 194582,
@@ -139,16 +117,6 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-elsadig-hassan",
       "availability_patches": [
         {
-          "date": "2026-12-02",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 02",
-          "start_time": "12:45 pm",
-          "end_time": "12:45 pm",
-          "time_range": "12:45 pm",
-          "display": "12:45 pm",
-          "display_full": "Wednesday, Dec 02: 12:45 pm"
-        },
-        {
           "date": "2026-12-03",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 03",
@@ -171,16 +139,6 @@
       ],
       "patches": [
         {
-          "date": "2026-12-02",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 02",
-          "start_time": "12:45 pm",
-          "end_time": "12:45 pm",
-          "time_range": "12:45 pm",
-          "display": "12:45 pm",
-          "display_full": "Wednesday, Dec 02: 12:45 pm"
-        },
-        {
           "date": "2026-12-03",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 03",
@@ -202,7 +160,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 02 from 12:45 pm"
+      "availability": "Thursday, Dec 03 from 10:00 am - 3:45 pm"
     },
     "Practice Nurse": {
       "doctor_id": 198821,
@@ -273,16 +231,6 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-mehwish-javaid",
       "availability_patches": [
         {
-          "date": "2026-12-02",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 02",
-          "start_time": "11:00 am",
-          "end_time": "11:00 am",
-          "time_range": "11:00 am",
-          "display": "11:00 am",
-          "display_full": "Wednesday, Dec 02: 11:00 am"
-        },
-        {
           "date": "2026-12-04",
           "day_name": "Friday",
           "date_label": "Friday, Dec 04",
@@ -305,16 +253,6 @@
       ],
       "patches": [
         {
-          "date": "2026-12-02",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 02",
-          "start_time": "11:00 am",
-          "end_time": "11:00 am",
-          "time_range": "11:00 am",
-          "display": "11:00 am",
-          "display_full": "Wednesday, Dec 02: 11:00 am"
-        },
-        {
           "date": "2026-12-04",
           "day_name": "Friday",
           "date_label": "Friday, Dec 04",
@@ -336,7 +274,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 02 from 11:00 am"
+      "availability": "Friday, Dec 04 from 1:45 pm - 4:00 pm"
     },
     "Dr. Nasim Ullah": {
       "doctor_id": 246027,
@@ -768,7 +706,7 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/calliope-QLD-4680/outback-gp/doctors/dr-aisha-asghar-1",
       "availability_patches": [],
       "patches": [],
-      "scrape_status": "error",
+      "scrape_status": "no_availability",
       "availability": "Call clinic to book"
     },
     "Dr. Arif": {
@@ -953,11 +891,11 @@
           "date": "2026-12-03",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 03",
-          "start_time": "10:30 am",
+          "start_time": "8:15 am",
           "end_time": "2:45 pm",
-          "time_range": "10:30 am - 2:45 pm",
-          "display": "10:30 am - 2:45 pm",
-          "display_full": "Thursday, Dec 03: 10:30 am - 2:45 pm"
+          "time_range": "8:15 am - 2:45 pm",
+          "display": "8:15 am - 2:45 pm",
+          "display_full": "Thursday, Dec 03: 8:15 am - 2:45 pm"
         },
         {
           "date": "2026-12-04",
@@ -985,11 +923,11 @@
           "date": "2026-12-03",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 03",
-          "start_time": "10:30 am",
+          "start_time": "8:15 am",
           "end_time": "2:45 pm",
-          "time_range": "10:30 am - 2:45 pm",
-          "display": "10:30 am - 2:45 pm",
-          "display_full": "Thursday, Dec 03: 10:30 am - 2:45 pm"
+          "time_range": "8:15 am - 2:45 pm",
+          "display": "8:15 am - 2:45 pm",
+          "display_full": "Thursday, Dec 03: 8:15 am - 2:45 pm"
         },
         {
           "date": "2026-12-04",
@@ -1013,7 +951,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Thursday, Dec 03 from 10:30 am - 2:45 pm"
+      "availability": "Thursday, Dec 03 from 8:15 am - 2:45 pm"
     }
   },
   "Burnett Heads": {
@@ -1281,11 +1219,11 @@
           "date": "2026-12-02",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 02",
-          "start_time": "10:10 am",
+          "start_time": "10:40 am",
           "end_time": "3:30 pm",
-          "time_range": "10:10 am - 3:30 pm",
-          "display": "10:10 am - 3:30 pm",
-          "display_full": "Wednesday, Dec 02: 10:10 am - 3:30 pm"
+          "time_range": "10:40 am - 3:30 pm",
+          "display": "10:40 am - 3:30 pm",
+          "display_full": "Wednesday, Dec 02: 10:40 am - 3:30 pm"
         },
         {
           "date": "2026-12-03",
@@ -1313,11 +1251,11 @@
           "date": "2026-12-02",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 02",
-          "start_time": "10:10 am",
+          "start_time": "10:40 am",
           "end_time": "3:30 pm",
-          "time_range": "10:10 am - 3:30 pm",
-          "display": "10:10 am - 3:30 pm",
-          "display_full": "Wednesday, Dec 02: 10:10 am - 3:30 pm"
+          "time_range": "10:40 am - 3:30 pm",
+          "display": "10:40 am - 3:30 pm",
+          "display_full": "Wednesday, Dec 02: 10:40 am - 3:30 pm"
         },
         {
           "date": "2026-12-03",
@@ -1341,7 +1279,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 02 from 10:10 am - 3:30 pm"
+      "availability": "Wednesday, Dec 02 from 10:40 am - 3:30 pm"
     },
     "Dr. Aasma Sheraz": {
       "doctor_id": 242874,
@@ -1484,52 +1422,10 @@
       ],
       "profile_url": "https://www.hotdoc.com.au/medical-centres/kearneys-spring-QLD-4350/gp-ultra-hub-toowoomba-plaza/doctors/dr-jahangir-khan-6",
       "booking_url": "https://www.hotdoc.com.au/medical-centres/kearneys-spring-QLD-4350/gp-ultra-hub-toowoomba-plaza/doctors/dr-jahangir-khan-6",
-      "availability_patches": [
-        {
-          "date": "2026-12-03",
-          "day_name": "Thursday",
-          "date_label": "Thursday, Dec 03",
-          "start_time": "8:00 am",
-          "end_time": "4:00 pm",
-          "time_range": "8:00 am - 4:00 pm",
-          "display": "8:00 am - 4:00 pm",
-          "display_full": "Thursday, Dec 03: 8:00 am - 4:00 pm"
-        },
-        {
-          "date": "2026-12-04",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 04",
-          "start_time": "8:00 am",
-          "end_time": "4:00 pm",
-          "time_range": "8:00 am - 4:00 pm",
-          "display": "8:00 am - 4:00 pm",
-          "display_full": "Friday, Dec 04: 8:00 am - 4:00 pm"
-        }
-      ],
-      "patches": [
-        {
-          "date": "2026-12-03",
-          "day_name": "Thursday",
-          "date_label": "Thursday, Dec 03",
-          "start_time": "8:00 am",
-          "end_time": "4:00 pm",
-          "time_range": "8:00 am - 4:00 pm",
-          "display": "8:00 am - 4:00 pm",
-          "display_full": "Thursday, Dec 03: 8:00 am - 4:00 pm"
-        },
-        {
-          "date": "2026-12-04",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 04",
-          "start_time": "8:00 am",
-          "end_time": "4:00 pm",
-          "time_range": "8:00 am - 4:00 pm",
-          "display": "8:00 am - 4:00 pm",
-          "display_full": "Friday, Dec 04: 8:00 am - 4:00 pm"
-        }
-      ],
-      "scrape_status": "ok",
-      "availability": "Thursday, Dec 03 from 8:00 am - 4:00 pm"
+      "availability_patches": [],
+      "patches": [],
+      "scrape_status": "error",
+      "availability": "Call clinic to book"
     },
     "Dr. Umair Siddiqui": {
       "doctor_id": 218037,
