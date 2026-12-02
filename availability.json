@@ -1,272 +1,5 @@
 {
   "Gladstone": {
-    "Dr. Arooj Fatima": {
-      "doctor_id": 209447,
-      "doctor": "Dr. Arooj Fatima",
-      "role": "General Practitioner",
-      "provider_type": "GP",
-      "gender": "Female",
-      "qualifications": [
-        "MBBS"
-      ],
-      "areas_of_interest": [
-        "Women\u2019s health",
-        "Chronic disease management",
-        "General medicine",
-        "Family medicine",
-        "Children\u2019s health",
-        "Child Immunization"
-      ],
-      "bio": "Dr Arooj Fatima is a dedicated general practitioner with over 8 years of experience spanning primary care, emergency medicine, and paediatric oncology. She has a special interest in\u00a0women\u2019s and child health, focusing on holistic and compassionate care that addresses the unique needs of families. Her passion for continuous learning and improving patient care is reflected in her extensive research contributions, with publications on cancer and preventive health. Dr Fatima has been recognized for her excellence in medicine with numerous prestigious awards, including a\u00a0Young Investigator Award and\u00a0a\u00a0Gold Medal for Outstanding Healthcare Achievements. In 2025, she joined\u00a0GP Ultra Hub, where her patient-centered approach and expertise in preventive care empower individuals and families to achieve better health outcomes. Dr. Fatima remains committed to personalized, evidence-based care, fostering trust and well-being for her patients and community. Gladstone",
-      "clinic": "Gladstone",
-      "clinic_id": "15111",
-      "clinic_slug": "gp-ultra-hub-gladstone",
-      "doctor_slug": "dr-arooj-fatima",
-      "availability_type_ids": [
-        "1153461",
-        "1121873",
-        "1153469",
-        "1153461",
-        "1121873",
-        "1121873",
-        "1128707",
-        "1153461",
-        "1121873",
-        "1153470",
-        "1591607",
-        "1591612",
-        "1153479",
-        "1153480"
-      ],
-      "profile_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-arooj-fatima",
-      "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-arooj-fatima",
-      "availability_patches": [
-        {
-          "date": "2026-12-03",
-          "day_name": "Thursday",
-          "date_label": "Thursday, Dec 03",
-          "start_time": "3:00 pm",
-          "end_time": "3:00 pm",
-          "time_range": "3:00 pm",
-          "display": "3:00 pm",
-          "display_full": "Thursday, Dec 03: 3:00 pm"
-        },
-        {
-          "date": "2026-12-04",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 04",
-          "start_time": "1:15 pm",
-          "end_time": "4:00 pm",
-          "time_range": "1:15 pm - 4:00 pm",
-          "display": "1:15 pm - 4:00 pm",
-          "display_full": "Friday, Dec 04: 1:15 pm - 4:00 pm"
-        },
-        {
-          "date": "2026-12-06",
-          "day_name": "Sunday",
-          "date_label": "Sunday, Dec 06",
-          "start_time": "10:15 am",
-          "end_time": "3:30 pm",
-          "time_range": "10:15 am - 3:30 pm",
-          "display": "10:15 am - 3:30 pm",
-          "display_full": "Sunday, Dec 06: 10:15 am - 3:30 pm"
-        },
-        {
-          "date": "2026-12-07",
-          "day_name": "Monday",
-          "date_label": "Monday, Dec 07",
-          "start_time": "10:30 am",
-          "end_time": "3:15 pm",
-          "time_range": "10:30 am - 3:15 pm",
-          "display": "10:30 am - 3:15 pm",
-          "display_full": "Monday, Dec 07: 10:30 am - 3:15 pm"
-        },
-        {
-          "date": "2026-12-04",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 04",
-          "start_time": "11:45 am",
-          "end_time": "6:45 pm",
-          "time_range": "11:45 am - 6:45 pm",
-          "display": "11:45 am - 6:45 pm",
-          "display_full": "Friday, Dec 04: 11:45 am - 6:45 pm"
-        },
-        {
-          "date": "2026-12-05",
-          "day_name": "Saturday",
-          "date_label": "Saturday, Dec 05",
-          "start_time": "10:30 am",
-          "end_time": "3:45 pm",
-          "time_range": "10:30 am - 3:45 pm",
-          "display": "10:30 am - 3:45 pm",
-          "display_full": "Saturday, Dec 05: 10:30 am - 3:45 pm"
-        },
-        {
-          "date": "2026-12-07",
-          "day_name": "Monday",
-          "date_label": "Monday, Dec 07",
-          "start_time": "11:00 am",
-          "end_time": "6:45 pm",
-          "time_range": "11:00 am - 6:45 pm",
-          "display": "11:00 am - 6:45 pm",
-          "display_full": "Monday, Dec 07: 11:00 am - 6:45 pm"
-        },
-        {
-          "date": "2026-12-03",
-          "day_name": "Thursday",
-          "date_label": "Thursday, Dec 03",
-          "start_time": "3:30 pm",
-          "end_time": "3:30 pm",
-          "time_range": "3:30 pm",
-          "display": "3:30 pm",
-          "display_full": "Thursday, Dec 03: 3:30 pm"
-        },
-        {
-          "date": "2026-12-04",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 04",
-          "start_time": "11:30 am",
-          "end_time": "2:30 pm",
-          "time_range": "11:30 am - 2:30 pm",
-          "display": "11:30 am - 2:30 pm",
-          "display_full": "Friday, Dec 04: 11:30 am - 2:30 pm"
-        },
-        {
-          "date": "2026-12-07",
-          "day_name": "Monday",
-          "date_label": "Monday, Dec 07",
-          "start_time": "7:30 am",
-          "end_time": "2:45 pm",
-          "time_range": "7:30 am - 2:45 pm",
-          "display": "7:30 am - 2:45 pm",
-          "display_full": "Monday, Dec 07: 7:30 am - 2:45 pm"
-        },
-        {
-          "date": "2026-12-06",
-          "day_name": "Sunday",
-          "date_label": "Sunday, Dec 06",
-          "start_time": "10:30 am",
-          "end_time": "3:45 pm",
-          "time_range": "10:30 am - 3:45 pm",
-          "display": "10:30 am - 3:45 pm",
-          "display_full": "Sunday, Dec 06: 10:30 am - 3:45 pm"
-        }
-      ],
-      "patches": [
-        {
-          "date": "2026-12-03",
-          "day_name": "Thursday",
-          "date_label": "Thursday, Dec 03",
-          "start_time": "3:00 pm",
-          "end_time": "3:00 pm",
-          "time_range": "3:00 pm",
-          "display": "3:00 pm",
-          "display_full": "Thursday, Dec 03: 3:00 pm"
-        },
-        {
-          "date": "2026-12-04",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 04",
-          "start_time": "1:15 pm",
-          "end_time": "4:00 pm",
-          "time_range": "1:15 pm - 4:00 pm",
-          "display": "1:15 pm - 4:00 pm",
-          "display_full": "Friday, Dec 04: 1:15 pm - 4:00 pm"
-        },
-        {
-          "date": "2026-12-06",
-          "day_name": "Sunday",
-          "date_label": "Sunday, Dec 06",
-          "start_time": "10:15 am",
-          "end_time": "3:30 pm",
-          "time_range": "10:15 am - 3:30 pm",
-          "display": "10:15 am - 3:30 pm",
-          "display_full": "Sunday, Dec 06: 10:15 am - 3:30 pm"
-        },
-        {
-          "date": "2026-12-07",
-          "day_name": "Monday",
-          "date_label": "Monday, Dec 07",
-          "start_time": "10:30 am",
-          "end_time": "3:15 pm",
-          "time_range": "10:30 am - 3:15 pm",
-          "display": "10:30 am - 3:15 pm",
-          "display_full": "Monday, Dec 07: 10:30 am - 3:15 pm"
-        },
-        {
-          "date": "2026-12-04",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 04",
-          "start_time": "11:45 am",
-          "end_time": "6:45 pm",
-          "time_range": "11:45 am - 6:45 pm",
-          "display": "11:45 am - 6:45 pm",
-          "display_full": "Friday, Dec 04: 11:45 am - 6:45 pm"
-        },
-        {
-          "date": "2026-12-05",
-          "day_name": "Saturday",
-          "date_label": "Saturday, Dec 05",
-          "start_time": "10:30 am",
-          "end_time": "3:45 pm",
-          "time_range": "10:30 am - 3:45 pm",
-          "display": "10:30 am - 3:45 pm",
-          "display_full": "Saturday, Dec 05: 10:30 am - 3:45 pm"
-        },
-        {
-          "date": "2026-12-07",
-          "day_name": "Monday",
-          "date_label": "Monday, Dec 07",
-          "start_time": "11:00 am",
-          "end_time": "6:45 pm",
-          "time_range": "11:00 am - 6:45 pm",
-          "display": "11:00 am - 6:45 pm",
-          "display_full": "Monday, Dec 07: 11:00 am - 6:45 pm"
-        },
-        {
-          "date": "2026-12-03",
-          "day_name": "Thursday",
-          "date_label": "Thursday, Dec 03",
-          "start_time": "3:30 pm",
-          "end_time": "3:30 pm",
-          "time_range": "3:30 pm",
-          "display": "3:30 pm",
-          "display_full": "Thursday, Dec 03: 3:30 pm"
-        },
-        {
-          "date": "2026-12-04",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 04",
-          "start_time": "11:30 am",
-          "end_time": "2:30 pm",
-          "time_range": "11:30 am - 2:30 pm",
-          "display": "11:30 am - 2:30 pm",
-          "display_full": "Friday, Dec 04: 11:30 am - 2:30 pm"
-        },
-        {
-          "date": "2026-12-07",
-          "day_name": "Monday",
-          "date_label": "Monday, Dec 07",
-          "start_time": "7:30 am",
-          "end_time": "2:45 pm",
-          "time_range": "7:30 am - 2:45 pm",
-          "display": "7:30 am - 2:45 pm",
-          "display_full": "Monday, Dec 07: 7:30 am - 2:45 pm"
-        },
-        {
-          "date": "2026-12-06",
-          "day_name": "Sunday",
-          "date_label": "Sunday, Dec 06",
-          "start_time": "10:30 am",
-          "end_time": "3:45 pm",
-          "time_range": "10:30 am - 3:45 pm",
-          "display": "10:30 am - 3:45 pm",
-          "display_full": "Sunday, Dec 06: 10:30 am - 3:45 pm"
-        }
-      ],
-      "scrape_status": "ok",
-      "availability": "Thursday, Dec 03 from 3:00 pm and 3:30 pm"
-    },
     "Saiqa Syeda": {
       "doctor_id": 194582,
       "doctor": "Saiqa Syeda",
@@ -310,9 +43,9 @@
       "provider_type": "GP",
       "gender": "Male",
       "qualifications": [
-        "MRCGP",
+        "MBBS",
         "Dip Occ Med (RCPI)",
-        "MBBS"
+        "MRCGP"
       ],
       "areas_of_interest": [
         "Family Medicine",
@@ -432,10 +165,10 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MRCGP",
-        "MCPS",
         "MBBS",
-        "MCPS (Family Medicine)"
+        "MCPS (Family Medicine)",
+        "MRCGP",
+        "MCPS"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -476,11 +209,11 @@
           "date": "2026-12-03",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 03",
-          "start_time": "3:00 pm",
-          "end_time": "3:00 pm",
-          "time_range": "3:00 pm",
-          "display": "3:00 pm",
-          "display_full": "Thursday, Dec 03: 3:00 pm"
+          "start_time": "4:15 pm",
+          "end_time": "4:30 pm",
+          "time_range": "4:15 pm - 4:30 pm",
+          "display": "4:15 pm - 4:30 pm",
+          "display_full": "Thursday, Dec 03: 4:15 pm - 4:30 pm"
         },
         {
           "date": "2026-12-04",
@@ -518,11 +251,11 @@
           "date": "2026-12-03",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 03",
-          "start_time": "3:00 pm",
-          "end_time": "3:00 pm",
-          "time_range": "3:00 pm",
-          "display": "3:00 pm",
-          "display_full": "Thursday, Dec 03: 3:00 pm"
+          "start_time": "4:15 pm",
+          "end_time": "4:30 pm",
+          "time_range": "4:15 pm - 4:30 pm",
+          "display": "4:15 pm - 4:30 pm",
+          "display_full": "Thursday, Dec 03: 4:15 pm - 4:30 pm"
         },
         {
           "date": "2026-12-04",
@@ -556,7 +289,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Thursday, Dec 03 from 3:00 pm"
+      "availability": "Thursday, Dec 03 from 4:15 pm - 4:30 pm"
     },
     "Dr. Nasim Ullah": {
       "doctor_id": 246027,
@@ -565,11 +298,11 @@
       "provider_type": "GP",
       "gender": "Male",
       "qualifications": [
-        "MCPS",
+        "MBBS",
         "DFM",
-        "MRCGP",
         "General Practitioner",
-        "MBBS"
+        "MRCGP",
+        "MCPS"
       ],
       "areas_of_interest": [
         "Chronic disease management",
@@ -786,9 +519,9 @@
       "provider_type": "Physiotherapist",
       "gender": "Female",
       "qualifications": [
-        "MRCGP",
         "MBBS",
-        "MCPS (Family Medicine)"
+        "MCPS (Family Medicine)",
+        "MRCGP"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -1027,16 +760,6 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/calliope-QLD-4680/outback-gp/doctors/dr-arif-2",
       "availability_patches": [
         {
-          "date": "2026-12-03",
-          "day_name": "Thursday",
-          "date_label": "Thursday, Dec 03",
-          "start_time": "3:30 pm",
-          "end_time": "3:30 pm",
-          "time_range": "3:30 pm",
-          "display": "3:30 pm",
-          "display_full": "Thursday, Dec 03: 3:30 pm"
-        },
-        {
           "date": "2026-12-05",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 05",
@@ -1059,16 +782,6 @@
       ],
       "patches": [
         {
-          "date": "2026-12-03",
-          "day_name": "Thursday",
-          "date_label": "Thursday, Dec 03",
-          "start_time": "3:30 pm",
-          "end_time": "3:30 pm",
-          "time_range": "3:30 pm",
-          "display": "3:30 pm",
-          "display_full": "Thursday, Dec 03: 3:30 pm"
-        },
-        {
           "date": "2026-12-05",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 05",
@@ -1090,7 +803,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Thursday, Dec 03 from 3:30 pm"
+      "availability": "Saturday, Dec 05 from 11:15 am - 3:45 pm"
     },
     "Dr. Saiqa Syeda": {
       "doctor_id": 129248,
@@ -1154,8 +867,8 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MRCGP",
-        "MBBS"
+        "MBBS",
+        "MRCGP"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -1610,9 +1323,9 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MRCGP",
         "MBBS",
-        "MRCPG"
+        "MRCPG",
+        "MRCGP"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
