@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-01 07:00:49 PM",
+    "last_updated": "2026-12-02 07:00:46 AM",
     "total_clinics": 4,
     "clinics": {
         "Gladstone": [
@@ -84,8 +84,8 @@
                 "gender": "Male",
                 "qualifications": [
                     "MRCGP",
-                    "Dip Occ Med (RCPI)",
-                    "MBBS"
+                    "MBBS",
+                    "Dip Occ Med (RCPI)"
                 ],
                 "areas_of_interest": [
                     "Family Medicine",
@@ -136,9 +136,9 @@
                 "gender": "Female",
                 "qualifications": [
                     "MRCGP",
-                    "MCPS",
+                    "MCPS (Family Medicine)",
                     "MBBS",
-                    "MCPS (Family Medicine)"
+                    "MCPS"
                 ],
                 "areas_of_interest": [
                     "Women’s health",
@@ -182,11 +182,11 @@
                 "provider_type": "GP",
                 "gender": "Male",
                 "qualifications": [
-                    "MBBS",
-                    "DFM",
-                    "General Practitioner",
                     "MCPS",
-                    "MRCGP"
+                    "General Practitioner",
+                    "DFM",
+                    "MRCGP",
+                    "MBBS"
                 ],
                 "areas_of_interest": [
                     "Chronic disease management",
@@ -307,8 +307,8 @@
                 "provider_type": "Physiotherapist",
                 "gender": "Female",
                 "qualifications": [
-                    "MRCGP",
                     "MBBS",
+                    "MRCGP",
                     "MCPS (Family Medicine)"
                 ],
                 "areas_of_interest": [
@@ -789,8 +789,8 @@
                 "provider_type": "GP",
                 "gender": "Female",
                 "qualifications": [
-                    "MRCGP",
                     "MRCPG",
+                    "MRCGP",
                     "MBBS"
                 ],
                 "areas_of_interest": [
