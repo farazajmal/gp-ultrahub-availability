@@ -44,8 +44,8 @@
       "gender": "Male",
       "qualifications": [
         "MRCGP",
-        "Dip Occ Med (RCPI)",
-        "MBBS"
+        "MBBS",
+        "Dip Occ Med (RCPI)"
       ],
       "areas_of_interest": [
         "Family Medicine",
@@ -75,11 +75,11 @@
           "date": "2026-12-04",
           "day_name": "Friday",
           "date_label": "Friday, Dec 04",
-          "start_time": "8:15 am",
+          "start_time": "12:30 pm",
           "end_time": "2:30 pm",
-          "time_range": "8:15 am - 2:30 pm",
-          "display": "8:15 am - 2:30 pm",
-          "display_full": "Friday, Dec 04: 8:15 am - 2:30 pm"
+          "time_range": "12:30 pm - 2:30 pm",
+          "display": "12:30 pm - 2:30 pm",
+          "display_full": "Friday, Dec 04: 12:30 pm - 2:30 pm"
         },
         {
           "date": "2026-12-07",
@@ -107,11 +107,11 @@
           "date": "2026-12-04",
           "day_name": "Friday",
           "date_label": "Friday, Dec 04",
-          "start_time": "8:15 am",
+          "start_time": "12:30 pm",
           "end_time": "2:30 pm",
-          "time_range": "8:15 am - 2:30 pm",
-          "display": "8:15 am - 2:30 pm",
-          "display_full": "Friday, Dec 04: 8:15 am - 2:30 pm"
+          "time_range": "12:30 pm - 2:30 pm",
+          "display": "12:30 pm - 2:30 pm",
+          "display_full": "Friday, Dec 04: 12:30 pm - 2:30 pm"
         },
         {
           "date": "2026-12-07",
@@ -135,7 +135,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 04 from 8:15 am - 2:30 pm"
+      "availability": "Friday, Dec 04 from 12:30 pm - 2:30 pm"
     },
     "Practice Nurse": {
       "doctor_id": 198821,
@@ -166,9 +166,9 @@
       "gender": "Female",
       "qualifications": [
         "MRCGP",
-        "MCPS",
         "MBBS",
-        "MCPS (Family Medicine)"
+        "MCPS (Family Medicine)",
+        "MCPS"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -298,11 +298,11 @@
       "provider_type": "GP",
       "gender": "Male",
       "qualifications": [
+        "MRCGP",
+        "General Practitioner",
         "DFM",
         "MBBS",
-        "General Practitioner",
-        "MCPS",
-        "MRCGP"
+        "MCPS"
       ],
       "areas_of_interest": [
         "Chronic disease management",
@@ -340,11 +340,11 @@
           "date": "2026-12-04",
           "day_name": "Friday",
           "date_label": "Friday, Dec 04",
-          "start_time": "11:45 am",
+          "start_time": "12:15 pm",
           "end_time": "6:45 pm",
-          "time_range": "11:45 am - 6:45 pm",
-          "display": "11:45 am - 6:45 pm",
-          "display_full": "Friday, Dec 04: 11:45 am - 6:45 pm"
+          "time_range": "12:15 pm - 6:45 pm",
+          "display": "12:15 pm - 6:45 pm",
+          "display_full": "Friday, Dec 04: 12:15 pm - 6:45 pm"
         },
         {
           "date": "2026-12-05",
@@ -382,11 +382,11 @@
           "date": "2026-12-04",
           "day_name": "Friday",
           "date_label": "Friday, Dec 04",
-          "start_time": "11:45 am",
+          "start_time": "12:15 pm",
           "end_time": "6:45 pm",
-          "time_range": "11:45 am - 6:45 pm",
-          "display": "11:45 am - 6:45 pm",
-          "display_full": "Friday, Dec 04: 11:45 am - 6:45 pm"
+          "time_range": "12:15 pm - 6:45 pm",
+          "display": "12:15 pm - 6:45 pm",
+          "display_full": "Friday, Dec 04: 12:15 pm - 6:45 pm"
         },
         {
           "date": "2026-12-05",
@@ -420,7 +420,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 04 from 11:45 am - 6:45 pm"
+      "availability": "Friday, Dec 04 from 12:15 pm - 6:45 pm"
     },
     "Dr. Arif": {
       "doctor_id": 231388,
@@ -826,10 +826,10 @@
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 05",
           "start_time": "1:15 pm",
-          "end_time": "3:30 pm",
-          "time_range": "1:15 pm - 3:30 pm",
-          "display": "1:15 pm - 3:30 pm",
-          "display_full": "Saturday, Dec 05: 1:15 pm - 3:30 pm"
+          "end_time": "3:15 pm",
+          "time_range": "1:15 pm - 3:15 pm",
+          "display": "1:15 pm - 3:15 pm",
+          "display_full": "Saturday, Dec 05: 1:15 pm - 3:15 pm"
         },
         {
           "date": "2026-12-07",
@@ -858,10 +858,10 @@
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 05",
           "start_time": "1:15 pm",
-          "end_time": "3:30 pm",
-          "time_range": "1:15 pm - 3:30 pm",
-          "display": "1:15 pm - 3:30 pm",
-          "display_full": "Saturday, Dec 05: 1:15 pm - 3:30 pm"
+          "end_time": "3:15 pm",
+          "time_range": "1:15 pm - 3:15 pm",
+          "display": "1:15 pm - 3:15 pm",
+          "display_full": "Saturday, Dec 05: 1:15 pm - 3:15 pm"
         },
         {
           "date": "2026-12-07",
@@ -885,7 +885,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Saturday, Dec 05 from 1:15 pm - 3:30 pm"
+      "availability": "Saturday, Dec 05 from 1:15 pm - 3:15 pm"
     },
     "Dr. Saiqa Syeda": {
       "doctor_id": 129248,
