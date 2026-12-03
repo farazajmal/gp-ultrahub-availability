@@ -43,9 +43,9 @@
       "provider_type": "GP",
       "gender": "Male",
       "qualifications": [
-        "MBBS",
         "MRCGP",
-        "Dip Occ Med (RCPI)"
+        "Dip Occ Med (RCPI)",
+        "MBBS"
       ],
       "areas_of_interest": [
         "Family Medicine",
@@ -165,9 +165,9 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MBBS",
-        "MCPS",
         "MRCGP",
+        "MCPS",
+        "MBBS",
         "MCPS (Family Medicine)"
       ],
       "areas_of_interest": [
@@ -298,10 +298,10 @@
       "provider_type": "GP",
       "gender": "Male",
       "qualifications": [
-        "MBBS",
         "DFM",
-        "MCPS",
+        "MBBS",
         "General Practitioner",
+        "MCPS",
         "MRCGP"
       ],
       "areas_of_interest": [
@@ -539,8 +539,8 @@
       "provider_type": "Physiotherapist",
       "gender": "Female",
       "qualifications": [
-        "MBBS",
         "MRCGP",
+        "MBBS",
         "MCPS (Family Medicine)"
       ],
       "areas_of_interest": [
@@ -949,8 +949,8 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MBBS",
-        "MRCGP"
+        "MRCGP",
+        "MBBS"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -1365,9 +1365,9 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MBBS",
+        "MRCGP",
         "MRCPG",
-        "MRCGP"
+        "MBBS"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -1501,16 +1501,6 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/kearneys-spring-QLD-4350/gp-ultra-hub-toowoomba-plaza/doctors/dr-jahangir-khan-6",
       "availability_patches": [
         {
-          "date": "2026-12-04",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 04",
-          "start_time": "3:10 pm",
-          "end_time": "4:00 pm",
-          "time_range": "3:10 pm - 4:00 pm",
-          "display": "3:10 pm - 4:00 pm",
-          "display_full": "Friday, Dec 04: 3:10 pm - 4:00 pm"
-        },
-        {
           "date": "2026-12-07",
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
@@ -1533,16 +1523,6 @@
       ],
       "patches": [
         {
-          "date": "2026-12-04",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 04",
-          "start_time": "3:10 pm",
-          "end_time": "4:00 pm",
-          "time_range": "3:10 pm - 4:00 pm",
-          "display": "3:10 pm - 4:00 pm",
-          "display_full": "Friday, Dec 04: 3:10 pm - 4:00 pm"
-        },
-        {
           "date": "2026-12-07",
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
@@ -1564,7 +1544,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 04 from 3:10 pm - 4:00 pm"
+      "availability": "Monday, Dec 07 from 8:00 am - 4:00 pm"
     },
     "Dr. Umair Siddiqui": {
       "doctor_id": 218037,
