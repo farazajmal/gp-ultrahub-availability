@@ -189,31 +189,31 @@
           "date": "2026-12-04",
           "day_name": "Friday",
           "date_label": "Friday, Dec 04",
-          "start_time": "9:00 am",
+          "start_time": "1:15 pm",
           "end_time": "3:00 pm",
-          "time_range": "9:00 am - 3:00 pm",
-          "display": "9:00 am - 3:00 pm",
-          "display_full": "Friday, Dec 04: 9:00 am - 3:00 pm"
+          "time_range": "1:15 pm - 3:00 pm",
+          "display": "1:15 pm - 3:00 pm",
+          "display_full": "Friday, Dec 04: 1:15 pm - 3:00 pm"
         },
         {
           "date": "2026-12-06",
           "day_name": "Sunday",
           "date_label": "Sunday, Dec 06",
-          "start_time": "10:15 am",
+          "start_time": "10:30 am",
           "end_time": "3:30 pm",
-          "time_range": "10:15 am - 3:30 pm",
-          "display": "10:15 am - 3:30 pm",
-          "display_full": "Sunday, Dec 06: 10:15 am - 3:30 pm"
+          "time_range": "10:30 am - 3:30 pm",
+          "display": "10:30 am - 3:30 pm",
+          "display_full": "Sunday, Dec 06: 10:30 am - 3:30 pm"
         },
         {
           "date": "2026-12-07",
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
-          "start_time": "10:30 am",
+          "start_time": "11:45 am",
           "end_time": "3:15 pm",
-          "time_range": "10:30 am - 3:15 pm",
-          "display": "10:30 am - 3:15 pm",
-          "display_full": "Monday, Dec 07: 10:30 am - 3:15 pm"
+          "time_range": "11:45 am - 3:15 pm",
+          "display": "11:45 am - 3:15 pm",
+          "display_full": "Monday, Dec 07: 11:45 am - 3:15 pm"
         }
       ],
       "patches": [
@@ -221,35 +221,35 @@
           "date": "2026-12-04",
           "day_name": "Friday",
           "date_label": "Friday, Dec 04",
-          "start_time": "9:00 am",
+          "start_time": "1:15 pm",
           "end_time": "3:00 pm",
-          "time_range": "9:00 am - 3:00 pm",
-          "display": "9:00 am - 3:00 pm",
-          "display_full": "Friday, Dec 04: 9:00 am - 3:00 pm"
+          "time_range": "1:15 pm - 3:00 pm",
+          "display": "1:15 pm - 3:00 pm",
+          "display_full": "Friday, Dec 04: 1:15 pm - 3:00 pm"
         },
         {
           "date": "2026-12-06",
           "day_name": "Sunday",
           "date_label": "Sunday, Dec 06",
-          "start_time": "10:15 am",
+          "start_time": "10:30 am",
           "end_time": "3:30 pm",
-          "time_range": "10:15 am - 3:30 pm",
-          "display": "10:15 am - 3:30 pm",
-          "display_full": "Sunday, Dec 06: 10:15 am - 3:30 pm"
+          "time_range": "10:30 am - 3:30 pm",
+          "display": "10:30 am - 3:30 pm",
+          "display_full": "Sunday, Dec 06: 10:30 am - 3:30 pm"
         },
         {
           "date": "2026-12-07",
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
-          "start_time": "10:30 am",
+          "start_time": "11:45 am",
           "end_time": "3:15 pm",
-          "time_range": "10:30 am - 3:15 pm",
-          "display": "10:30 am - 3:15 pm",
-          "display_full": "Monday, Dec 07: 10:30 am - 3:15 pm"
+          "time_range": "11:45 am - 3:15 pm",
+          "display": "11:45 am - 3:15 pm",
+          "display_full": "Monday, Dec 07: 11:45 am - 3:15 pm"
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 04 from 9:00 am - 3:00 pm"
+      "availability": "Friday, Dec 04 from 1:15 pm - 3:00 pm"
     },
     "Dr. Nasim Ullah": {
       "doctor_id": 246027,
@@ -699,10 +699,32 @@
       ],
       "profile_url": "https://www.hotdoc.com.au/medical-centres/calliope-QLD-4680/outback-gp/doctors/dr-aisha-asghar-1",
       "booking_url": "https://www.hotdoc.com.au/medical-centres/calliope-QLD-4680/outback-gp/doctors/dr-aisha-asghar-1",
-      "availability_patches": [],
-      "patches": [],
-      "scrape_status": "no_availability",
-      "availability": "Call clinic to book"
+      "availability_patches": [
+        {
+          "date": "2026-12-04",
+          "day_name": "Friday",
+          "date_label": "Friday, Dec 04",
+          "start_time": "10:15 am",
+          "end_time": "10:15 am",
+          "time_range": "10:15 am",
+          "display": "10:15 am",
+          "display_full": "Friday, Dec 04: 10:15 am"
+        }
+      ],
+      "patches": [
+        {
+          "date": "2026-12-04",
+          "day_name": "Friday",
+          "date_label": "Friday, Dec 04",
+          "start_time": "10:15 am",
+          "end_time": "10:15 am",
+          "time_range": "10:15 am",
+          "display": "10:15 am",
+          "display_full": "Friday, Dec 04: 10:15 am"
+        }
+      ],
+      "scrape_status": "ok",
+      "availability": "Friday, Dec 04 from 10:15 am"
     },
     "Dr. Arif": {
       "doctor_id": 232607,
@@ -740,16 +762,6 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/calliope-QLD-4680/outback-gp/doctors/dr-arif-2",
       "availability_patches": [
         {
-          "date": "2026-12-03",
-          "day_name": "Thursday",
-          "date_label": "Thursday, Dec 03",
-          "start_time": "4:30 pm",
-          "end_time": "4:30 pm",
-          "time_range": "4:30 pm",
-          "display": "4:30 pm",
-          "display_full": "Thursday, Dec 03: 4:30 pm"
-        },
-        {
           "date": "2026-12-05",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 05",
@@ -772,16 +784,6 @@
       ],
       "patches": [
         {
-          "date": "2026-12-03",
-          "day_name": "Thursday",
-          "date_label": "Thursday, Dec 03",
-          "start_time": "4:30 pm",
-          "end_time": "4:30 pm",
-          "time_range": "4:30 pm",
-          "display": "4:30 pm",
-          "display_full": "Thursday, Dec 03: 4:30 pm"
-        },
-        {
           "date": "2026-12-05",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 05",
@@ -803,7 +805,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Thursday, Dec 03 from 4:30 pm"
+      "availability": "Saturday, Dec 05 from 11:45 am - 3:45 pm"
     },
     "Dr. Saiqa Syeda": {
       "doctor_id": 129248,
@@ -906,11 +908,11 @@
           "date": "2026-12-03",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 03",
-          "start_time": "1:15 pm",
-          "end_time": "1:15 pm",
-          "time_range": "1:15 pm",
-          "display": "1:15 pm",
-          "display_full": "Thursday, Dec 03: 1:15 pm"
+          "start_time": "1:30 pm",
+          "end_time": "1:30 pm",
+          "time_range": "1:30 pm",
+          "display": "1:30 pm",
+          "display_full": "Thursday, Dec 03: 1:30 pm"
         },
         {
           "date": "2026-12-04",
@@ -948,11 +950,11 @@
           "date": "2026-12-03",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 03",
-          "start_time": "1:15 pm",
-          "end_time": "1:15 pm",
-          "time_range": "1:15 pm",
-          "display": "1:15 pm",
-          "display_full": "Thursday, Dec 03: 1:15 pm"
+          "start_time": "1:30 pm",
+          "end_time": "1:30 pm",
+          "time_range": "1:30 pm",
+          "display": "1:30 pm",
+          "display_full": "Thursday, Dec 03: 1:30 pm"
         },
         {
           "date": "2026-12-04",
@@ -986,7 +988,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Thursday, Dec 03 from 1:15 pm"
+      "availability": "Thursday, Dec 03 from 1:30 pm"
     }
   },
   "Burnett Heads": {
@@ -1112,11 +1114,11 @@
           "date": "2026-12-03",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 03",
-          "start_time": "2:00 pm",
+          "start_time": "1:30 pm",
           "end_time": "4:00 pm",
-          "time_range": "2:00 pm - 4:00 pm",
-          "display": "2:00 pm - 4:00 pm",
-          "display_full": "Thursday, Dec 03: 2:00 pm - 4:00 pm"
+          "time_range": "1:30 pm - 4:00 pm",
+          "display": "1:30 pm - 4:00 pm",
+          "display_full": "Thursday, Dec 03: 1:30 pm - 4:00 pm"
         },
         {
           "date": "2026-12-04",
@@ -1144,11 +1146,11 @@
           "date": "2026-12-03",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 03",
-          "start_time": "2:00 pm",
+          "start_time": "1:30 pm",
           "end_time": "4:00 pm",
-          "time_range": "2:00 pm - 4:00 pm",
-          "display": "2:00 pm - 4:00 pm",
-          "display_full": "Thursday, Dec 03: 2:00 pm - 4:00 pm"
+          "time_range": "1:30 pm - 4:00 pm",
+          "display": "1:30 pm - 4:00 pm",
+          "display_full": "Thursday, Dec 03: 1:30 pm - 4:00 pm"
         },
         {
           "date": "2026-12-04",
@@ -1172,7 +1174,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Thursday, Dec 03 from 2:00 pm - 4:00 pm"
+      "availability": "Thursday, Dec 03 from 1:30 pm - 4:00 pm"
     }
   },
   "Toowoomba": {
@@ -1254,11 +1256,11 @@
           "date": "2026-12-03",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 03",
-          "start_time": "1:20 pm",
-          "end_time": "3:30 pm",
-          "time_range": "1:20 pm - 3:30 pm",
-          "display": "1:20 pm - 3:30 pm",
-          "display_full": "Thursday, Dec 03: 1:20 pm - 3:30 pm"
+          "start_time": "2:00 pm",
+          "end_time": "3:40 pm",
+          "time_range": "2:00 pm - 3:40 pm",
+          "display": "2:00 pm - 3:40 pm",
+          "display_full": "Thursday, Dec 03: 2:00 pm - 3:40 pm"
         },
         {
           "date": "2026-12-04",
@@ -1286,11 +1288,11 @@
           "date": "2026-12-03",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 03",
-          "start_time": "1:20 pm",
-          "end_time": "3:30 pm",
-          "time_range": "1:20 pm - 3:30 pm",
-          "display": "1:20 pm - 3:30 pm",
-          "display_full": "Thursday, Dec 03: 1:20 pm - 3:30 pm"
+          "start_time": "2:00 pm",
+          "end_time": "3:40 pm",
+          "time_range": "2:00 pm - 3:40 pm",
+          "display": "2:00 pm - 3:40 pm",
+          "display_full": "Thursday, Dec 03: 2:00 pm - 3:40 pm"
         },
         {
           "date": "2026-12-04",
@@ -1314,7 +1316,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Thursday, Dec 03 from 1:20 pm - 3:30 pm"
+      "availability": "Thursday, Dec 03 from 2:00 pm - 3:40 pm"
     },
     "Dr. Aasma Sheraz": {
       "doctor_id": 242874,
