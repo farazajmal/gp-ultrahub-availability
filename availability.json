@@ -1052,11 +1052,11 @@
           "date": "2026-12-04",
           "day_name": "Friday",
           "date_label": "Friday, Dec 04",
-          "start_time": "2:45 pm",
+          "start_time": "3:15 pm",
           "end_time": "4:00 pm",
-          "time_range": "2:45 pm - 4:00 pm",
-          "display": "2:45 pm - 4:00 pm",
-          "display_full": "Friday, Dec 04: 2:45 pm - 4:00 pm"
+          "time_range": "3:15 pm - 4:00 pm",
+          "display": "3:15 pm - 4:00 pm",
+          "display_full": "Friday, Dec 04: 3:15 pm - 4:00 pm"
         },
         {
           "date": "2026-12-07",
@@ -1074,11 +1074,11 @@
           "date": "2026-12-04",
           "day_name": "Friday",
           "date_label": "Friday, Dec 04",
-          "start_time": "2:45 pm",
+          "start_time": "3:15 pm",
           "end_time": "4:00 pm",
-          "time_range": "2:45 pm - 4:00 pm",
-          "display": "2:45 pm - 4:00 pm",
-          "display_full": "Friday, Dec 04: 2:45 pm - 4:00 pm"
+          "time_range": "3:15 pm - 4:00 pm",
+          "display": "3:15 pm - 4:00 pm",
+          "display_full": "Friday, Dec 04: 3:15 pm - 4:00 pm"
         },
         {
           "date": "2026-12-07",
@@ -1092,7 +1092,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 04 from 2:45 pm - 4:00 pm"
+      "availability": "Friday, Dec 04 from 3:15 pm - 4:00 pm"
     }
   },
   "Toowoomba": {
@@ -1175,10 +1175,10 @@
           "day_name": "Friday",
           "date_label": "Friday, Dec 04",
           "start_time": "10:30 am",
-          "end_time": "3:30 pm",
-          "time_range": "10:30 am - 3:30 pm",
-          "display": "10:30 am - 3:30 pm",
-          "display_full": "Friday, Dec 04: 10:30 am - 3:30 pm"
+          "end_time": "3:20 pm",
+          "time_range": "10:30 am - 3:20 pm",
+          "display": "10:30 am - 3:20 pm",
+          "display_full": "Friday, Dec 04: 10:30 am - 3:20 pm"
         },
         {
           "date": "2026-12-07",
@@ -1197,10 +1197,10 @@
           "day_name": "Friday",
           "date_label": "Friday, Dec 04",
           "start_time": "10:30 am",
-          "end_time": "3:30 pm",
-          "time_range": "10:30 am - 3:30 pm",
-          "display": "10:30 am - 3:30 pm",
-          "display_full": "Friday, Dec 04: 10:30 am - 3:30 pm"
+          "end_time": "3:20 pm",
+          "time_range": "10:30 am - 3:20 pm",
+          "display": "10:30 am - 3:20 pm",
+          "display_full": "Friday, Dec 04: 10:30 am - 3:20 pm"
         },
         {
           "date": "2026-12-07",
@@ -1214,7 +1214,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 04 from 10:30 am - 3:30 pm"
+      "availability": "Friday, Dec 04 from 10:30 am - 3:20 pm"
     },
     "Dr. Aasma Sheraz": {
       "doctor_id": 242874,
@@ -1267,11 +1267,11 @@
           "date": "2026-12-04",
           "day_name": "Friday",
           "date_label": "Friday, Dec 04",
-          "start_time": "12:10 pm",
+          "start_time": "12:50 pm",
           "end_time": "5:20 pm",
-          "time_range": "12:10 pm - 5:20 pm",
-          "display": "12:10 pm - 5:20 pm",
-          "display_full": "Friday, Dec 04: 12:10 pm - 5:20 pm"
+          "time_range": "12:50 pm - 5:20 pm",
+          "display": "12:50 pm - 5:20 pm",
+          "display_full": "Friday, Dec 04: 12:50 pm - 5:20 pm"
         },
         {
           "date": "2026-12-07",
@@ -1289,11 +1289,11 @@
           "date": "2026-12-04",
           "day_name": "Friday",
           "date_label": "Friday, Dec 04",
-          "start_time": "12:10 pm",
+          "start_time": "12:50 pm",
           "end_time": "5:20 pm",
-          "time_range": "12:10 pm - 5:20 pm",
-          "display": "12:10 pm - 5:20 pm",
-          "display_full": "Friday, Dec 04: 12:10 pm - 5:20 pm"
+          "time_range": "12:50 pm - 5:20 pm",
+          "display": "12:50 pm - 5:20 pm",
+          "display_full": "Friday, Dec 04: 12:50 pm - 5:20 pm"
         },
         {
           "date": "2026-12-07",
@@ -1307,7 +1307,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 04 from 12:10 pm - 5:20 pm"
+      "availability": "Friday, Dec 04 from 12:50 pm - 5:20 pm"
     },
     "Dr. Jahangir Khan": {
       "doctor_id": 228958,
