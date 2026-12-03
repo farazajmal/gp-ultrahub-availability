@@ -759,32 +759,10 @@
       ],
       "profile_url": "https://www.hotdoc.com.au/medical-centres/calliope-QLD-4680/outback-gp/doctors/dr-aisha-asghar-1",
       "booking_url": "https://www.hotdoc.com.au/medical-centres/calliope-QLD-4680/outback-gp/doctors/dr-aisha-asghar-1",
-      "availability_patches": [
-        {
-          "date": "2026-12-08",
-          "day_name": "Tuesday",
-          "date_label": "Tuesday, Dec 08",
-          "start_time": "1:00 pm",
-          "end_time": "2:30 pm",
-          "time_range": "1:00 pm - 2:30 pm",
-          "display": "1:00 pm - 2:30 pm",
-          "display_full": "Tuesday, Dec 08: 1:00 pm - 2:30 pm"
-        }
-      ],
-      "patches": [
-        {
-          "date": "2026-12-08",
-          "day_name": "Tuesday",
-          "date_label": "Tuesday, Dec 08",
-          "start_time": "1:00 pm",
-          "end_time": "2:30 pm",
-          "time_range": "1:00 pm - 2:30 pm",
-          "display": "1:00 pm - 2:30 pm",
-          "display_full": "Tuesday, Dec 08: 1:00 pm - 2:30 pm"
-        }
-      ],
-      "scrape_status": "ok",
-      "availability": "Tuesday, Dec 08 from 1:00 pm - 2:30 pm"
+      "availability_patches": [],
+      "patches": [],
+      "scrape_status": "no_availability",
+      "availability": "Call clinic to book"
     },
     "Dr. Arif": {
       "doctor_id": 232607,
@@ -1296,11 +1274,11 @@
           "date": "2026-12-04",
           "day_name": "Friday",
           "date_label": "Friday, Dec 04",
-          "start_time": "10:30 am",
+          "start_time": "11:00 am",
           "end_time": "3:20 pm",
-          "time_range": "10:30 am - 3:20 pm",
-          "display": "10:30 am - 3:20 pm",
-          "display_full": "Friday, Dec 04: 10:30 am - 3:20 pm"
+          "time_range": "11:00 am - 3:20 pm",
+          "display": "11:00 am - 3:20 pm",
+          "display_full": "Friday, Dec 04: 11:00 am - 3:20 pm"
         },
         {
           "date": "2026-12-07",
@@ -1328,11 +1306,11 @@
           "date": "2026-12-04",
           "day_name": "Friday",
           "date_label": "Friday, Dec 04",
-          "start_time": "10:30 am",
+          "start_time": "11:00 am",
           "end_time": "3:20 pm",
-          "time_range": "10:30 am - 3:20 pm",
-          "display": "10:30 am - 3:20 pm",
-          "display_full": "Friday, Dec 04: 10:30 am - 3:20 pm"
+          "time_range": "11:00 am - 3:20 pm",
+          "display": "11:00 am - 3:20 pm",
+          "display_full": "Friday, Dec 04: 11:00 am - 3:20 pm"
         },
         {
           "date": "2026-12-07",
@@ -1356,7 +1334,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 04 from 10:30 am - 3:20 pm"
+      "availability": "Friday, Dec 04 from 11:00 am - 3:20 pm"
     },
     "Dr. Aasma Sheraz": {
       "doctor_id": 242874,
@@ -1409,11 +1387,11 @@
           "date": "2026-12-04",
           "day_name": "Friday",
           "date_label": "Friday, Dec 04",
-          "start_time": "12:50 pm",
+          "start_time": "1:00 pm",
           "end_time": "5:20 pm",
-          "time_range": "12:50 pm - 5:20 pm",
-          "display": "12:50 pm - 5:20 pm",
-          "display_full": "Friday, Dec 04: 12:50 pm - 5:20 pm"
+          "time_range": "1:00 pm - 5:20 pm",
+          "display": "1:00 pm - 5:20 pm",
+          "display_full": "Friday, Dec 04: 1:00 pm - 5:20 pm"
         },
         {
           "date": "2026-12-07",
@@ -1441,11 +1419,11 @@
           "date": "2026-12-04",
           "day_name": "Friday",
           "date_label": "Friday, Dec 04",
-          "start_time": "12:50 pm",
+          "start_time": "1:00 pm",
           "end_time": "5:20 pm",
-          "time_range": "12:50 pm - 5:20 pm",
-          "display": "12:50 pm - 5:20 pm",
-          "display_full": "Friday, Dec 04: 12:50 pm - 5:20 pm"
+          "time_range": "1:00 pm - 5:20 pm",
+          "display": "1:00 pm - 5:20 pm",
+          "display_full": "Friday, Dec 04: 1:00 pm - 5:20 pm"
         },
         {
           "date": "2026-12-07",
@@ -1469,7 +1447,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 04 from 12:50 pm - 5:20 pm"
+      "availability": "Friday, Dec 04 from 1:00 pm - 5:20 pm"
     },
     "Dr. Jahangir Khan": {
       "doctor_id": 228958,
