@@ -682,10 +682,10 @@
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 08",
           "start_time": "7:45 am",
-          "end_time": "2:15 pm",
-          "time_range": "7:45 am - 2:15 pm",
-          "display": "7:45 am - 2:15 pm",
-          "display_full": "Tuesday, Dec 08: 7:45 am - 2:15 pm"
+          "end_time": "2:00 pm",
+          "time_range": "7:45 am - 2:00 pm",
+          "display": "7:45 am - 2:00 pm",
+          "display_full": "Tuesday, Dec 08: 7:45 am - 2:00 pm"
         },
         {
           "date": "2026-12-09",
@@ -714,10 +714,10 @@
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 08",
           "start_time": "7:45 am",
-          "end_time": "2:15 pm",
-          "time_range": "7:45 am - 2:15 pm",
-          "display": "7:45 am - 2:15 pm",
-          "display_full": "Tuesday, Dec 08: 7:45 am - 2:15 pm"
+          "end_time": "2:00 pm",
+          "time_range": "7:45 am - 2:00 pm",
+          "display": "7:45 am - 2:00 pm",
+          "display_full": "Tuesday, Dec 08: 7:45 am - 2:00 pm"
         },
         {
           "date": "2026-12-09",
