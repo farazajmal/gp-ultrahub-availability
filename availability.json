@@ -44,8 +44,8 @@
       "gender": "Male",
       "qualifications": [
         "Dip Occ Med (RCPI)",
-        "MRCGP",
-        "MBBS"
+        "MBBS",
+        "MRCGP"
       ],
       "areas_of_interest": [
         "Family Medicine",
@@ -165,10 +165,10 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MRCGP",
-        "MCPS",
         "MCPS (Family Medicine)",
-        "MBBS"
+        "MBBS",
+        "MCPS",
+        "MRCGP"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -219,11 +219,11 @@
           "date": "2026-12-07",
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
-          "start_time": "1:30 pm",
+          "start_time": "11:45 am",
           "end_time": "1:45 pm",
-          "time_range": "1:30 pm - 1:45 pm",
-          "display": "1:30 pm - 1:45 pm",
-          "display_full": "Monday, Dec 07: 1:30 pm - 1:45 pm"
+          "time_range": "11:45 am - 1:45 pm",
+          "display": "11:45 am - 1:45 pm",
+          "display_full": "Monday, Dec 07: 11:45 am - 1:45 pm"
         },
         {
           "date": "2026-12-08",
@@ -261,11 +261,11 @@
           "date": "2026-12-07",
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
-          "start_time": "1:30 pm",
+          "start_time": "11:45 am",
           "end_time": "1:45 pm",
-          "time_range": "1:30 pm - 1:45 pm",
-          "display": "1:30 pm - 1:45 pm",
-          "display_full": "Monday, Dec 07: 1:30 pm - 1:45 pm"
+          "time_range": "11:45 am - 1:45 pm",
+          "display": "11:45 am - 1:45 pm",
+          "display_full": "Monday, Dec 07: 11:45 am - 1:45 pm"
         },
         {
           "date": "2026-12-08",
@@ -299,8 +299,8 @@
       "gender": "Male",
       "qualifications": [
         "General Practitioner",
-        "DFM",
         "MRCGP",
+        "DFM",
         "MCPS",
         "MBBS"
       ],
@@ -340,11 +340,11 @@
           "date": "2026-12-05",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 05",
-          "start_time": "12:45 pm",
+          "start_time": "1:30 pm",
           "end_time": "3:45 pm",
-          "time_range": "12:45 pm - 3:45 pm",
-          "display": "12:45 pm - 3:45 pm",
-          "display_full": "Saturday, Dec 05: 12:45 pm - 3:45 pm"
+          "time_range": "1:30 pm - 3:45 pm",
+          "display": "1:30 pm - 3:45 pm",
+          "display_full": "Saturday, Dec 05: 1:30 pm - 3:45 pm"
         },
         {
           "date": "2026-12-07",
@@ -382,11 +382,11 @@
           "date": "2026-12-05",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 05",
-          "start_time": "12:45 pm",
+          "start_time": "1:30 pm",
           "end_time": "3:45 pm",
-          "time_range": "12:45 pm - 3:45 pm",
-          "display": "12:45 pm - 3:45 pm",
-          "display_full": "Saturday, Dec 05: 12:45 pm - 3:45 pm"
+          "time_range": "1:30 pm - 3:45 pm",
+          "display": "1:30 pm - 3:45 pm",
+          "display_full": "Saturday, Dec 05: 1:30 pm - 3:45 pm"
         },
         {
           "date": "2026-12-07",
@@ -420,7 +420,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Saturday, Dec 05 from 12:45 pm - 3:45 pm"
+      "availability": "Saturday, Dec 05 from 1:30 pm - 3:45 pm"
     },
     "Dr. Arif": {
       "doctor_id": 231388,
@@ -539,9 +539,9 @@
       "provider_type": "Physiotherapist",
       "gender": "Female",
       "qualifications": [
+        "MBBS",
         "MRCGP",
-        "MCPS (Family Medicine)",
-        "MBBS"
+        "MCPS (Family Medicine)"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -781,16 +781,6 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/calliope-QLD-4680/outback-gp/doctors/dr-aisha-asghar-1",
       "availability_patches": [
         {
-          "date": "2026-12-07",
-          "day_name": "Monday",
-          "date_label": "Monday, Dec 07",
-          "start_time": "1:00 pm",
-          "end_time": "1:00 pm",
-          "time_range": "1:00 pm",
-          "display": "1:00 pm",
-          "display_full": "Monday, Dec 07: 1:00 pm"
-        },
-        {
           "date": "2026-12-09",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
@@ -803,16 +793,6 @@
       ],
       "patches": [
         {
-          "date": "2026-12-07",
-          "day_name": "Monday",
-          "date_label": "Monday, Dec 07",
-          "start_time": "1:00 pm",
-          "end_time": "1:00 pm",
-          "time_range": "1:00 pm",
-          "display": "1:00 pm",
-          "display_full": "Monday, Dec 07: 1:00 pm"
-        },
-        {
           "date": "2026-12-09",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
@@ -824,7 +804,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 07 from 1:00 pm"
+      "availability": "Wednesday, Dec 09 from 1:15 pm - 2:30 pm"
     },
     "Dr. Arif": {
       "doctor_id": 232607,
@@ -865,11 +845,11 @@
           "date": "2026-12-05",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 05",
-          "start_time": "2:45 pm",
+          "start_time": "9:45 am",
           "end_time": "3:15 pm",
-          "time_range": "2:45 pm - 3:15 pm",
-          "display": "2:45 pm - 3:15 pm",
-          "display_full": "Saturday, Dec 05: 2:45 pm - 3:15 pm"
+          "time_range": "9:45 am - 3:15 pm",
+          "display": "9:45 am - 3:15 pm",
+          "display_full": "Saturday, Dec 05: 9:45 am - 3:15 pm"
         },
         {
           "date": "2026-12-07",
@@ -897,11 +877,11 @@
           "date": "2026-12-05",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 05",
-          "start_time": "2:45 pm",
+          "start_time": "9:45 am",
           "end_time": "3:15 pm",
-          "time_range": "2:45 pm - 3:15 pm",
-          "display": "2:45 pm - 3:15 pm",
-          "display_full": "Saturday, Dec 05: 2:45 pm - 3:15 pm"
+          "time_range": "9:45 am - 3:15 pm",
+          "display": "9:45 am - 3:15 pm",
+          "display_full": "Saturday, Dec 05: 9:45 am - 3:15 pm"
         },
         {
           "date": "2026-12-07",
@@ -925,7 +905,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Saturday, Dec 05 from 2:45 pm - 3:15 pm"
+      "availability": "Saturday, Dec 05 from 9:45 am - 3:15 pm"
     },
     "Dr. Saiqa Syeda": {
       "doctor_id": 129248,
@@ -989,8 +969,8 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MRCGP",
-        "MBBS"
+        "MBBS",
+        "MRCGP"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -1028,11 +1008,11 @@
           "date": "2026-12-05",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 05",
-          "start_time": "1:45 pm",
+          "start_time": "10:30 am",
           "end_time": "3:45 pm",
-          "time_range": "1:45 pm - 3:45 pm",
-          "display": "1:45 pm - 3:45 pm",
-          "display_full": "Saturday, Dec 05: 1:45 pm - 3:45 pm"
+          "time_range": "10:30 am - 3:45 pm",
+          "display": "10:30 am - 3:45 pm",
+          "display_full": "Saturday, Dec 05: 10:30 am - 3:45 pm"
         },
         {
           "date": "2026-12-07",
@@ -1060,11 +1040,11 @@
           "date": "2026-12-05",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 05",
-          "start_time": "1:45 pm",
+          "start_time": "10:30 am",
           "end_time": "3:45 pm",
-          "time_range": "1:45 pm - 3:45 pm",
-          "display": "1:45 pm - 3:45 pm",
-          "display_full": "Saturday, Dec 05: 1:45 pm - 3:45 pm"
+          "time_range": "10:30 am - 3:45 pm",
+          "display": "10:30 am - 3:45 pm",
+          "display_full": "Saturday, Dec 05: 10:30 am - 3:45 pm"
         },
         {
           "date": "2026-12-07",
@@ -1088,7 +1068,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Saturday, Dec 05 from 1:45 pm - 3:45 pm"
+      "availability": "Saturday, Dec 05 from 10:30 am - 3:45 pm"
     }
   },
   "Burnett Heads": {
@@ -1447,8 +1427,8 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MRCGP",
         "MBBS",
+        "MRCGP",
         "MRCPG"
       ],
       "areas_of_interest": [
