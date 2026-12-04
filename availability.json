@@ -1028,11 +1028,11 @@
           "date": "2026-12-05",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 05",
-          "start_time": "1:15 pm",
+          "start_time": "1:45 pm",
           "end_time": "3:45 pm",
-          "time_range": "1:15 pm - 3:45 pm",
-          "display": "1:15 pm - 3:45 pm",
-          "display_full": "Saturday, Dec 05: 1:15 pm - 3:45 pm"
+          "time_range": "1:45 pm - 3:45 pm",
+          "display": "1:45 pm - 3:45 pm",
+          "display_full": "Saturday, Dec 05: 1:45 pm - 3:45 pm"
         },
         {
           "date": "2026-12-07",
@@ -1060,11 +1060,11 @@
           "date": "2026-12-05",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 05",
-          "start_time": "1:15 pm",
+          "start_time": "1:45 pm",
           "end_time": "3:45 pm",
-          "time_range": "1:15 pm - 3:45 pm",
-          "display": "1:15 pm - 3:45 pm",
-          "display_full": "Saturday, Dec 05: 1:15 pm - 3:45 pm"
+          "time_range": "1:45 pm - 3:45 pm",
+          "display": "1:45 pm - 3:45 pm",
+          "display_full": "Saturday, Dec 05: 1:45 pm - 3:45 pm"
         },
         {
           "date": "2026-12-07",
@@ -1088,7 +1088,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Saturday, Dec 05 from 1:15 pm - 3:45 pm"
+      "availability": "Saturday, Dec 05 from 1:45 pm - 3:45 pm"
     }
   },
   "Burnett Heads": {
