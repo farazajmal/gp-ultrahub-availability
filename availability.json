@@ -229,11 +229,11 @@
           "date": "2026-12-08",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 08",
-          "start_time": "7:15 am",
+          "start_time": "8:00 am",
           "end_time": "2:30 pm",
-          "time_range": "7:15 am - 2:30 pm",
-          "display": "7:15 am - 2:30 pm",
-          "display_full": "Tuesday, Dec 08: 7:15 am - 2:30 pm"
+          "time_range": "8:00 am - 2:30 pm",
+          "display": "8:00 am - 2:30 pm",
+          "display_full": "Tuesday, Dec 08: 8:00 am - 2:30 pm"
         },
         {
           "date": "2026-12-09",
@@ -271,11 +271,11 @@
           "date": "2026-12-08",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 08",
-          "start_time": "7:15 am",
+          "start_time": "8:00 am",
           "end_time": "2:30 pm",
-          "time_range": "7:15 am - 2:30 pm",
-          "display": "7:15 am - 2:30 pm",
-          "display_full": "Tuesday, Dec 08: 7:15 am - 2:30 pm"
+          "time_range": "8:00 am - 2:30 pm",
+          "display": "8:00 am - 2:30 pm",
+          "display_full": "Tuesday, Dec 08: 8:00 am - 2:30 pm"
         },
         {
           "date": "2026-12-09",
@@ -442,10 +442,10 @@
           "day_name": "Sunday",
           "date_label": "Sunday, Dec 06",
           "start_time": "11:45 am",
-          "end_time": "3:30 pm",
-          "time_range": "11:45 am - 3:30 pm",
-          "display": "11:45 am - 3:30 pm",
-          "display_full": "Sunday, Dec 06: 11:45 am - 3:30 pm"
+          "end_time": "3:15 pm",
+          "time_range": "11:45 am - 3:15 pm",
+          "display": "11:45 am - 3:15 pm",
+          "display_full": "Sunday, Dec 06: 11:45 am - 3:15 pm"
         }
       ],
       "patches": [
@@ -454,14 +454,14 @@
           "day_name": "Sunday",
           "date_label": "Sunday, Dec 06",
           "start_time": "11:45 am",
-          "end_time": "3:30 pm",
-          "time_range": "11:45 am - 3:30 pm",
-          "display": "11:45 am - 3:30 pm",
-          "display_full": "Sunday, Dec 06: 11:45 am - 3:30 pm"
+          "end_time": "3:15 pm",
+          "time_range": "11:45 am - 3:15 pm",
+          "display": "11:45 am - 3:15 pm",
+          "display_full": "Sunday, Dec 06: 11:45 am - 3:15 pm"
         }
       ],
       "scrape_status": "ok",
-      "availability": "Sunday, Dec 06 from 11:45 am - 3:30 pm"
+      "availability": "Sunday, Dec 06 from 11:45 am - 3:15 pm"
     },
     "Dr. Bushra Khan": {
       "doctor_id": 195622,
@@ -988,11 +988,11 @@
           "date": "2026-12-05",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 05",
-          "start_time": "2:30 pm",
+          "start_time": "2:45 pm",
           "end_time": "3:45 pm",
-          "time_range": "2:30 pm - 3:45 pm",
-          "display": "2:30 pm - 3:45 pm",
-          "display_full": "Saturday, Dec 05: 2:30 pm - 3:45 pm"
+          "time_range": "2:45 pm - 3:45 pm",
+          "display": "2:45 pm - 3:45 pm",
+          "display_full": "Saturday, Dec 05: 2:45 pm - 3:45 pm"
         },
         {
           "date": "2026-12-07",
@@ -1020,11 +1020,11 @@
           "date": "2026-12-05",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 05",
-          "start_time": "2:30 pm",
+          "start_time": "2:45 pm",
           "end_time": "3:45 pm",
-          "time_range": "2:30 pm - 3:45 pm",
-          "display": "2:30 pm - 3:45 pm",
-          "display_full": "Saturday, Dec 05: 2:30 pm - 3:45 pm"
+          "time_range": "2:45 pm - 3:45 pm",
+          "display": "2:45 pm - 3:45 pm",
+          "display_full": "Saturday, Dec 05: 2:45 pm - 3:45 pm"
         },
         {
           "date": "2026-12-07",
@@ -1048,7 +1048,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Saturday, Dec 05 from 2:30 pm - 3:45 pm"
+      "availability": "Saturday, Dec 05 from 2:45 pm - 3:45 pm"
     }
   },
   "Burnett Heads": {
@@ -1316,11 +1316,11 @@
           "date": "2026-12-07",
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
-          "start_time": "4:20 pm",
+          "start_time": "5:00 pm",
           "end_time": "6:40 pm",
-          "time_range": "4:20 pm - 6:40 pm",
-          "display": "4:20 pm - 6:40 pm",
-          "display_full": "Monday, Dec 07: 4:20 pm - 6:40 pm"
+          "time_range": "5:00 pm - 6:40 pm",
+          "display": "5:00 pm - 6:40 pm",
+          "display_full": "Monday, Dec 07: 5:00 pm - 6:40 pm"
         },
         {
           "date": "2026-12-08",
@@ -1348,11 +1348,11 @@
           "date": "2026-12-07",
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
-          "start_time": "4:20 pm",
+          "start_time": "5:00 pm",
           "end_time": "6:40 pm",
-          "time_range": "4:20 pm - 6:40 pm",
-          "display": "4:20 pm - 6:40 pm",
-          "display_full": "Monday, Dec 07: 4:20 pm - 6:40 pm"
+          "time_range": "5:00 pm - 6:40 pm",
+          "display": "5:00 pm - 6:40 pm",
+          "display_full": "Monday, Dec 07: 5:00 pm - 6:40 pm"
         },
         {
           "date": "2026-12-08",
@@ -1376,7 +1376,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 07 from 4:20 pm - 6:40 pm"
+      "availability": "Monday, Dec 07 from 5:00 pm - 6:40 pm"
     },
     "Dr. Aasma Sheraz": {
       "doctor_id": 242874,
