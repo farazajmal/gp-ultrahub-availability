@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-05 07:00:51 PM",
+    "last_updated": "2026-12-05 10:31:10 PM",
     "total_clinics": 4,
     "clinics": {
         "Gladstone": [
@@ -42,9 +42,9 @@
                 "provider_type": "GP",
                 "gender": "Male",
                 "qualifications": [
-                    "Dip Occ Med (RCPI)",
+                    "MRCGP",
                     "MBBS",
-                    "MRCGP"
+                    "Dip Occ Med (RCPI)"
                 ],
                 "areas_of_interest": [
                     "Family Medicine",
@@ -94,10 +94,10 @@
                 "provider_type": "GP",
                 "gender": "Female",
                 "qualifications": [
-                    "MCPS (Family Medicine)",
                     "MCPS",
+                    "MRCGP",
                     "MBBS",
-                    "MRCGP"
+                    "MCPS (Family Medicine)"
                 ],
                 "areas_of_interest": [
                     "Women’s health",
@@ -142,10 +142,10 @@
                 "gender": "Male",
                 "qualifications": [
                     "MCPS",
-                    "MBBS",
-                    "DFM",
+                    "General Practitioner",
                     "MRCGP",
-                    "General Practitioner"
+                    "MBBS",
+                    "DFM"
                 ],
                 "areas_of_interest": [
                     "Chronic disease management",
@@ -267,8 +267,8 @@
                 "gender": "Female",
                 "qualifications": [
                     "MCPS (Family Medicine)",
-                    "MBBS",
-                    "MRCGP"
+                    "MRCGP",
+                    "MBBS"
                 ],
                 "areas_of_interest": [
                     "Women’s health",
@@ -522,8 +522,8 @@
                 "provider_type": "GP",
                 "gender": "Female",
                 "qualifications": [
-                    "MBBS",
-                    "MRCGP"
+                    "MRCGP",
+                    "MBBS"
                 ],
                 "areas_of_interest": [
                     "Women’s health",
@@ -748,9 +748,9 @@
                 "provider_type": "GP",
                 "gender": "Female",
                 "qualifications": [
-                    "MRCPG",
+                    "MRCGP",
                     "MBBS",
-                    "MRCGP"
+                    "MRCPG"
                 ],
                 "areas_of_interest": [
                     "Women’s health",
