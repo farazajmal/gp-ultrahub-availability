@@ -651,11 +651,11 @@
           "date": "2026-12-07",
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
-          "start_time": "11:15 am",
+          "start_time": "12:45 pm",
           "end_time": "12:45 pm",
-          "time_range": "11:15 am - 12:45 pm",
-          "display": "11:15 am - 12:45 pm",
-          "display_full": "Monday, Dec 07: 11:15 am - 12:45 pm"
+          "time_range": "12:45 pm",
+          "display": "12:45 pm",
+          "display_full": "Monday, Dec 07: 12:45 pm"
         },
         {
           "date": "2026-12-08",
@@ -683,11 +683,11 @@
           "date": "2026-12-07",
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
-          "start_time": "11:15 am",
+          "start_time": "12:45 pm",
           "end_time": "12:45 pm",
-          "time_range": "11:15 am - 12:45 pm",
-          "display": "11:15 am - 12:45 pm",
-          "display_full": "Monday, Dec 07: 11:15 am - 12:45 pm"
+          "time_range": "12:45 pm",
+          "display": "12:45 pm",
+          "display_full": "Monday, Dec 07: 12:45 pm"
         },
         {
           "date": "2026-12-08",
@@ -711,7 +711,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 07 from 11:15 am - 12:45 pm"
+      "availability": "Monday, Dec 07 from 12:45 pm"
     },
     "Dr. Aisha Asghar": {
       "doctor_id": 150207,
