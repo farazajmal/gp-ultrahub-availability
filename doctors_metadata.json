@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-05 07:00:54 AM",
+    "last_updated": "2026-12-05 07:00:51 PM",
     "total_clinics": 4,
     "clinics": {
         "Gladstone": [
@@ -143,9 +143,9 @@
                 "qualifications": [
                     "MCPS",
                     "MBBS",
-                    "General Practitioner",
                     "DFM",
-                    "MRCGP"
+                    "MRCGP",
+                    "General Practitioner"
                 ],
                 "areas_of_interest": [
                     "Chronic disease management",
