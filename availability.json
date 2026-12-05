@@ -43,9 +43,9 @@
       "provider_type": "GP",
       "gender": "Male",
       "qualifications": [
-        "Dip Occ Med (RCPI)",
+        "MRCGP",
         "MBBS",
-        "MRCGP"
+        "Dip Occ Med (RCPI)"
       ],
       "areas_of_interest": [
         "Family Medicine",
@@ -185,10 +185,10 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MCPS (Family Medicine)",
         "MCPS",
+        "MRCGP",
         "MBBS",
-        "MRCGP"
+        "MCPS (Family Medicine)"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -230,10 +230,10 @@
           "day_name": "Sunday",
           "date_label": "Sunday, Dec 06",
           "start_time": "2:30 pm",
-          "end_time": "2:45 pm",
-          "time_range": "2:30 pm - 2:45 pm",
-          "display": "2:30 pm - 2:45 pm",
-          "display_full": "Sunday, Dec 06: 2:30 pm - 2:45 pm"
+          "end_time": "2:30 pm",
+          "time_range": "2:30 pm",
+          "display": "2:30 pm",
+          "display_full": "Sunday, Dec 06: 2:30 pm"
         },
         {
           "date": "2026-12-07",
@@ -282,10 +282,10 @@
           "day_name": "Sunday",
           "date_label": "Sunday, Dec 06",
           "start_time": "2:30 pm",
-          "end_time": "2:45 pm",
-          "time_range": "2:30 pm - 2:45 pm",
-          "display": "2:30 pm - 2:45 pm",
-          "display_full": "Sunday, Dec 06: 2:30 pm - 2:45 pm"
+          "end_time": "2:30 pm",
+          "time_range": "2:30 pm",
+          "display": "2:30 pm",
+          "display_full": "Sunday, Dec 06: 2:30 pm"
         },
         {
           "date": "2026-12-07",
@@ -329,7 +329,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Sunday, Dec 06 from 2:30 pm - 2:45 pm"
+      "availability": "Sunday, Dec 06 from 2:30 pm"
     },
     "Dr. Nasim Ullah": {
       "doctor_id": 246027,
@@ -339,10 +339,10 @@
       "gender": "Male",
       "qualifications": [
         "MCPS",
-        "MBBS",
-        "DFM",
+        "General Practitioner",
         "MRCGP",
-        "General Practitioner"
+        "MBBS",
+        "DFM"
       ],
       "areas_of_interest": [
         "Chronic disease management",
@@ -481,11 +481,11 @@
           "date": "2026-12-06",
           "day_name": "Sunday",
           "date_label": "Sunday, Dec 06",
-          "start_time": "1:30 pm",
+          "start_time": "2:15 pm",
           "end_time": "3:15 pm",
-          "time_range": "1:30 pm - 3:15 pm",
-          "display": "1:30 pm - 3:15 pm",
-          "display_full": "Sunday, Dec 06: 1:30 pm - 3:15 pm"
+          "time_range": "2:15 pm - 3:15 pm",
+          "display": "2:15 pm - 3:15 pm",
+          "display_full": "Sunday, Dec 06: 2:15 pm - 3:15 pm"
         }
       ],
       "patches": [
@@ -493,15 +493,15 @@
           "date": "2026-12-06",
           "day_name": "Sunday",
           "date_label": "Sunday, Dec 06",
-          "start_time": "1:30 pm",
+          "start_time": "2:15 pm",
           "end_time": "3:15 pm",
-          "time_range": "1:30 pm - 3:15 pm",
-          "display": "1:30 pm - 3:15 pm",
-          "display_full": "Sunday, Dec 06: 1:30 pm - 3:15 pm"
+          "time_range": "2:15 pm - 3:15 pm",
+          "display": "2:15 pm - 3:15 pm",
+          "display_full": "Sunday, Dec 06: 2:15 pm - 3:15 pm"
         }
       ],
       "scrape_status": "ok",
-      "availability": "Sunday, Dec 06 from 1:30 pm - 3:15 pm"
+      "availability": "Sunday, Dec 06 from 2:15 pm - 3:15 pm"
     },
     "Dr. Bushra Khan": {
       "doctor_id": 195622,
@@ -560,8 +560,8 @@
       "gender": "Female",
       "qualifications": [
         "MCPS (Family Medicine)",
-        "MBBS",
-        "MRCGP"
+        "MRCGP",
+        "MBBS"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -1011,8 +1011,8 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MBBS",
-        "MRCGP"
+        "MRCGP",
+        "MBBS"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -1509,9 +1509,9 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MRCPG",
+        "MRCGP",
         "MBBS",
-        "MRCGP"
+        "MRCPG"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -1554,10 +1554,10 @@
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
           "start_time": "12:10 pm",
-          "end_time": "3:40 pm",
-          "time_range": "12:10 pm - 3:40 pm",
-          "display": "12:10 pm - 3:40 pm",
-          "display_full": "Monday, Dec 07: 12:10 pm - 3:40 pm"
+          "end_time": "3:20 pm",
+          "time_range": "12:10 pm - 3:20 pm",
+          "display": "12:10 pm - 3:20 pm",
+          "display_full": "Monday, Dec 07: 12:10 pm - 3:20 pm"
         },
         {
           "date": "2026-12-08",
@@ -1596,10 +1596,10 @@
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
           "start_time": "12:10 pm",
-          "end_time": "3:40 pm",
-          "time_range": "12:10 pm - 3:40 pm",
-          "display": "12:10 pm - 3:40 pm",
-          "display_full": "Monday, Dec 07: 12:10 pm - 3:40 pm"
+          "end_time": "3:20 pm",
+          "time_range": "12:10 pm - 3:20 pm",
+          "display": "12:10 pm - 3:20 pm",
+          "display_full": "Monday, Dec 07: 12:10 pm - 3:20 pm"
         },
         {
           "date": "2026-12-08",
@@ -1633,7 +1633,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 07 from 12:10 pm - 3:40 pm"
+      "availability": "Monday, Dec 07 from 12:10 pm - 3:20 pm"
     },
     "Dr. Jahangir Khan": {
       "doctor_id": 228958,
