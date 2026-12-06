@@ -185,9 +185,9 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
+        "MCPS",
         "MRCGP",
         "MBBS",
-        "MCPS",
         "MCPS (Family Medicine)"
       ],
       "areas_of_interest": [
@@ -318,11 +318,11 @@
       "provider_type": "GP",
       "gender": "Male",
       "qualifications": [
+        "MCPS",
         "General Practitioner",
-        "DFM",
         "MRCGP",
-        "MBBS",
-        "MCPS"
+        "DFM",
+        "MBBS"
       ],
       "areas_of_interest": [
         "Chronic disease management",
@@ -442,327 +442,6 @@
       "scrape_status": "ok",
       "availability": "Monday, Dec 07 from 1:00 pm - 6:45 pm"
     },
-    "Dr. Arif": {
-      "doctor_id": 231388,
-      "doctor": "Dr. Arif",
-      "role": "General Practitioner",
-      "provider_type": "GP",
-      "gender": "Male",
-      "qualifications": [
-        "MRCGP",
-        "MBBS"
-      ],
-      "areas_of_interest": [],
-      "bio": "Dr. Muhammad Arif is a distinguished General Practitioner with\u00a0over 15 years ofinternational clinical experience\u00a0in\u00a0General Practice and Internal Medicine, gained through service in reputable healthcare institutions across diverse healthcare settings. He holds an\u00a0MBBS degree\u00a0and the esteemed\u00a0MRCGP qualification, underscoring his strong clinical foundation and commitment to excellence in primary care. His areas of expertise include the\u00a0comprehensive management of acute and chronic healthconditions,delivered through a patient-centred, evidence-based approach that prioritises safety and continuity of care. Dr. Arif\u2019s clinical strengths also encompass\u00a0child health,\u00a0preventive care, and the evaluation and management of\u00a0mental health conditions, ensuring holistic and equitable care for patients of all ages. With extensive multicultural experience and an unwavering dedication to ongoing professional development, Dr. Muhammad Arif continues to provide high-quality primary healthcare grounded in compassion, clinical precision, and ethical practice. Gladstone",
-      "clinic": "Gladstone",
-      "clinic_id": "15111",
-      "clinic_slug": "gp-ultra-hub-gladstone",
-      "doctor_slug": "dr-arif-1",
-      "availability_type_ids": [
-        "1347562",
-        "1347773",
-        "1373538",
-        "1591406",
-        "1347773",
-        "1347562",
-        "1347773",
-        "1347773",
-        "1373537",
-        "1347562",
-        "1591606",
-        "1591614",
-        "1591635",
-        "1591637"
-      ],
-      "profile_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-arif-1",
-      "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-arif-1",
-      "availability_patches": [
-        {
-          "date": "2026-12-10",
-          "day_name": "Thursday",
-          "date_label": "Thursday, Dec 10",
-          "start_time": "1:15 pm",
-          "end_time": "2:30 pm",
-          "time_range": "1:15 pm - 2:30 pm",
-          "display": "1:15 pm - 2:30 pm",
-          "display_full": "Thursday, Dec 10: 1:15 pm - 2:30 pm"
-        },
-        {
-          "date": "2026-12-11",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 11",
-          "start_time": "7:00 am",
-          "end_time": "2:45 pm",
-          "time_range": "7:00 am - 2:45 pm",
-          "display": "7:00 am - 2:45 pm",
-          "display_full": "Friday, Dec 11: 7:00 am - 2:45 pm"
-        },
-        {
-          "date": "2026-12-08",
-          "day_name": "Tuesday",
-          "date_label": "Tuesday, Dec 08",
-          "start_time": "8:00 am",
-          "end_time": "2:30 pm",
-          "time_range": "8:00 am - 2:30 pm",
-          "display": "8:00 am - 2:30 pm",
-          "display_full": "Tuesday, Dec 08: 8:00 am - 2:30 pm"
-        },
-        {
-          "date": "2026-12-09",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 09",
-          "start_time": "9:15 am",
-          "end_time": "2:45 pm",
-          "time_range": "9:15 am - 2:45 pm",
-          "display": "9:15 am - 2:45 pm",
-          "display_full": "Wednesday, Dec 09: 9:15 am - 2:45 pm"
-        },
-        {
-          "date": "2026-12-10",
-          "day_name": "Thursday",
-          "date_label": "Thursday, Dec 10",
-          "start_time": "1:45 pm",
-          "end_time": "3:15 pm",
-          "time_range": "1:45 pm - 3:15 pm",
-          "display": "1:45 pm - 3:15 pm",
-          "display_full": "Thursday, Dec 10: 1:45 pm - 3:15 pm"
-        },
-        {
-          "date": "2026-12-11",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 11",
-          "start_time": "9:15 am",
-          "end_time": "4:15 pm",
-          "time_range": "9:15 am - 4:15 pm",
-          "display": "9:15 am - 4:15 pm",
-          "display_full": "Friday, Dec 11: 9:15 am - 4:15 pm"
-        },
-        {
-          "date": "2026-12-07",
-          "day_name": "Monday",
-          "date_label": "Monday, Dec 07",
-          "start_time": "1:00 pm",
-          "end_time": "6:45 pm",
-          "time_range": "1:00 pm - 6:45 pm",
-          "display": "1:00 pm - 6:45 pm",
-          "display_full": "Monday, Dec 07: 1:00 pm - 6:45 pm"
-        },
-        {
-          "date": "2026-12-08",
-          "day_name": "Tuesday",
-          "date_label": "Tuesday, Dec 08",
-          "start_time": "11:30 am",
-          "end_time": "6:45 pm",
-          "time_range": "11:30 am - 6:45 pm",
-          "display": "11:30 am - 6:45 pm",
-          "display_full": "Tuesday, Dec 08: 11:30 am - 6:45 pm"
-        },
-        {
-          "date": "2026-12-09",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 09",
-          "start_time": "12:15 pm",
-          "end_time": "6:45 pm",
-          "time_range": "12:15 pm - 6:45 pm",
-          "display": "12:15 pm - 6:45 pm",
-          "display_full": "Wednesday, Dec 09: 12:15 pm - 6:45 pm"
-        },
-        {
-          "date": "2026-12-11",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 11",
-          "start_time": "11:00 am",
-          "end_time": "6:45 pm",
-          "time_range": "11:00 am - 6:45 pm",
-          "display": "11:00 am - 6:45 pm",
-          "display_full": "Friday, Dec 11: 11:00 am - 6:45 pm"
-        },
-        {
-          "date": "2026-12-08",
-          "day_name": "Tuesday",
-          "date_label": "Tuesday, Dec 08",
-          "start_time": "9:15 am",
-          "end_time": "4:15 pm",
-          "time_range": "9:15 am - 4:15 pm",
-          "display": "9:15 am - 4:15 pm",
-          "display_full": "Tuesday, Dec 08: 9:15 am - 4:15 pm"
-        },
-        {
-          "date": "2026-12-09",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 09",
-          "start_time": "7:15 am",
-          "end_time": "2:30 pm",
-          "time_range": "7:15 am - 2:30 pm",
-          "display": "7:15 am - 2:30 pm",
-          "display_full": "Wednesday, Dec 09: 7:15 am - 2:30 pm"
-        },
-        {
-          "date": "2026-12-10",
-          "day_name": "Thursday",
-          "date_label": "Thursday, Dec 10",
-          "start_time": "9:00 am",
-          "end_time": "4:15 pm",
-          "time_range": "9:00 am - 4:15 pm",
-          "display": "9:00 am - 4:15 pm",
-          "display_full": "Thursday, Dec 10: 9:00 am - 4:15 pm"
-        },
-        {
-          "date": "2026-12-11",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 11",
-          "start_time": "8:45 am",
-          "end_time": "4:15 pm",
-          "time_range": "8:45 am - 4:15 pm",
-          "display": "8:45 am - 4:15 pm",
-          "display_full": "Friday, Dec 11: 8:45 am - 4:15 pm"
-        }
-      ],
-      "patches": [
-        {
-          "date": "2026-12-10",
-          "day_name": "Thursday",
-          "date_label": "Thursday, Dec 10",
-          "start_time": "1:15 pm",
-          "end_time": "2:30 pm",
-          "time_range": "1:15 pm - 2:30 pm",
-          "display": "1:15 pm - 2:30 pm",
-          "display_full": "Thursday, Dec 10: 1:15 pm - 2:30 pm"
-        },
-        {
-          "date": "2026-12-11",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 11",
-          "start_time": "7:00 am",
-          "end_time": "2:45 pm",
-          "time_range": "7:00 am - 2:45 pm",
-          "display": "7:00 am - 2:45 pm",
-          "display_full": "Friday, Dec 11: 7:00 am - 2:45 pm"
-        },
-        {
-          "date": "2026-12-08",
-          "day_name": "Tuesday",
-          "date_label": "Tuesday, Dec 08",
-          "start_time": "8:00 am",
-          "end_time": "2:30 pm",
-          "time_range": "8:00 am - 2:30 pm",
-          "display": "8:00 am - 2:30 pm",
-          "display_full": "Tuesday, Dec 08: 8:00 am - 2:30 pm"
-        },
-        {
-          "date": "2026-12-09",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 09",
-          "start_time": "9:15 am",
-          "end_time": "2:45 pm",
-          "time_range": "9:15 am - 2:45 pm",
-          "display": "9:15 am - 2:45 pm",
-          "display_full": "Wednesday, Dec 09: 9:15 am - 2:45 pm"
-        },
-        {
-          "date": "2026-12-10",
-          "day_name": "Thursday",
-          "date_label": "Thursday, Dec 10",
-          "start_time": "1:45 pm",
-          "end_time": "3:15 pm",
-          "time_range": "1:45 pm - 3:15 pm",
-          "display": "1:45 pm - 3:15 pm",
-          "display_full": "Thursday, Dec 10: 1:45 pm - 3:15 pm"
-        },
-        {
-          "date": "2026-12-11",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 11",
-          "start_time": "9:15 am",
-          "end_time": "4:15 pm",
-          "time_range": "9:15 am - 4:15 pm",
-          "display": "9:15 am - 4:15 pm",
-          "display_full": "Friday, Dec 11: 9:15 am - 4:15 pm"
-        },
-        {
-          "date": "2026-12-07",
-          "day_name": "Monday",
-          "date_label": "Monday, Dec 07",
-          "start_time": "1:00 pm",
-          "end_time": "6:45 pm",
-          "time_range": "1:00 pm - 6:45 pm",
-          "display": "1:00 pm - 6:45 pm",
-          "display_full": "Monday, Dec 07: 1:00 pm - 6:45 pm"
-        },
-        {
-          "date": "2026-12-08",
-          "day_name": "Tuesday",
-          "date_label": "Tuesday, Dec 08",
-          "start_time": "11:30 am",
-          "end_time": "6:45 pm",
-          "time_range": "11:30 am - 6:45 pm",
-          "display": "11:30 am - 6:45 pm",
-          "display_full": "Tuesday, Dec 08: 11:30 am - 6:45 pm"
-        },
-        {
-          "date": "2026-12-09",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 09",
-          "start_time": "12:15 pm",
-          "end_time": "6:45 pm",
-          "time_range": "12:15 pm - 6:45 pm",
-          "display": "12:15 pm - 6:45 pm",
-          "display_full": "Wednesday, Dec 09: 12:15 pm - 6:45 pm"
-        },
-        {
-          "date": "2026-12-11",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 11",
-          "start_time": "11:00 am",
-          "end_time": "6:45 pm",
-          "time_range": "11:00 am - 6:45 pm",
-          "display": "11:00 am - 6:45 pm",
-          "display_full": "Friday, Dec 11: 11:00 am - 6:45 pm"
-        },
-        {
-          "date": "2026-12-08",
-          "day_name": "Tuesday",
-          "date_label": "Tuesday, Dec 08",
-          "start_time": "9:15 am",
-          "end_time": "4:15 pm",
-          "time_range": "9:15 am - 4:15 pm",
-          "display": "9:15 am - 4:15 pm",
-          "display_full": "Tuesday, Dec 08: 9:15 am - 4:15 pm"
-        },
-        {
-          "date": "2026-12-09",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 09",
-          "start_time": "7:15 am",
-          "end_time": "2:30 pm",
-          "time_range": "7:15 am - 2:30 pm",
-          "display": "7:15 am - 2:30 pm",
-          "display_full": "Wednesday, Dec 09: 7:15 am - 2:30 pm"
-        },
-        {
-          "date": "2026-12-10",
-          "day_name": "Thursday",
-          "date_label": "Thursday, Dec 10",
-          "start_time": "9:00 am",
-          "end_time": "4:15 pm",
-          "time_range": "9:00 am - 4:15 pm",
-          "display": "9:00 am - 4:15 pm",
-          "display_full": "Thursday, Dec 10: 9:00 am - 4:15 pm"
-        },
-        {
-          "date": "2026-12-11",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 11",
-          "start_time": "8:45 am",
-          "end_time": "4:15 pm",
-          "time_range": "8:45 am - 4:15 pm",
-          "display": "8:45 am - 4:15 pm",
-          "display_full": "Friday, Dec 11: 8:45 am - 4:15 pm"
-        }
-      ],
-      "scrape_status": "ok",
-      "availability": "Thursday, Dec 10 from 1:15 pm - 2:30 pm and 1:45 pm - 3:15 pm and 9:00 am - 4:15 pm"
-    },
     "Dr. Bushra Khan": {
       "doctor_id": 195622,
       "doctor": "Dr. Bushra Khan",
@@ -819,9 +498,9 @@
       "provider_type": "Physiotherapist",
       "gender": "Female",
       "qualifications": [
+        "MRCGP",
         "MBBS",
-        "MCPS (Family Medicine)",
-        "MRCGP"
+        "MCPS (Family Medicine)"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -1187,21 +866,21 @@
           "date": "2026-12-07",
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
-          "start_time": "2:15 pm",
-          "end_time": "2:30 pm",
-          "time_range": "2:15 pm - 2:30 pm",
-          "display": "2:15 pm - 2:30 pm",
-          "display_full": "Monday, Dec 07: 2:15 pm - 2:30 pm"
+          "start_time": "2:30 pm",
+          "end_time": "5:15 pm",
+          "time_range": "2:30 pm - 5:15 pm",
+          "display": "2:30 pm - 5:15 pm",
+          "display_full": "Monday, Dec 07: 2:30 pm - 5:15 pm"
         },
         {
           "date": "2026-12-08",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 08",
           "start_time": "10:00 am",
-          "end_time": "5:00 pm",
-          "time_range": "10:00 am - 5:00 pm",
-          "display": "10:00 am - 5:00 pm",
-          "display_full": "Tuesday, Dec 08: 10:00 am - 5:00 pm"
+          "end_time": "4:45 pm",
+          "time_range": "10:00 am - 4:45 pm",
+          "display": "10:00 am - 4:45 pm",
+          "display_full": "Tuesday, Dec 08: 10:00 am - 4:45 pm"
         },
         {
           "date": "2026-12-10",
@@ -1229,21 +908,21 @@
           "date": "2026-12-07",
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
-          "start_time": "2:15 pm",
-          "end_time": "2:30 pm",
-          "time_range": "2:15 pm - 2:30 pm",
-          "display": "2:15 pm - 2:30 pm",
-          "display_full": "Monday, Dec 07: 2:15 pm - 2:30 pm"
+          "start_time": "2:30 pm",
+          "end_time": "5:15 pm",
+          "time_range": "2:30 pm - 5:15 pm",
+          "display": "2:30 pm - 5:15 pm",
+          "display_full": "Monday, Dec 07: 2:30 pm - 5:15 pm"
         },
         {
           "date": "2026-12-08",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 08",
           "start_time": "10:00 am",
-          "end_time": "5:00 pm",
-          "time_range": "10:00 am - 5:00 pm",
-          "display": "10:00 am - 5:00 pm",
-          "display_full": "Tuesday, Dec 08: 10:00 am - 5:00 pm"
+          "end_time": "4:45 pm",
+          "time_range": "10:00 am - 4:45 pm",
+          "display": "10:00 am - 4:45 pm",
+          "display_full": "Tuesday, Dec 08: 10:00 am - 4:45 pm"
         },
         {
           "date": "2026-12-10",
@@ -1267,7 +946,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 07 from 2:15 pm - 2:30 pm"
+      "availability": "Monday, Dec 07 from 2:30 pm - 5:15 pm"
     },
     "Dr. Saiqa Syeda": {
       "doctor_id": 129248,
@@ -1801,10 +1480,10 @@
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
           "start_time": "3:00 pm",
-          "end_time": "6:40 pm",
-          "time_range": "3:00 pm - 6:40 pm",
-          "display": "3:00 pm - 6:40 pm",
-          "display_full": "Monday, Dec 07: 3:00 pm - 6:40 pm"
+          "end_time": "3:00 pm",
+          "time_range": "3:00 pm",
+          "display": "3:00 pm",
+          "display_full": "Monday, Dec 07: 3:00 pm"
         },
         {
           "date": "2026-12-08",
@@ -1853,10 +1532,10 @@
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
           "start_time": "3:00 pm",
-          "end_time": "6:40 pm",
-          "time_range": "3:00 pm - 6:40 pm",
-          "display": "3:00 pm - 6:40 pm",
-          "display_full": "Monday, Dec 07: 3:00 pm - 6:40 pm"
+          "end_time": "3:00 pm",
+          "time_range": "3:00 pm",
+          "display": "3:00 pm",
+          "display_full": "Monday, Dec 07: 3:00 pm"
         },
         {
           "date": "2026-12-08",
@@ -1900,7 +1579,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 07 from 3:00 pm - 6:40 pm"
+      "availability": "Monday, Dec 07 from 3:00 pm"
     },
     "Dr. Aasma Sheraz": {
       "doctor_id": 242874,
@@ -1909,9 +1588,9 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
+        "MRCPG",
         "MRCGP",
-        "MBBS",
-        "MRCPG"
+        "MBBS"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
