@@ -236,16 +236,6 @@
           "display_full": "Sunday, Dec 06: 2:30 pm"
         },
         {
-          "date": "2026-12-07",
-          "day_name": "Monday",
-          "date_label": "Monday, Dec 07",
-          "start_time": "1:45 pm",
-          "end_time": "1:45 pm",
-          "time_range": "1:45 pm",
-          "display": "1:45 pm",
-          "display_full": "Monday, Dec 07: 1:45 pm"
-        },
-        {
           "date": "2026-12-08",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 08",
@@ -286,16 +276,6 @@
           "time_range": "2:30 pm",
           "display": "2:30 pm",
           "display_full": "Sunday, Dec 06: 2:30 pm"
-        },
-        {
-          "date": "2026-12-07",
-          "day_name": "Monday",
-          "date_label": "Monday, Dec 07",
-          "start_time": "1:45 pm",
-          "end_time": "1:45 pm",
-          "time_range": "1:45 pm",
-          "display": "1:45 pm",
-          "display_full": "Monday, Dec 07: 1:45 pm"
         },
         {
           "date": "2026-12-08",
@@ -481,11 +461,11 @@
           "date": "2026-12-06",
           "day_name": "Sunday",
           "date_label": "Sunday, Dec 06",
-          "start_time": "12:15 pm",
+          "start_time": "12:30 pm",
           "end_time": "3:15 pm",
-          "time_range": "12:15 pm - 3:15 pm",
-          "display": "12:15 pm - 3:15 pm",
-          "display_full": "Sunday, Dec 06: 12:15 pm - 3:15 pm"
+          "time_range": "12:30 pm - 3:15 pm",
+          "display": "12:30 pm - 3:15 pm",
+          "display_full": "Sunday, Dec 06: 12:30 pm - 3:15 pm"
         }
       ],
       "patches": [
@@ -493,15 +473,15 @@
           "date": "2026-12-06",
           "day_name": "Sunday",
           "date_label": "Sunday, Dec 06",
-          "start_time": "12:15 pm",
+          "start_time": "12:30 pm",
           "end_time": "3:15 pm",
-          "time_range": "12:15 pm - 3:15 pm",
-          "display": "12:15 pm - 3:15 pm",
-          "display_full": "Sunday, Dec 06: 12:15 pm - 3:15 pm"
+          "time_range": "12:30 pm - 3:15 pm",
+          "display": "12:30 pm - 3:15 pm",
+          "display_full": "Sunday, Dec 06: 12:30 pm - 3:15 pm"
         }
       ],
       "scrape_status": "ok",
-      "availability": "Sunday, Dec 06 from 12:15 pm - 3:15 pm"
+      "availability": "Sunday, Dec 06 from 12:30 pm - 3:15 pm"
     },
     "Dr. Bushra Khan": {
       "doctor_id": 195622,
@@ -1258,21 +1238,21 @@
           "date": "2026-12-07",
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
-          "start_time": "10:30 am",
+          "start_time": "10:15 am",
           "end_time": "4:15 pm",
-          "time_range": "10:30 am - 4:15 pm",
-          "display": "10:30 am - 4:15 pm",
-          "display_full": "Monday, Dec 07: 10:30 am - 4:15 pm"
+          "time_range": "10:15 am - 4:15 pm",
+          "display": "10:15 am - 4:15 pm",
+          "display_full": "Monday, Dec 07: 10:15 am - 4:15 pm"
         },
         {
           "date": "2026-12-08",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 08",
-          "start_time": "10:30 am",
+          "start_time": "11:00 am",
           "end_time": "4:15 pm",
-          "time_range": "10:30 am - 4:15 pm",
-          "display": "10:30 am - 4:15 pm",
-          "display_full": "Tuesday, Dec 08: 10:30 am - 4:15 pm"
+          "time_range": "11:00 am - 4:15 pm",
+          "display": "11:00 am - 4:15 pm",
+          "display_full": "Tuesday, Dec 08: 11:00 am - 4:15 pm"
         },
         {
           "date": "2026-12-09",
@@ -1300,21 +1280,21 @@
           "date": "2026-12-07",
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
-          "start_time": "10:30 am",
+          "start_time": "10:15 am",
           "end_time": "4:15 pm",
-          "time_range": "10:30 am - 4:15 pm",
-          "display": "10:30 am - 4:15 pm",
-          "display_full": "Monday, Dec 07: 10:30 am - 4:15 pm"
+          "time_range": "10:15 am - 4:15 pm",
+          "display": "10:15 am - 4:15 pm",
+          "display_full": "Monday, Dec 07: 10:15 am - 4:15 pm"
         },
         {
           "date": "2026-12-08",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 08",
-          "start_time": "10:30 am",
+          "start_time": "11:00 am",
           "end_time": "4:15 pm",
-          "time_range": "10:30 am - 4:15 pm",
-          "display": "10:30 am - 4:15 pm",
-          "display_full": "Tuesday, Dec 08: 10:30 am - 4:15 pm"
+          "time_range": "11:00 am - 4:15 pm",
+          "display": "11:00 am - 4:15 pm",
+          "display_full": "Tuesday, Dec 08: 11:00 am - 4:15 pm"
         },
         {
           "date": "2026-12-09",
@@ -1338,7 +1318,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 07 from 10:30 am - 4:15 pm"
+      "availability": "Monday, Dec 07 from 10:15 am - 4:15 pm"
     }
   },
   "Toowoomba": {
