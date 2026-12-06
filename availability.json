@@ -250,10 +250,10 @@
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
           "start_time": "9:15 am",
-          "end_time": "4:00 pm",
-          "time_range": "9:15 am - 4:00 pm",
-          "display": "9:15 am - 4:00 pm",
-          "display_full": "Wednesday, Dec 09: 9:15 am - 4:00 pm"
+          "end_time": "2:45 pm",
+          "time_range": "9:15 am - 2:45 pm",
+          "display": "9:15 am - 2:45 pm",
+          "display_full": "Wednesday, Dec 09: 9:15 am - 2:45 pm"
         },
         {
           "date": "2026-12-10",
@@ -292,10 +292,10 @@
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
           "start_time": "9:15 am",
-          "end_time": "4:00 pm",
-          "time_range": "9:15 am - 4:00 pm",
-          "display": "9:15 am - 4:00 pm",
-          "display_full": "Wednesday, Dec 09: 9:15 am - 4:00 pm"
+          "end_time": "2:45 pm",
+          "time_range": "9:15 am - 2:45 pm",
+          "display": "9:15 am - 2:45 pm",
+          "display_full": "Wednesday, Dec 09: 9:15 am - 2:45 pm"
         },
         {
           "date": "2026-12-10",
@@ -360,11 +360,11 @@
           "date": "2026-12-07",
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
-          "start_time": "11:15 am",
+          "start_time": "11:45 am",
           "end_time": "6:45 pm",
-          "time_range": "11:15 am - 6:45 pm",
-          "display": "11:15 am - 6:45 pm",
-          "display_full": "Monday, Dec 07: 11:15 am - 6:45 pm"
+          "time_range": "11:45 am - 6:45 pm",
+          "display": "11:45 am - 6:45 pm",
+          "display_full": "Monday, Dec 07: 11:45 am - 6:45 pm"
         },
         {
           "date": "2026-12-08",
@@ -392,11 +392,11 @@
           "date": "2026-12-07",
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
-          "start_time": "11:15 am",
+          "start_time": "11:45 am",
           "end_time": "6:45 pm",
-          "time_range": "11:15 am - 6:45 pm",
-          "display": "11:15 am - 6:45 pm",
-          "display_full": "Monday, Dec 07: 11:15 am - 6:45 pm"
+          "time_range": "11:45 am - 6:45 pm",
+          "display": "11:45 am - 6:45 pm",
+          "display_full": "Monday, Dec 07: 11:45 am - 6:45 pm"
         },
         {
           "date": "2026-12-08",
@@ -420,7 +420,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 07 from 11:15 am - 6:45 pm"
+      "availability": "Monday, Dec 07 from 11:45 am - 6:45 pm"
     },
     "Dr. Arif": {
       "doctor_id": 231388,
@@ -1398,11 +1398,11 @@
           "date": "2026-12-07",
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
-          "start_time": "5:30 pm",
+          "start_time": "6:40 pm",
           "end_time": "6:40 pm",
-          "time_range": "5:30 pm - 6:40 pm",
-          "display": "5:30 pm - 6:40 pm",
-          "display_full": "Monday, Dec 07: 5:30 pm - 6:40 pm"
+          "time_range": "6:40 pm",
+          "display": "6:40 pm",
+          "display_full": "Monday, Dec 07: 6:40 pm"
         },
         {
           "date": "2026-12-08",
@@ -1440,11 +1440,11 @@
           "date": "2026-12-07",
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
-          "start_time": "5:30 pm",
+          "start_time": "6:40 pm",
           "end_time": "6:40 pm",
-          "time_range": "5:30 pm - 6:40 pm",
-          "display": "5:30 pm - 6:40 pm",
-          "display_full": "Monday, Dec 07: 5:30 pm - 6:40 pm"
+          "time_range": "6:40 pm",
+          "display": "6:40 pm",
+          "display_full": "Monday, Dec 07: 6:40 pm"
         },
         {
           "date": "2026-12-08",
@@ -1478,7 +1478,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 07 from 5:30 pm - 6:40 pm"
+      "availability": "Monday, Dec 07 from 6:40 pm"
     },
     "Dr. Aasma Sheraz": {
       "doctor_id": 242874,
@@ -1542,10 +1542,10 @@
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 08",
           "start_time": "8:50 am",
-          "end_time": "3:40 pm",
-          "time_range": "8:50 am - 3:40 pm",
-          "display": "8:50 am - 3:40 pm",
-          "display_full": "Tuesday, Dec 08: 8:50 am - 3:40 pm"
+          "end_time": "3:20 pm",
+          "time_range": "8:50 am - 3:20 pm",
+          "display": "8:50 am - 3:20 pm",
+          "display_full": "Tuesday, Dec 08: 8:50 am - 3:20 pm"
         },
         {
           "date": "2026-12-09",
@@ -1584,10 +1584,10 @@
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 08",
           "start_time": "8:50 am",
-          "end_time": "3:40 pm",
-          "time_range": "8:50 am - 3:40 pm",
-          "display": "8:50 am - 3:40 pm",
-          "display_full": "Tuesday, Dec 08: 8:50 am - 3:40 pm"
+          "end_time": "3:20 pm",
+          "time_range": "8:50 am - 3:20 pm",
+          "display": "8:50 am - 3:20 pm",
+          "display_full": "Tuesday, Dec 08: 8:50 am - 3:20 pm"
         },
         {
           "date": "2026-12-09",
