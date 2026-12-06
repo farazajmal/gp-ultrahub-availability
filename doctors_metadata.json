@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-06 07:00:45 AM",
+    "last_updated": "2026-12-06 07:00:52 PM",
     "total_clinics": 4,
     "clinics": {
         "Gladstone": [
@@ -94,9 +94,9 @@
                 "provider_type": "GP",
                 "gender": "Female",
                 "qualifications": [
+                    "MCPS",
                     "MRCGP",
                     "MBBS",
-                    "MCPS",
                     "MCPS (Family Medicine)"
                 ],
                 "areas_of_interest": [
@@ -141,11 +141,11 @@
                 "provider_type": "GP",
                 "gender": "Male",
                 "qualifications": [
+                    "MCPS",
                     "General Practitioner",
-                    "DFM",
                     "MRCGP",
-                    "MBBS",
-                    "MCPS"
+                    "DFM",
+                    "MBBS"
                 ],
                 "areas_of_interest": [
                     "Chronic disease management",
@@ -178,41 +178,6 @@
                 ],
                 "profile_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-nasim-ullah",
                 "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-nasim-ullah"
-            },
-            {
-                "doctor_id": 231388,
-                "doctor": "Dr. Arif",
-                "role": "General Practitioner",
-                "provider_type": "GP",
-                "gender": "Male",
-                "qualifications": [
-                    "MRCGP",
-                    "MBBS"
-                ],
-                "areas_of_interest": [],
-                "bio": "Dr. Muhammad Arif is a distinguished General Practitioner with over 15 years ofinternational clinical experience in General Practice and Internal Medicine, gained through service in reputable healthcare institutions across diverse healthcare settings. He holds an MBBS degree and the esteemed MRCGP qualification, underscoring his strong clinical foundation and commitment to excellence in primary care. His areas of expertise include the comprehensive management of acute and chronic healthconditions,delivered through a patient-centred, evidence-based approach that prioritises safety and continuity of care. Dr. Arif’s clinical strengths also encompass child health, preventive care, and the evaluation and management of mental health conditions, ensuring holistic and equitable care for patients of all ages. With extensive multicultural experience and an unwavering dedication to ongoing professional development, Dr. Muhammad Arif continues to provide high-quality primary healthcare grounded in compassion, clinical precision, and ethical practice. Gladstone",
-                "clinic": "Gladstone",
-                "clinic_id": "15111",
-                "clinic_slug": "gp-ultra-hub-gladstone",
-                "doctor_slug": "dr-arif-1",
-                "availability_type_ids": [
-                    "1347562",
-                    "1347773",
-                    "1373538",
-                    "1591406",
-                    "1347773",
-                    "1347562",
-                    "1347773",
-                    "1347773",
-                    "1373537",
-                    "1347562",
-                    "1591606",
-                    "1591614",
-                    "1591635",
-                    "1591637"
-                ],
-                "profile_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-arif-1",
-                "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-arif-1"
             },
             {
                 "doctor_id": 195622,
@@ -266,9 +231,9 @@
                 "provider_type": "Physiotherapist",
                 "gender": "Female",
                 "qualifications": [
+                    "MRCGP",
                     "MBBS",
-                    "MCPS (Family Medicine)",
-                    "MRCGP"
+                    "MCPS (Family Medicine)"
                 ],
                 "areas_of_interest": [
                     "Women’s health",
@@ -748,9 +713,9 @@
                 "provider_type": "GP",
                 "gender": "Female",
                 "qualifications": [
+                    "MRCPG",
                     "MRCGP",
-                    "MBBS",
-                    "MRCPG"
+                    "MBBS"
                 ],
                 "areas_of_interest": [
                     "Women’s health",
