@@ -1188,10 +1188,10 @@
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
           "start_time": "2:15 pm",
-          "end_time": "5:15 pm",
-          "time_range": "2:15 pm - 5:15 pm",
-          "display": "2:15 pm - 5:15 pm",
-          "display_full": "Monday, Dec 07: 2:15 pm - 5:15 pm"
+          "end_time": "2:30 pm",
+          "time_range": "2:15 pm - 2:30 pm",
+          "display": "2:15 pm - 2:30 pm",
+          "display_full": "Monday, Dec 07: 2:15 pm - 2:30 pm"
         },
         {
           "date": "2026-12-08",
@@ -1230,10 +1230,10 @@
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
           "start_time": "2:15 pm",
-          "end_time": "5:15 pm",
-          "time_range": "2:15 pm - 5:15 pm",
-          "display": "2:15 pm - 5:15 pm",
-          "display_full": "Monday, Dec 07: 2:15 pm - 5:15 pm"
+          "end_time": "2:30 pm",
+          "time_range": "2:15 pm - 2:30 pm",
+          "display": "2:15 pm - 2:30 pm",
+          "display_full": "Monday, Dec 07: 2:15 pm - 2:30 pm"
         },
         {
           "date": "2026-12-08",
@@ -1267,7 +1267,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 07 from 2:15 pm - 5:15 pm"
+      "availability": "Monday, Dec 07 from 2:15 pm - 2:30 pm"
     },
     "Dr. Saiqa Syeda": {
       "doctor_id": 129248,
@@ -2085,16 +2085,6 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/kearneys-spring-QLD-4350/gp-ultra-hub-toowoomba-plaza/doctors/dr-jahangir-khan-6",
       "availability_patches": [
         {
-          "date": "2026-12-07",
-          "day_name": "Monday",
-          "date_label": "Monday, Dec 07",
-          "start_time": "3:10 pm",
-          "end_time": "4:00 pm",
-          "time_range": "3:10 pm - 4:00 pm",
-          "display": "3:10 pm - 4:00 pm",
-          "display_full": "Monday, Dec 07: 3:10 pm - 4:00 pm"
-        },
-        {
           "date": "2026-12-08",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 08",
@@ -2137,16 +2127,6 @@
       ],
       "patches": [
         {
-          "date": "2026-12-07",
-          "day_name": "Monday",
-          "date_label": "Monday, Dec 07",
-          "start_time": "3:10 pm",
-          "end_time": "4:00 pm",
-          "time_range": "3:10 pm - 4:00 pm",
-          "display": "3:10 pm - 4:00 pm",
-          "display_full": "Monday, Dec 07: 3:10 pm - 4:00 pm"
-        },
-        {
           "date": "2026-12-08",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 08",
@@ -2188,7 +2168,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 07 from 3:10 pm - 4:00 pm"
+      "availability": "Tuesday, Dec 08 from 8:00 am - 4:00 pm"
     },
     "Dr. Umair Siddiqui": {
       "doctor_id": 218037,
