@@ -185,9 +185,9 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MCPS",
         "MRCGP",
         "MBBS",
+        "MCPS",
         "MCPS (Family Medicine)"
       ],
       "areas_of_interest": [
@@ -318,11 +318,11 @@
       "provider_type": "GP",
       "gender": "Male",
       "qualifications": [
-        "MCPS",
         "General Practitioner",
+        "DFM",
         "MRCGP",
         "MBBS",
-        "DFM"
+        "MCPS"
       ],
       "areas_of_interest": [
         "Chronic disease management",
@@ -360,11 +360,11 @@
           "date": "2026-12-07",
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
-          "start_time": "11:45 am",
+          "start_time": "1:00 pm",
           "end_time": "6:45 pm",
-          "time_range": "11:45 am - 6:45 pm",
-          "display": "11:45 am - 6:45 pm",
-          "display_full": "Monday, Dec 07: 11:45 am - 6:45 pm"
+          "time_range": "1:00 pm - 6:45 pm",
+          "display": "1:00 pm - 6:45 pm",
+          "display_full": "Monday, Dec 07: 1:00 pm - 6:45 pm"
         },
         {
           "date": "2026-12-08",
@@ -392,11 +392,11 @@
           "date": "2026-12-07",
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
-          "start_time": "11:45 am",
+          "start_time": "1:00 pm",
           "end_time": "6:45 pm",
-          "time_range": "11:45 am - 6:45 pm",
-          "display": "11:45 am - 6:45 pm",
-          "display_full": "Monday, Dec 07: 11:45 am - 6:45 pm"
+          "time_range": "1:00 pm - 6:45 pm",
+          "display": "1:00 pm - 6:45 pm",
+          "display_full": "Monday, Dec 07: 1:00 pm - 6:45 pm"
         },
         {
           "date": "2026-12-08",
@@ -420,7 +420,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 07 from 11:45 am - 6:45 pm"
+      "availability": "Monday, Dec 07 from 1:00 pm - 6:45 pm"
     },
     "Dr. Arif": {
       "doctor_id": 231388,
@@ -517,9 +517,9 @@
       "provider_type": "Physiotherapist",
       "gender": "Female",
       "qualifications": [
+        "MBBS",
         "MCPS (Family Medicine)",
-        "MRCGP",
-        "MBBS"
+        "MRCGP"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -668,16 +668,6 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/calliope-QLD-4680/outback-gp/doctors/dr-arooj-fatima-1",
       "availability_patches": [
         {
-          "date": "2026-12-07",
-          "day_name": "Monday",
-          "date_label": "Monday, Dec 07",
-          "start_time": "12:15 pm",
-          "end_time": "12:15 pm",
-          "time_range": "12:15 pm",
-          "display": "12:15 pm",
-          "display_full": "Monday, Dec 07: 12:15 pm"
-        },
-        {
           "date": "2026-12-08",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 08",
@@ -691,11 +681,11 @@
           "date": "2026-12-09",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
-          "start_time": "7:15 am",
+          "start_time": "7:45 am",
           "end_time": "2:15 pm",
-          "time_range": "7:15 am - 2:15 pm",
-          "display": "7:15 am - 2:15 pm",
-          "display_full": "Wednesday, Dec 09: 7:15 am - 2:15 pm"
+          "time_range": "7:45 am - 2:15 pm",
+          "display": "7:45 am - 2:15 pm",
+          "display_full": "Wednesday, Dec 09: 7:45 am - 2:15 pm"
         },
         {
           "date": "2026-12-10",
@@ -710,16 +700,6 @@
       ],
       "patches": [
         {
-          "date": "2026-12-07",
-          "day_name": "Monday",
-          "date_label": "Monday, Dec 07",
-          "start_time": "12:15 pm",
-          "end_time": "12:15 pm",
-          "time_range": "12:15 pm",
-          "display": "12:15 pm",
-          "display_full": "Monday, Dec 07: 12:15 pm"
-        },
-        {
           "date": "2026-12-08",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 08",
@@ -733,11 +713,11 @@
           "date": "2026-12-09",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
-          "start_time": "7:15 am",
+          "start_time": "7:45 am",
           "end_time": "2:15 pm",
-          "time_range": "7:15 am - 2:15 pm",
-          "display": "7:15 am - 2:15 pm",
-          "display_full": "Wednesday, Dec 09: 7:15 am - 2:15 pm"
+          "time_range": "7:45 am - 2:15 pm",
+          "display": "7:45 am - 2:15 pm",
+          "display_full": "Wednesday, Dec 09: 7:45 am - 2:15 pm"
         },
         {
           "date": "2026-12-10",
@@ -751,7 +731,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 07 from 12:15 pm"
+      "availability": "Tuesday, Dec 08 from 7:45 am - 2:00 pm"
     },
     "Dr. Aisha Asghar": {
       "doctor_id": 150207,
@@ -1398,11 +1378,11 @@
           "date": "2026-12-07",
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
-          "start_time": "6:40 pm",
+          "start_time": "3:00 pm",
           "end_time": "6:40 pm",
-          "time_range": "6:40 pm",
-          "display": "6:40 pm",
-          "display_full": "Monday, Dec 07: 6:40 pm"
+          "time_range": "3:00 pm - 6:40 pm",
+          "display": "3:00 pm - 6:40 pm",
+          "display_full": "Monday, Dec 07: 3:00 pm - 6:40 pm"
         },
         {
           "date": "2026-12-08",
@@ -1440,11 +1420,11 @@
           "date": "2026-12-07",
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
-          "start_time": "6:40 pm",
+          "start_time": "3:00 pm",
           "end_time": "6:40 pm",
-          "time_range": "6:40 pm",
-          "display": "6:40 pm",
-          "display_full": "Monday, Dec 07: 6:40 pm"
+          "time_range": "3:00 pm - 6:40 pm",
+          "display": "3:00 pm - 6:40 pm",
+          "display_full": "Monday, Dec 07: 3:00 pm - 6:40 pm"
         },
         {
           "date": "2026-12-08",
@@ -1478,7 +1458,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 07 from 6:40 pm"
+      "availability": "Monday, Dec 07 from 3:00 pm - 6:40 pm"
     },
     "Dr. Aasma Sheraz": {
       "doctor_id": 242874,
@@ -1532,10 +1512,10 @@
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
           "start_time": "12:10 pm",
-          "end_time": "3:20 pm",
-          "time_range": "12:10 pm - 3:20 pm",
-          "display": "12:10 pm - 3:20 pm",
-          "display_full": "Monday, Dec 07: 12:10 pm - 3:20 pm"
+          "end_time": "2:00 pm",
+          "time_range": "12:10 pm - 2:00 pm",
+          "display": "12:10 pm - 2:00 pm",
+          "display_full": "Monday, Dec 07: 12:10 pm - 2:00 pm"
         },
         {
           "date": "2026-12-08",
@@ -1574,10 +1554,10 @@
           "day_name": "Monday",
           "date_label": "Monday, Dec 07",
           "start_time": "12:10 pm",
-          "end_time": "3:20 pm",
-          "time_range": "12:10 pm - 3:20 pm",
-          "display": "12:10 pm - 3:20 pm",
-          "display_full": "Monday, Dec 07: 12:10 pm - 3:20 pm"
+          "end_time": "2:00 pm",
+          "time_range": "12:10 pm - 2:00 pm",
+          "display": "12:10 pm - 2:00 pm",
+          "display_full": "Monday, Dec 07: 12:10 pm - 2:00 pm"
         },
         {
           "date": "2026-12-08",
@@ -1611,7 +1591,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 07 from 12:10 pm - 3:20 pm"
+      "availability": "Monday, Dec 07 from 12:10 pm - 2:00 pm"
     },
     "Dr. Jahangir Khan": {
       "doctor_id": 228958,
