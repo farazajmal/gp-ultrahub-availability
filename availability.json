@@ -76,10 +76,10 @@
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 08",
           "start_time": "9:15 am",
-          "end_time": "4:15 pm",
-          "time_range": "9:15 am - 4:15 pm",
-          "display": "9:15 am - 4:15 pm",
-          "display_full": "Tuesday, Dec 08: 9:15 am - 4:15 pm"
+          "end_time": "2:00 pm",
+          "time_range": "9:15 am - 2:00 pm",
+          "display": "9:15 am - 2:00 pm",
+          "display_full": "Tuesday, Dec 08: 9:15 am - 2:00 pm"
         },
         {
           "date": "2026-12-09",
@@ -118,10 +118,10 @@
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 08",
           "start_time": "9:15 am",
-          "end_time": "4:15 pm",
-          "time_range": "9:15 am - 4:15 pm",
-          "display": "9:15 am - 4:15 pm",
-          "display_full": "Tuesday, Dec 08: 9:15 am - 4:15 pm"
+          "end_time": "2:00 pm",
+          "time_range": "9:15 am - 2:00 pm",
+          "display": "9:15 am - 2:00 pm",
+          "display_full": "Tuesday, Dec 08: 9:15 am - 2:00 pm"
         },
         {
           "date": "2026-12-09",
@@ -155,7 +155,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Tuesday, Dec 08 from 9:15 am - 4:15 pm"
+      "availability": "Tuesday, Dec 08 from 9:15 am - 2:00 pm"
     },
     "Practice Nurse": {
       "doctor_id": 198821,
@@ -1585,11 +1585,11 @@
           "date": "2026-12-08",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 08",
-          "start_time": "9:10 am",
+          "start_time": "10:10 am",
           "end_time": "4:00 pm",
-          "time_range": "9:10 am - 4:00 pm",
-          "display": "9:10 am - 4:00 pm",
-          "display_full": "Tuesday, Dec 08: 9:10 am - 4:00 pm"
+          "time_range": "10:10 am - 4:00 pm",
+          "display": "10:10 am - 4:00 pm",
+          "display_full": "Tuesday, Dec 08: 10:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-09",
@@ -1627,11 +1627,11 @@
           "date": "2026-12-08",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 08",
-          "start_time": "9:10 am",
+          "start_time": "10:10 am",
           "end_time": "4:00 pm",
-          "time_range": "9:10 am - 4:00 pm",
-          "display": "9:10 am - 4:00 pm",
-          "display_full": "Tuesday, Dec 08: 9:10 am - 4:00 pm"
+          "time_range": "10:10 am - 4:00 pm",
+          "display": "10:10 am - 4:00 pm",
+          "display_full": "Tuesday, Dec 08: 10:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-09",
@@ -1665,7 +1665,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Tuesday, Dec 08 from 9:10 am - 4:00 pm"
+      "availability": "Tuesday, Dec 08 from 10:10 am - 4:00 pm"
     },
     "Dr. Umair Siddiqui": {
       "doctor_id": 218037,
