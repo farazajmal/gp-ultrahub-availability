@@ -846,11 +846,11 @@
           "date": "2026-12-08",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 08",
-          "start_time": "3:00 pm",
+          "start_time": "3:15 pm",
           "end_time": "4:15 pm",
-          "time_range": "3:00 pm - 4:15 pm",
-          "display": "3:00 pm - 4:15 pm",
-          "display_full": "Tuesday, Dec 08: 3:00 pm - 4:15 pm"
+          "time_range": "3:15 pm - 4:15 pm",
+          "display": "3:15 pm - 4:15 pm",
+          "display_full": "Tuesday, Dec 08: 3:15 pm - 4:15 pm"
         },
         {
           "date": "2026-12-10",
@@ -888,11 +888,11 @@
           "date": "2026-12-08",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 08",
-          "start_time": "3:00 pm",
+          "start_time": "3:15 pm",
           "end_time": "4:15 pm",
-          "time_range": "3:00 pm - 4:15 pm",
-          "display": "3:00 pm - 4:15 pm",
-          "display_full": "Tuesday, Dec 08: 3:00 pm - 4:15 pm"
+          "time_range": "3:15 pm - 4:15 pm",
+          "display": "3:15 pm - 4:15 pm",
+          "display_full": "Tuesday, Dec 08: 3:15 pm - 4:15 pm"
         },
         {
           "date": "2026-12-10",
@@ -926,7 +926,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Tuesday, Dec 08 from 3:00 pm - 4:15 pm"
+      "availability": "Tuesday, Dec 08 from 3:15 pm - 4:15 pm"
     },
     "Dr. Saiqa Syeda": {
       "doctor_id": 129248,
@@ -1530,11 +1530,11 @@
           "date": "2026-12-08",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 08",
-          "start_time": "1:40 pm",
+          "start_time": "1:50 pm",
           "end_time": "2:50 pm",
-          "time_range": "1:40 pm - 2:50 pm",
-          "display": "1:40 pm - 2:50 pm",
-          "display_full": "Tuesday, Dec 08: 1:40 pm - 2:50 pm"
+          "time_range": "1:50 pm - 2:50 pm",
+          "display": "1:50 pm - 2:50 pm",
+          "display_full": "Tuesday, Dec 08: 1:50 pm - 2:50 pm"
         },
         {
           "date": "2026-12-09",
@@ -1572,11 +1572,11 @@
           "date": "2026-12-08",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 08",
-          "start_time": "1:40 pm",
+          "start_time": "1:50 pm",
           "end_time": "2:50 pm",
-          "time_range": "1:40 pm - 2:50 pm",
-          "display": "1:40 pm - 2:50 pm",
-          "display_full": "Tuesday, Dec 08: 1:40 pm - 2:50 pm"
+          "time_range": "1:50 pm - 2:50 pm",
+          "display": "1:50 pm - 2:50 pm",
+          "display_full": "Tuesday, Dec 08: 1:50 pm - 2:50 pm"
         },
         {
           "date": "2026-12-09",
@@ -1610,7 +1610,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Tuesday, Dec 08 from 1:40 pm - 2:50 pm"
+      "availability": "Tuesday, Dec 08 from 1:50 pm - 2:50 pm"
     },
     "Dr. Jahangir Khan": {
       "doctor_id": 228958,
@@ -1645,11 +1645,11 @@
           "date": "2026-12-08",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 08",
-          "start_time": "2:10 pm",
+          "start_time": "3:10 pm",
           "end_time": "4:00 pm",
-          "time_range": "2:10 pm - 4:00 pm",
-          "display": "2:10 pm - 4:00 pm",
-          "display_full": "Tuesday, Dec 08: 2:10 pm - 4:00 pm"
+          "time_range": "3:10 pm - 4:00 pm",
+          "display": "3:10 pm - 4:00 pm",
+          "display_full": "Tuesday, Dec 08: 3:10 pm - 4:00 pm"
         },
         {
           "date": "2026-12-09",
@@ -1687,11 +1687,11 @@
           "date": "2026-12-08",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 08",
-          "start_time": "2:10 pm",
+          "start_time": "3:10 pm",
           "end_time": "4:00 pm",
-          "time_range": "2:10 pm - 4:00 pm",
-          "display": "2:10 pm - 4:00 pm",
-          "display_full": "Tuesday, Dec 08: 2:10 pm - 4:00 pm"
+          "time_range": "3:10 pm - 4:00 pm",
+          "display": "3:10 pm - 4:00 pm",
+          "display_full": "Tuesday, Dec 08: 3:10 pm - 4:00 pm"
         },
         {
           "date": "2026-12-09",
@@ -1725,7 +1725,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Tuesday, Dec 08 from 2:10 pm - 4:00 pm"
+      "availability": "Tuesday, Dec 08 from 3:10 pm - 4:00 pm"
     },
     "Dr. Umair Siddiqui": {
       "doctor_id": 218037,
