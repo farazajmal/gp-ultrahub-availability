@@ -846,11 +846,11 @@
           "date": "2026-12-08",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 08",
-          "start_time": "2:15 pm",
+          "start_time": "2:45 pm",
           "end_time": "4:15 pm",
-          "time_range": "2:15 pm - 4:15 pm",
-          "display": "2:15 pm - 4:15 pm",
-          "display_full": "Tuesday, Dec 08: 2:15 pm - 4:15 pm"
+          "time_range": "2:45 pm - 4:15 pm",
+          "display": "2:45 pm - 4:15 pm",
+          "display_full": "Tuesday, Dec 08: 2:45 pm - 4:15 pm"
         },
         {
           "date": "2026-12-10",
@@ -878,11 +878,11 @@
           "date": "2026-12-08",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 08",
-          "start_time": "2:15 pm",
+          "start_time": "2:45 pm",
           "end_time": "4:15 pm",
-          "time_range": "2:15 pm - 4:15 pm",
-          "display": "2:15 pm - 4:15 pm",
-          "display_full": "Tuesday, Dec 08: 2:15 pm - 4:15 pm"
+          "time_range": "2:45 pm - 4:15 pm",
+          "display": "2:45 pm - 4:15 pm",
+          "display_full": "Tuesday, Dec 08: 2:45 pm - 4:15 pm"
         },
         {
           "date": "2026-12-10",
@@ -906,7 +906,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Tuesday, Dec 08 from 2:15 pm - 4:15 pm"
+      "availability": "Tuesday, Dec 08 from 2:45 pm - 4:15 pm"
     },
     "Dr. Saiqa Syeda": {
       "doctor_id": 129248,
@@ -1029,11 +1029,11 @@
           "date": "2026-12-11",
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
-          "start_time": "7:15 am",
+          "start_time": "7:30 am",
           "end_time": "2:15 pm",
-          "time_range": "7:15 am - 2:15 pm",
-          "display": "7:15 am - 2:15 pm",
-          "display_full": "Friday, Dec 11: 7:15 am - 2:15 pm"
+          "time_range": "7:30 am - 2:15 pm",
+          "display": "7:30 am - 2:15 pm",
+          "display_full": "Friday, Dec 11: 7:30 am - 2:15 pm"
         }
       ],
       "patches": [
@@ -1061,11 +1061,11 @@
           "date": "2026-12-11",
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
-          "start_time": "7:15 am",
+          "start_time": "7:30 am",
           "end_time": "2:15 pm",
-          "time_range": "7:15 am - 2:15 pm",
-          "display": "7:15 am - 2:15 pm",
-          "display_full": "Friday, Dec 11: 7:15 am - 2:15 pm"
+          "time_range": "7:30 am - 2:15 pm",
+          "display": "7:30 am - 2:15 pm",
+          "display_full": "Friday, Dec 11: 7:30 am - 2:15 pm"
         }
       ],
       "scrape_status": "ok",
@@ -1141,32 +1141,10 @@
       ],
       "profile_url": "https://www.hotdoc.com.au/medical-centres/burnett-heads-QLD-4670/gp-ultra-hub-burnett-heads/doctors/dr-carmen-au-1",
       "booking_url": "https://www.hotdoc.com.au/medical-centres/burnett-heads-QLD-4670/gp-ultra-hub-burnett-heads/doctors/dr-carmen-au-1",
-      "availability_patches": [
-        {
-          "date": "2026-12-09",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 09",
-          "start_time": "8:30 am",
-          "end_time": "8:30 am",
-          "time_range": "8:30 am",
-          "display": "8:30 am",
-          "display_full": "Wednesday, Dec 09: 8:30 am"
-        }
-      ],
-      "patches": [
-        {
-          "date": "2026-12-09",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 09",
-          "start_time": "8:30 am",
-          "end_time": "8:30 am",
-          "time_range": "8:30 am",
-          "display": "8:30 am",
-          "display_full": "Wednesday, Dec 09: 8:30 am"
-        }
-      ],
-      "scrape_status": "ok",
-      "availability": "Wednesday, Dec 09 from 8:30 am"
+      "availability_patches": [],
+      "patches": [],
+      "scrape_status": "no_availability",
+      "availability": "Call clinic to book"
     },
     "Dr. Rezwan Alam": {
       "doctor_id": 239619,
@@ -1399,11 +1377,11 @@
           "date": "2026-12-10",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 10",
-          "start_time": "11:40 am",
+          "start_time": "11:50 am",
           "end_time": "6:40 pm",
-          "time_range": "11:40 am - 6:40 pm",
-          "display": "11:40 am - 6:40 pm",
-          "display_full": "Thursday, Dec 10: 11:40 am - 6:40 pm"
+          "time_range": "11:50 am - 6:40 pm",
+          "display": "11:50 am - 6:40 pm",
+          "display_full": "Thursday, Dec 10: 11:50 am - 6:40 pm"
         },
         {
           "date": "2026-12-11",
@@ -1441,11 +1419,11 @@
           "date": "2026-12-10",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 10",
-          "start_time": "11:40 am",
+          "start_time": "11:50 am",
           "end_time": "6:40 pm",
-          "time_range": "11:40 am - 6:40 pm",
-          "display": "11:40 am - 6:40 pm",
-          "display_full": "Thursday, Dec 10: 11:40 am - 6:40 pm"
+          "time_range": "11:50 am - 6:40 pm",
+          "display": "11:50 am - 6:40 pm",
+          "display_full": "Thursday, Dec 10: 11:50 am - 6:40 pm"
         },
         {
           "date": "2026-12-11",
