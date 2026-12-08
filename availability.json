@@ -411,11 +411,11 @@
           "date": "2026-12-09",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
-          "start_time": "2:18 pm",
+          "start_time": "3:06 pm",
           "end_time": "3:36 pm",
-          "time_range": "2:18 pm - 3:36 pm",
-          "display": "2:18 pm - 3:36 pm",
-          "display_full": "Wednesday, Dec 09: 2:18 pm - 3:36 pm"
+          "time_range": "3:06 pm - 3:36 pm",
+          "display": "3:06 pm - 3:36 pm",
+          "display_full": "Wednesday, Dec 09: 3:06 pm - 3:36 pm"
         }
       ],
       "patches": [
@@ -423,15 +423,15 @@
           "date": "2026-12-09",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
-          "start_time": "2:18 pm",
+          "start_time": "3:06 pm",
           "end_time": "3:36 pm",
-          "time_range": "2:18 pm - 3:36 pm",
-          "display": "2:18 pm - 3:36 pm",
-          "display_full": "Wednesday, Dec 09: 2:18 pm - 3:36 pm"
+          "time_range": "3:06 pm - 3:36 pm",
+          "display": "3:06 pm - 3:36 pm",
+          "display_full": "Wednesday, Dec 09: 3:06 pm - 3:36 pm"
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 09 from 2:18 pm - 3:36 pm"
+      "availability": "Wednesday, Dec 09 from 3:06 pm - 3:36 pm"
     },
     "Mehwish Saghir": {
       "doctor_id": 219466,
@@ -1370,11 +1370,11 @@
           "date": "2026-12-09",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
-          "start_time": "11:50 am",
+          "start_time": "12:10 pm",
           "end_time": "3:20 pm",
-          "time_range": "11:50 am - 3:20 pm",
-          "display": "11:50 am - 3:20 pm",
-          "display_full": "Wednesday, Dec 09: 11:50 am - 3:20 pm"
+          "time_range": "12:10 pm - 3:20 pm",
+          "display": "12:10 pm - 3:20 pm",
+          "display_full": "Wednesday, Dec 09: 12:10 pm - 3:20 pm"
         },
         {
           "date": "2026-12-10",
@@ -1402,11 +1402,11 @@
           "date": "2026-12-09",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
-          "start_time": "11:50 am",
+          "start_time": "12:10 pm",
           "end_time": "3:20 pm",
-          "time_range": "11:50 am - 3:20 pm",
-          "display": "11:50 am - 3:20 pm",
-          "display_full": "Wednesday, Dec 09: 11:50 am - 3:20 pm"
+          "time_range": "12:10 pm - 3:20 pm",
+          "display": "12:10 pm - 3:20 pm",
+          "display_full": "Wednesday, Dec 09: 12:10 pm - 3:20 pm"
         },
         {
           "date": "2026-12-10",
@@ -1430,7 +1430,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 09 from 11:50 am - 3:20 pm"
+      "availability": "Wednesday, Dec 09 from 12:10 pm - 3:20 pm"
     },
     "Dr. Jahangir Khan": {
       "doctor_id": 228958,
@@ -1465,11 +1465,11 @@
           "date": "2026-12-09",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
-          "start_time": "9:10 am",
+          "start_time": "10:10 am",
           "end_time": "4:00 pm",
-          "time_range": "9:10 am - 4:00 pm",
-          "display": "9:10 am - 4:00 pm",
-          "display_full": "Wednesday, Dec 09: 9:10 am - 4:00 pm"
+          "time_range": "10:10 am - 4:00 pm",
+          "display": "10:10 am - 4:00 pm",
+          "display_full": "Wednesday, Dec 09: 10:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-10",
@@ -1497,11 +1497,11 @@
           "date": "2026-12-09",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
-          "start_time": "9:10 am",
+          "start_time": "10:10 am",
           "end_time": "4:00 pm",
-          "time_range": "9:10 am - 4:00 pm",
-          "display": "9:10 am - 4:00 pm",
-          "display_full": "Wednesday, Dec 09: 9:10 am - 4:00 pm"
+          "time_range": "10:10 am - 4:00 pm",
+          "display": "10:10 am - 4:00 pm",
+          "display_full": "Wednesday, Dec 09: 10:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-10",
@@ -1525,7 +1525,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 09 from 9:10 am - 4:00 pm"
+      "availability": "Wednesday, Dec 09 from 10:10 am - 4:00 pm"
     },
     "Dr. Umair Siddiqui": {
       "doctor_id": 218037,
