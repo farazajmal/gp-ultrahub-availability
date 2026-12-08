@@ -43,8 +43,8 @@
       "provider_type": "GP",
       "gender": "Male",
       "qualifications": [
-        "Dip Occ Med (RCPI)",
         "MRCGP",
+        "Dip Occ Med (RCPI)",
         "MBBS"
       ],
       "areas_of_interest": [
@@ -75,11 +75,11 @@
           "date": "2026-12-09",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
-          "start_time": "7:15 am",
+          "start_time": "7:45 am",
           "end_time": "2:30 pm",
-          "time_range": "7:15 am - 2:30 pm",
-          "display": "7:15 am - 2:30 pm",
-          "display_full": "Wednesday, Dec 09: 7:15 am - 2:30 pm"
+          "time_range": "7:45 am - 2:30 pm",
+          "display": "7:45 am - 2:30 pm",
+          "display_full": "Wednesday, Dec 09: 7:45 am - 2:30 pm"
         },
         {
           "date": "2026-12-10",
@@ -107,11 +107,11 @@
           "date": "2026-12-09",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
-          "start_time": "7:15 am",
+          "start_time": "7:45 am",
           "end_time": "2:30 pm",
-          "time_range": "7:15 am - 2:30 pm",
-          "display": "7:15 am - 2:30 pm",
-          "display_full": "Wednesday, Dec 09: 7:15 am - 2:30 pm"
+          "time_range": "7:45 am - 2:30 pm",
+          "display": "7:45 am - 2:30 pm",
+          "display_full": "Wednesday, Dec 09: 7:45 am - 2:30 pm"
         },
         {
           "date": "2026-12-10",
@@ -135,7 +135,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 09 from 7:15 am - 2:30 pm"
+      "availability": "Wednesday, Dec 09 from 7:45 am - 2:30 pm"
     },
     "Practice Nurse": {
       "doctor_id": 198821,
@@ -165,10 +165,10 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MCPS (Family Medicine)",
         "MRCGP",
-        "MCPS",
-        "MBBS"
+        "MBBS",
+        "MCPS (Family Medicine)",
+        "MCPS"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -279,10 +279,10 @@
       "gender": "Male",
       "qualifications": [
         "MRCGP",
-        "MCPS",
-        "MBBS",
+        "General Practitioner",
         "DFM",
-        "General Practitioner"
+        "MBBS",
+        "MCPS"
       ],
       "areas_of_interest": [
         "Chronic disease management",
@@ -384,7 +384,6 @@
       "doctor_slug": "dr-bushra-khan",
       "availability_type_ids": [
         "1004658",
-        "1648354",
         "1035713",
         "1035713",
         "1035713",
@@ -397,7 +396,8 @@
         "1004658",
         "1633052",
         "1633053",
-        "1648354",
+        "1699463",
+        "1699463",
         "1162368",
         "1591603",
         "1591611",
@@ -406,10 +406,32 @@
       ],
       "profile_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-bushra-khan",
       "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-bushra-khan",
-      "availability_patches": [],
-      "patches": [],
-      "scrape_status": "no_availability",
-      "availability": "Call clinic to book"
+      "availability_patches": [
+        {
+          "date": "2026-12-09",
+          "day_name": "Wednesday",
+          "date_label": "Wednesday, Dec 09",
+          "start_time": "1:30 pm",
+          "end_time": "3:36 pm",
+          "time_range": "1:30 pm - 3:36 pm",
+          "display": "1:30 pm - 3:36 pm",
+          "display_full": "Wednesday, Dec 09: 1:30 pm - 3:36 pm"
+        }
+      ],
+      "patches": [
+        {
+          "date": "2026-12-09",
+          "day_name": "Wednesday",
+          "date_label": "Wednesday, Dec 09",
+          "start_time": "1:30 pm",
+          "end_time": "3:36 pm",
+          "time_range": "1:30 pm - 3:36 pm",
+          "display": "1:30 pm - 3:36 pm",
+          "display_full": "Wednesday, Dec 09: 1:30 pm - 3:36 pm"
+        }
+      ],
+      "scrape_status": "ok",
+      "availability": "Wednesday, Dec 09 from 1:30 pm - 3:36 pm"
     },
     "Mehwish Saghir": {
       "doctor_id": 219466,
@@ -418,9 +440,9 @@
       "provider_type": "Physiotherapist",
       "gender": "Female",
       "qualifications": [
-        "MCPS (Family Medicine)",
         "MRCGP",
-        "MBBS"
+        "MBBS",
+        "MCPS (Family Medicine)"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -607,10 +629,52 @@
       ],
       "profile_url": "https://www.hotdoc.com.au/medical-centres/calliope-QLD-4680/outback-gp/doctors/dr-arooj-fatima-1",
       "booking_url": "https://www.hotdoc.com.au/medical-centres/calliope-QLD-4680/outback-gp/doctors/dr-arooj-fatima-1",
-      "availability_patches": [],
-      "patches": [],
-      "scrape_status": "no_availability",
-      "availability": "Call clinic to book"
+      "availability_patches": [
+        {
+          "date": "2026-12-10",
+          "day_name": "Thursday",
+          "date_label": "Thursday, Dec 10",
+          "start_time": "10:00 am",
+          "end_time": "2:00 pm",
+          "time_range": "10:00 am - 2:00 pm",
+          "display": "10:00 am - 2:00 pm",
+          "display_full": "Thursday, Dec 10: 10:00 am - 2:00 pm"
+        },
+        {
+          "date": "2026-12-11",
+          "day_name": "Friday",
+          "date_label": "Friday, Dec 11",
+          "start_time": "8:00 am",
+          "end_time": "1:45 pm",
+          "time_range": "8:00 am - 1:45 pm",
+          "display": "8:00 am - 1:45 pm",
+          "display_full": "Friday, Dec 11: 8:00 am - 1:45 pm"
+        }
+      ],
+      "patches": [
+        {
+          "date": "2026-12-10",
+          "day_name": "Thursday",
+          "date_label": "Thursday, Dec 10",
+          "start_time": "10:00 am",
+          "end_time": "2:00 pm",
+          "time_range": "10:00 am - 2:00 pm",
+          "display": "10:00 am - 2:00 pm",
+          "display_full": "Thursday, Dec 10: 10:00 am - 2:00 pm"
+        },
+        {
+          "date": "2026-12-11",
+          "day_name": "Friday",
+          "date_label": "Friday, Dec 11",
+          "start_time": "8:00 am",
+          "end_time": "1:45 pm",
+          "time_range": "8:00 am - 1:45 pm",
+          "display": "8:00 am - 1:45 pm",
+          "display_full": "Friday, Dec 11: 8:00 am - 1:45 pm"
+        }
+      ],
+      "scrape_status": "ok",
+      "availability": "Thursday, Dec 10 from 10:00 am - 2:00 pm"
     },
     "Dr. Aisha Asghar": {
       "doctor_id": 150207,
@@ -658,32 +722,10 @@
       ],
       "profile_url": "https://www.hotdoc.com.au/medical-centres/calliope-QLD-4680/outback-gp/doctors/dr-aisha-asghar-1",
       "booking_url": "https://www.hotdoc.com.au/medical-centres/calliope-QLD-4680/outback-gp/doctors/dr-aisha-asghar-1",
-      "availability_patches": [
-        {
-          "date": "2026-12-09",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 09",
-          "start_time": "2:30 pm",
-          "end_time": "2:30 pm",
-          "time_range": "2:30 pm",
-          "display": "2:30 pm",
-          "display_full": "Wednesday, Dec 09: 2:30 pm"
-        }
-      ],
-      "patches": [
-        {
-          "date": "2026-12-09",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 09",
-          "start_time": "2:30 pm",
-          "end_time": "2:30 pm",
-          "time_range": "2:30 pm",
-          "display": "2:30 pm",
-          "display_full": "Wednesday, Dec 09: 2:30 pm"
-        }
-      ],
-      "scrape_status": "ok",
-      "availability": "Wednesday, Dec 09 from 2:30 pm"
+      "availability_patches": [],
+      "patches": [],
+      "scrape_status": "no_availability",
+      "availability": "Call clinic to book"
     },
     "Dr. Arif": {
       "doctor_id": 232607,
@@ -719,10 +761,72 @@
       ],
       "profile_url": "https://www.hotdoc.com.au/medical-centres/calliope-QLD-4680/outback-gp/doctors/dr-arif-2",
       "booking_url": "https://www.hotdoc.com.au/medical-centres/calliope-QLD-4680/outback-gp/doctors/dr-arif-2",
-      "availability_patches": [],
-      "patches": [],
-      "scrape_status": "error",
-      "availability": "Call clinic to book"
+      "availability_patches": [
+        {
+          "date": "2026-12-10",
+          "day_name": "Thursday",
+          "date_label": "Thursday, Dec 10",
+          "start_time": "11:45 am",
+          "end_time": "2:45 pm",
+          "time_range": "11:45 am - 2:45 pm",
+          "display": "11:45 am - 2:45 pm",
+          "display_full": "Thursday, Dec 10: 11:45 am - 2:45 pm"
+        },
+        {
+          "date": "2026-12-11",
+          "day_name": "Friday",
+          "date_label": "Friday, Dec 11",
+          "start_time": "11:15 am",
+          "end_time": "5:15 pm",
+          "time_range": "11:15 am - 5:15 pm",
+          "display": "11:15 am - 5:15 pm",
+          "display_full": "Friday, Dec 11: 11:15 am - 5:15 pm"
+        },
+        {
+          "date": "2026-12-12",
+          "day_name": "Saturday",
+          "date_label": "Saturday, Dec 12",
+          "start_time": "9:00 am",
+          "end_time": "3:45 pm",
+          "time_range": "9:00 am - 3:45 pm",
+          "display": "9:00 am - 3:45 pm",
+          "display_full": "Saturday, Dec 12: 9:00 am - 3:45 pm"
+        }
+      ],
+      "patches": [
+        {
+          "date": "2026-12-10",
+          "day_name": "Thursday",
+          "date_label": "Thursday, Dec 10",
+          "start_time": "11:45 am",
+          "end_time": "2:45 pm",
+          "time_range": "11:45 am - 2:45 pm",
+          "display": "11:45 am - 2:45 pm",
+          "display_full": "Thursday, Dec 10: 11:45 am - 2:45 pm"
+        },
+        {
+          "date": "2026-12-11",
+          "day_name": "Friday",
+          "date_label": "Friday, Dec 11",
+          "start_time": "11:15 am",
+          "end_time": "5:15 pm",
+          "time_range": "11:15 am - 5:15 pm",
+          "display": "11:15 am - 5:15 pm",
+          "display_full": "Friday, Dec 11: 11:15 am - 5:15 pm"
+        },
+        {
+          "date": "2026-12-12",
+          "day_name": "Saturday",
+          "date_label": "Saturday, Dec 12",
+          "start_time": "9:00 am",
+          "end_time": "3:45 pm",
+          "time_range": "9:00 am - 3:45 pm",
+          "display": "9:00 am - 3:45 pm",
+          "display_full": "Saturday, Dec 12: 9:00 am - 3:45 pm"
+        }
+      ],
+      "scrape_status": "ok",
+      "availability": "Thursday, Dec 10 from 11:45 am - 2:45 pm"
     },
     "Dr. Saiqa Syeda": {
       "doctor_id": 129248,
@@ -825,11 +929,11 @@
           "date": "2026-12-09",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
-          "start_time": "1:30 pm",
+          "start_time": "2:00 pm",
           "end_time": "5:00 pm",
-          "time_range": "1:30 pm - 5:00 pm",
-          "display": "1:30 pm - 5:00 pm",
-          "display_full": "Wednesday, Dec 09: 1:30 pm - 5:00 pm"
+          "time_range": "2:00 pm - 5:00 pm",
+          "display": "2:00 pm - 5:00 pm",
+          "display_full": "Wednesday, Dec 09: 2:00 pm - 5:00 pm"
         },
         {
           "date": "2026-12-10",
@@ -867,11 +971,11 @@
           "date": "2026-12-09",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
-          "start_time": "1:30 pm",
+          "start_time": "2:00 pm",
           "end_time": "5:00 pm",
-          "time_range": "1:30 pm - 5:00 pm",
-          "display": "1:30 pm - 5:00 pm",
-          "display_full": "Wednesday, Dec 09: 1:30 pm - 5:00 pm"
+          "time_range": "2:00 pm - 5:00 pm",
+          "display": "2:00 pm - 5:00 pm",
+          "display_full": "Wednesday, Dec 09: 2:00 pm - 5:00 pm"
         },
         {
           "date": "2026-12-10",
@@ -905,7 +1009,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 09 from 1:30 pm - 5:00 pm"
+      "availability": "Wednesday, Dec 09 from 2:00 pm - 5:00 pm"
     }
   },
   "Burnett Heads": {
@@ -1242,8 +1346,8 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MRCPG",
         "MRCGP",
+        "MRCPG",
         "MBBS"
       ],
       "areas_of_interest": [
