@@ -412,10 +412,10 @@
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
           "start_time": "3:06 pm",
-          "end_time": "3:36 pm",
-          "time_range": "3:06 pm - 3:36 pm",
-          "display": "3:06 pm - 3:36 pm",
-          "display_full": "Wednesday, Dec 09: 3:06 pm - 3:36 pm"
+          "end_time": "3:21 pm",
+          "time_range": "3:06 pm - 3:21 pm",
+          "display": "3:06 pm - 3:21 pm",
+          "display_full": "Wednesday, Dec 09: 3:06 pm - 3:21 pm"
         }
       ],
       "patches": [
@@ -424,14 +424,14 @@
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
           "start_time": "3:06 pm",
-          "end_time": "3:36 pm",
-          "time_range": "3:06 pm - 3:36 pm",
-          "display": "3:06 pm - 3:36 pm",
-          "display_full": "Wednesday, Dec 09: 3:06 pm - 3:36 pm"
+          "end_time": "3:21 pm",
+          "time_range": "3:06 pm - 3:21 pm",
+          "display": "3:06 pm - 3:21 pm",
+          "display_full": "Wednesday, Dec 09: 3:06 pm - 3:21 pm"
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 09 from 3:06 pm - 3:36 pm"
+      "availability": "Wednesday, Dec 09 from 3:06 pm - 3:21 pm"
     },
     "Mehwish Saghir": {
       "doctor_id": 219466,
@@ -906,16 +906,6 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/calliope-QLD-4680/outback-gp/doctors/dr-beenish-zafar",
       "availability_patches": [
         {
-          "date": "2026-12-09",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 09",
-          "start_time": "3:00 pm",
-          "end_time": "3:00 pm",
-          "time_range": "3:00 pm",
-          "display": "3:00 pm",
-          "display_full": "Wednesday, Dec 09: 3:00 pm"
-        },
-        {
           "date": "2026-12-10",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 10",
@@ -948,16 +938,6 @@
       ],
       "patches": [
         {
-          "date": "2026-12-09",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 09",
-          "start_time": "3:00 pm",
-          "end_time": "3:00 pm",
-          "time_range": "3:00 pm",
-          "display": "3:00 pm",
-          "display_full": "Wednesday, Dec 09: 3:00 pm"
-        },
-        {
           "date": "2026-12-10",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 10",
@@ -989,7 +969,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 09 from 3:00 pm"
+      "availability": "Thursday, Dec 10 from 8:15 am - 2:15 pm"
     }
   },
   "Burnett Heads": {
@@ -1465,11 +1445,11 @@
           "date": "2026-12-09",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
-          "start_time": "10:10 am",
+          "start_time": "11:10 am",
           "end_time": "4:00 pm",
-          "time_range": "10:10 am - 4:00 pm",
-          "display": "10:10 am - 4:00 pm",
-          "display_full": "Wednesday, Dec 09: 10:10 am - 4:00 pm"
+          "time_range": "11:10 am - 4:00 pm",
+          "display": "11:10 am - 4:00 pm",
+          "display_full": "Wednesday, Dec 09: 11:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-10",
@@ -1497,11 +1477,11 @@
           "date": "2026-12-09",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
-          "start_time": "10:10 am",
+          "start_time": "11:10 am",
           "end_time": "4:00 pm",
-          "time_range": "10:10 am - 4:00 pm",
-          "display": "10:10 am - 4:00 pm",
-          "display_full": "Wednesday, Dec 09: 10:10 am - 4:00 pm"
+          "time_range": "11:10 am - 4:00 pm",
+          "display": "11:10 am - 4:00 pm",
+          "display_full": "Wednesday, Dec 09: 11:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-10",
@@ -1525,7 +1505,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 09 from 10:10 am - 4:00 pm"
+      "availability": "Wednesday, Dec 09 from 11:10 am - 4:00 pm"
     },
     "Dr. Umair Siddiqui": {
       "doctor_id": 218037,
