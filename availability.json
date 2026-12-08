@@ -75,11 +75,11 @@
           "date": "2026-12-09",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
-          "start_time": "7:45 am",
+          "start_time": "8:45 am",
           "end_time": "2:15 pm",
-          "time_range": "7:45 am - 2:15 pm",
-          "display": "7:45 am - 2:15 pm",
-          "display_full": "Wednesday, Dec 09: 7:45 am - 2:15 pm"
+          "time_range": "8:45 am - 2:15 pm",
+          "display": "8:45 am - 2:15 pm",
+          "display_full": "Wednesday, Dec 09: 8:45 am - 2:15 pm"
         },
         {
           "date": "2026-12-10",
@@ -107,11 +107,11 @@
           "date": "2026-12-09",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
-          "start_time": "7:45 am",
+          "start_time": "8:45 am",
           "end_time": "2:15 pm",
-          "time_range": "7:45 am - 2:15 pm",
-          "display": "7:45 am - 2:15 pm",
-          "display_full": "Wednesday, Dec 09: 7:45 am - 2:15 pm"
+          "time_range": "8:45 am - 2:15 pm",
+          "display": "8:45 am - 2:15 pm",
+          "display_full": "Wednesday, Dec 09: 8:45 am - 2:15 pm"
         },
         {
           "date": "2026-12-10",
@@ -135,7 +135,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 09 from 7:45 am - 2:15 pm"
+      "availability": "Wednesday, Dec 09 from 8:45 am - 2:15 pm"
     },
     "Practice Nurse": {
       "doctor_id": 198821,
@@ -209,11 +209,11 @@
           "date": "2026-12-09",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
-          "start_time": "11:45 am",
+          "start_time": "12:15 pm",
           "end_time": "2:45 pm",
-          "time_range": "11:45 am - 2:45 pm",
-          "display": "11:45 am - 2:45 pm",
-          "display_full": "Wednesday, Dec 09: 11:45 am - 2:45 pm"
+          "time_range": "12:15 pm - 2:45 pm",
+          "display": "12:15 pm - 2:45 pm",
+          "display_full": "Wednesday, Dec 09: 12:15 pm - 2:45 pm"
         },
         {
           "date": "2026-12-10",
@@ -241,11 +241,11 @@
           "date": "2026-12-09",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
-          "start_time": "11:45 am",
+          "start_time": "12:15 pm",
           "end_time": "2:45 pm",
-          "time_range": "11:45 am - 2:45 pm",
-          "display": "11:45 am - 2:45 pm",
-          "display_full": "Wednesday, Dec 09: 11:45 am - 2:45 pm"
+          "time_range": "12:15 pm - 2:45 pm",
+          "display": "12:15 pm - 2:45 pm",
+          "display_full": "Wednesday, Dec 09: 12:15 pm - 2:45 pm"
         },
         {
           "date": "2026-12-10",
@@ -269,7 +269,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 09 from 11:45 am - 2:45 pm"
+      "availability": "Wednesday, Dec 09 from 12:15 pm - 2:45 pm"
     },
     "Dr. Nasim Ullah": {
       "doctor_id": 246027,
@@ -622,11 +622,11 @@
           "date": "2026-12-11",
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
-          "start_time": "8:00 am",
+          "start_time": "9:15 am",
           "end_time": "1:45 pm",
-          "time_range": "8:00 am - 1:45 pm",
-          "display": "8:00 am - 1:45 pm",
-          "display_full": "Friday, Dec 11: 8:00 am - 1:45 pm"
+          "time_range": "9:15 am - 1:45 pm",
+          "display": "9:15 am - 1:45 pm",
+          "display_full": "Friday, Dec 11: 9:15 am - 1:45 pm"
         }
       ],
       "patches": [
@@ -644,11 +644,11 @@
           "date": "2026-12-11",
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
-          "start_time": "8:00 am",
+          "start_time": "9:15 am",
           "end_time": "1:45 pm",
-          "time_range": "8:00 am - 1:45 pm",
-          "display": "8:00 am - 1:45 pm",
-          "display_full": "Friday, Dec 11: 8:00 am - 1:45 pm"
+          "time_range": "9:15 am - 1:45 pm",
+          "display": "9:15 am - 1:45 pm",
+          "display_full": "Friday, Dec 11: 9:15 am - 1:45 pm"
         }
       ],
       "scrape_status": "ok",
@@ -745,10 +745,10 @@
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 10",
           "start_time": "12:45 pm",
-          "end_time": "2:45 pm",
-          "time_range": "12:45 pm - 2:45 pm",
-          "display": "12:45 pm - 2:45 pm",
-          "display_full": "Thursday, Dec 10: 12:45 pm - 2:45 pm"
+          "end_time": "1:30 pm",
+          "time_range": "12:45 pm - 1:30 pm",
+          "display": "12:45 pm - 1:30 pm",
+          "display_full": "Thursday, Dec 10: 12:45 pm - 1:30 pm"
         },
         {
           "date": "2026-12-11",
@@ -777,10 +777,10 @@
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 10",
           "start_time": "12:45 pm",
-          "end_time": "2:45 pm",
-          "time_range": "12:45 pm - 2:45 pm",
-          "display": "12:45 pm - 2:45 pm",
-          "display_full": "Thursday, Dec 10: 12:45 pm - 2:45 pm"
+          "end_time": "1:30 pm",
+          "time_range": "12:45 pm - 1:30 pm",
+          "display": "12:45 pm - 1:30 pm",
+          "display_full": "Thursday, Dec 10: 12:45 pm - 1:30 pm"
         },
         {
           "date": "2026-12-11",
@@ -804,7 +804,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Thursday, Dec 10 from 12:45 pm - 2:45 pm"
+      "availability": "Thursday, Dec 10 from 12:45 pm - 1:30 pm"
     },
     "Dr. Saiqa Syeda": {
       "doctor_id": 129248,
@@ -1438,52 +1438,10 @@
       ],
       "profile_url": "https://www.hotdoc.com.au/medical-centres/kearneys-spring-QLD-4350/gp-ultra-hub-toowoomba-plaza/doctors/dr-jahangir-khan-6",
       "booking_url": "https://www.hotdoc.com.au/medical-centres/kearneys-spring-QLD-4350/gp-ultra-hub-toowoomba-plaza/doctors/dr-jahangir-khan-6",
-      "availability_patches": [
-        {
-          "date": "2026-12-10",
-          "day_name": "Thursday",
-          "date_label": "Thursday, Dec 10",
-          "start_time": "8:00 am",
-          "end_time": "4:00 pm",
-          "time_range": "8:00 am - 4:00 pm",
-          "display": "8:00 am - 4:00 pm",
-          "display_full": "Thursday, Dec 10: 8:00 am - 4:00 pm"
-        },
-        {
-          "date": "2026-12-11",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 11",
-          "start_time": "8:00 am",
-          "end_time": "4:00 pm",
-          "time_range": "8:00 am - 4:00 pm",
-          "display": "8:00 am - 4:00 pm",
-          "display_full": "Friday, Dec 11: 8:00 am - 4:00 pm"
-        }
-      ],
-      "patches": [
-        {
-          "date": "2026-12-10",
-          "day_name": "Thursday",
-          "date_label": "Thursday, Dec 10",
-          "start_time": "8:00 am",
-          "end_time": "4:00 pm",
-          "time_range": "8:00 am - 4:00 pm",
-          "display": "8:00 am - 4:00 pm",
-          "display_full": "Thursday, Dec 10: 8:00 am - 4:00 pm"
-        },
-        {
-          "date": "2026-12-11",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 11",
-          "start_time": "8:00 am",
-          "end_time": "4:00 pm",
-          "time_range": "8:00 am - 4:00 pm",
-          "display": "8:00 am - 4:00 pm",
-          "display_full": "Friday, Dec 11: 8:00 am - 4:00 pm"
-        }
-      ],
-      "scrape_status": "ok",
-      "availability": "Thursday, Dec 10 from 8:00 am - 4:00 pm"
+      "availability_patches": [],
+      "patches": [],
+      "scrape_status": "no_availability",
+      "availability": "Call clinic to book"
     },
     "Dr. Umair Siddiqui": {
       "doctor_id": 218037,
