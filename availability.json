@@ -76,10 +76,10 @@
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
           "start_time": "7:45 am",
-          "end_time": "2:30 pm",
-          "time_range": "7:45 am - 2:30 pm",
-          "display": "7:45 am - 2:30 pm",
-          "display_full": "Wednesday, Dec 09: 7:45 am - 2:30 pm"
+          "end_time": "2:15 pm",
+          "time_range": "7:45 am - 2:15 pm",
+          "display": "7:45 am - 2:15 pm",
+          "display_full": "Wednesday, Dec 09: 7:45 am - 2:15 pm"
         },
         {
           "date": "2026-12-10",
@@ -108,10 +108,10 @@
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
           "start_time": "7:45 am",
-          "end_time": "2:30 pm",
-          "time_range": "7:45 am - 2:30 pm",
-          "display": "7:45 am - 2:30 pm",
-          "display_full": "Wednesday, Dec 09: 7:45 am - 2:30 pm"
+          "end_time": "2:15 pm",
+          "time_range": "7:45 am - 2:15 pm",
+          "display": "7:45 am - 2:15 pm",
+          "display_full": "Wednesday, Dec 09: 7:45 am - 2:15 pm"
         },
         {
           "date": "2026-12-10",
@@ -135,7 +135,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 09 from 7:45 am - 2:30 pm"
+      "availability": "Wednesday, Dec 09 from 7:45 am - 2:15 pm"
     },
     "Practice Nurse": {
       "doctor_id": 198821,
@@ -1093,11 +1093,11 @@
           "date": "2026-12-09",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
-          "start_time": "9:00 am",
+          "start_time": "10:45 am",
           "end_time": "3:45 pm",
-          "time_range": "9:00 am - 3:45 pm",
-          "display": "9:00 am - 3:45 pm",
-          "display_full": "Wednesday, Dec 09: 9:00 am - 3:45 pm"
+          "time_range": "10:45 am - 3:45 pm",
+          "display": "10:45 am - 3:45 pm",
+          "display_full": "Wednesday, Dec 09: 10:45 am - 3:45 pm"
         },
         {
           "date": "2026-12-10",
@@ -1125,11 +1125,11 @@
           "date": "2026-12-09",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
-          "start_time": "9:00 am",
+          "start_time": "10:45 am",
           "end_time": "3:45 pm",
-          "time_range": "9:00 am - 3:45 pm",
-          "display": "9:00 am - 3:45 pm",
-          "display_full": "Wednesday, Dec 09: 9:00 am - 3:45 pm"
+          "time_range": "10:45 am - 3:45 pm",
+          "display": "10:45 am - 3:45 pm",
+          "display_full": "Wednesday, Dec 09: 10:45 am - 3:45 pm"
         },
         {
           "date": "2026-12-10",
@@ -1153,7 +1153,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 09 from 9:00 am - 3:45 pm"
+      "availability": "Wednesday, Dec 09 from 10:45 am - 3:45 pm"
     }
   },
   "Toowoomba": {
@@ -1348,11 +1348,11 @@
           "date": "2026-12-09",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
-          "start_time": "12:10 pm",
+          "start_time": "1:00 pm",
           "end_time": "3:20 pm",
-          "time_range": "12:10 pm - 3:20 pm",
-          "display": "12:10 pm - 3:20 pm",
-          "display_full": "Wednesday, Dec 09: 12:10 pm - 3:20 pm"
+          "time_range": "1:00 pm - 3:20 pm",
+          "display": "1:00 pm - 3:20 pm",
+          "display_full": "Wednesday, Dec 09: 1:00 pm - 3:20 pm"
         },
         {
           "date": "2026-12-10",
@@ -1380,11 +1380,11 @@
           "date": "2026-12-09",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 09",
-          "start_time": "12:10 pm",
+          "start_time": "1:00 pm",
           "end_time": "3:20 pm",
-          "time_range": "12:10 pm - 3:20 pm",
-          "display": "12:10 pm - 3:20 pm",
-          "display_full": "Wednesday, Dec 09: 12:10 pm - 3:20 pm"
+          "time_range": "1:00 pm - 3:20 pm",
+          "display": "1:00 pm - 3:20 pm",
+          "display_full": "Wednesday, Dec 09: 1:00 pm - 3:20 pm"
         },
         {
           "date": "2026-12-10",
@@ -1408,7 +1408,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 09 from 12:10 pm - 3:20 pm"
+      "availability": "Wednesday, Dec 09 from 1:00 pm - 3:20 pm"
     },
     "Dr. Jahangir Khan": {
       "doctor_id": 228958,
