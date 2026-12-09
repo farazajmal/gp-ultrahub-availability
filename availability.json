@@ -44,8 +44,8 @@
       "gender": "Male",
       "qualifications": [
         "MRCGP",
-        "Dip Occ Med (RCPI)",
-        "MBBS"
+        "MBBS",
+        "Dip Occ Med (RCPI)"
       ],
       "areas_of_interest": [
         "Family Medicine",
@@ -165,10 +165,10 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MRCGP",
-        "MBBS",
         "MCPS",
-        "MCPS (Family Medicine)"
+        "MRCGP",
+        "MCPS (Family Medicine)",
+        "MBBS"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -260,9 +260,9 @@
       "qualifications": [
         "MRCGP",
         "DFM",
-        "MCPS",
         "MBBS",
-        "General Practitioner"
+        "General Practitioner",
+        "MCPS"
       ],
       "areas_of_interest": [
         "Chronic disease management",
@@ -419,8 +419,8 @@
       "gender": "Female",
       "qualifications": [
         "MRCGP",
-        "MBBS",
-        "MCPS (Family Medicine)"
+        "MCPS (Family Medicine)",
+        "MBBS"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -927,11 +927,11 @@
           "date": "2026-12-10",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 10",
-          "start_time": "1:00 pm",
+          "start_time": "1:15 pm",
           "end_time": "2:15 pm",
-          "time_range": "1:00 pm - 2:15 pm",
-          "display": "1:00 pm - 2:15 pm",
-          "display_full": "Thursday, Dec 10: 1:00 pm - 2:15 pm"
+          "time_range": "1:15 pm - 2:15 pm",
+          "display": "1:15 pm - 2:15 pm",
+          "display_full": "Thursday, Dec 10: 1:15 pm - 2:15 pm"
         },
         {
           "date": "2026-12-11",
@@ -969,11 +969,11 @@
           "date": "2026-12-10",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 10",
-          "start_time": "1:00 pm",
+          "start_time": "1:15 pm",
           "end_time": "2:15 pm",
-          "time_range": "1:00 pm - 2:15 pm",
-          "display": "1:00 pm - 2:15 pm",
-          "display_full": "Thursday, Dec 10: 1:00 pm - 2:15 pm"
+          "time_range": "1:15 pm - 2:15 pm",
+          "display": "1:15 pm - 2:15 pm",
+          "display_full": "Thursday, Dec 10: 1:15 pm - 2:15 pm"
         },
         {
           "date": "2026-12-11",
@@ -1007,7 +1007,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Thursday, Dec 10 from 1:00 pm - 2:15 pm"
+      "availability": "Thursday, Dec 10 from 1:15 pm - 2:15 pm"
     }
   },
   "Burnett Heads": {
@@ -1325,8 +1325,8 @@
       "gender": "Female",
       "qualifications": [
         "MRCGP",
-        "MBBS",
-        "MRCPG"
+        "MRCPG",
+        "MBBS"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
