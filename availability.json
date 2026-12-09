@@ -449,10 +449,10 @@
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
           "start_time": "7:30 am",
-          "end_time": "1:00 pm",
-          "time_range": "7:30 am - 1:00 pm",
-          "display": "7:30 am - 1:00 pm",
-          "display_full": "Friday, Dec 11: 7:30 am - 1:00 pm"
+          "end_time": "12:15 pm",
+          "time_range": "7:30 am - 12:15 pm",
+          "display": "7:30 am - 12:15 pm",
+          "display_full": "Friday, Dec 11: 7:30 am - 12:15 pm"
         },
         {
           "date": "2026-12-12",
@@ -481,10 +481,10 @@
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
           "start_time": "7:30 am",
-          "end_time": "1:00 pm",
-          "time_range": "7:30 am - 1:00 pm",
-          "display": "7:30 am - 1:00 pm",
-          "display_full": "Friday, Dec 11: 7:30 am - 1:00 pm"
+          "end_time": "12:15 pm",
+          "time_range": "7:30 am - 12:15 pm",
+          "display": "7:30 am - 12:15 pm",
+          "display_full": "Friday, Dec 11: 7:30 am - 12:15 pm"
         },
         {
           "date": "2026-12-12",
@@ -1283,11 +1283,11 @@
           "date": "2026-12-10",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 10",
-          "start_time": "9:10 am",
+          "start_time": "10:10 am",
           "end_time": "4:00 pm",
-          "time_range": "9:10 am - 4:00 pm",
-          "display": "9:10 am - 4:00 pm",
-          "display_full": "Thursday, Dec 10: 9:10 am - 4:00 pm"
+          "time_range": "10:10 am - 4:00 pm",
+          "display": "10:10 am - 4:00 pm",
+          "display_full": "Thursday, Dec 10: 10:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-11",
@@ -1305,11 +1305,11 @@
           "date": "2026-12-10",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 10",
-          "start_time": "9:10 am",
+          "start_time": "10:10 am",
           "end_time": "4:00 pm",
-          "time_range": "9:10 am - 4:00 pm",
-          "display": "9:10 am - 4:00 pm",
-          "display_full": "Thursday, Dec 10: 9:10 am - 4:00 pm"
+          "time_range": "10:10 am - 4:00 pm",
+          "display": "10:10 am - 4:00 pm",
+          "display_full": "Thursday, Dec 10: 10:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-11",
@@ -1323,7 +1323,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Thursday, Dec 10 from 9:10 am - 4:00 pm"
+      "availability": "Thursday, Dec 10 from 10:10 am - 4:00 pm"
     },
     "Dr. Umair Siddiqui": {
       "doctor_id": 218037,
