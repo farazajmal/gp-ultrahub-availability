@@ -189,11 +189,11 @@
           "date": "2026-12-10",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 10",
-          "start_time": "1:45 pm",
+          "start_time": "12:15 pm",
           "end_time": "4:30 pm",
-          "time_range": "1:45 pm - 4:30 pm",
-          "display": "1:45 pm - 4:30 pm",
-          "display_full": "Thursday, Dec 10: 1:45 pm - 4:30 pm"
+          "time_range": "12:15 pm - 4:30 pm",
+          "display": "12:15 pm - 4:30 pm",
+          "display_full": "Thursday, Dec 10: 12:15 pm - 4:30 pm"
         }
       ],
       "patches": [
@@ -201,15 +201,15 @@
           "date": "2026-12-10",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 10",
-          "start_time": "1:45 pm",
+          "start_time": "12:15 pm",
           "end_time": "4:30 pm",
-          "time_range": "1:45 pm - 4:30 pm",
-          "display": "1:45 pm - 4:30 pm",
-          "display_full": "Thursday, Dec 10: 1:45 pm - 4:30 pm"
+          "time_range": "12:15 pm - 4:30 pm",
+          "display": "12:15 pm - 4:30 pm",
+          "display_full": "Thursday, Dec 10: 12:15 pm - 4:30 pm"
         }
       ],
       "scrape_status": "ok",
-      "availability": "Thursday, Dec 10 from 1:45 pm - 4:30 pm"
+      "availability": "Thursday, Dec 10 from 12:15 pm - 4:30 pm"
     },
     "Dr. Nasim Ullah": {
       "doctor_id": 246027,
@@ -458,11 +458,11 @@
           "date": "2026-12-12",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 12",
-          "start_time": "12:15 pm",
+          "start_time": "12:30 pm",
           "end_time": "3:45 pm",
-          "time_range": "12:15 pm - 3:45 pm",
-          "display": "12:15 pm - 3:45 pm",
-          "display_full": "Saturday, Dec 12: 12:15 pm - 3:45 pm"
+          "time_range": "12:30 pm - 3:45 pm",
+          "display": "12:30 pm - 3:45 pm",
+          "display_full": "Saturday, Dec 12: 12:30 pm - 3:45 pm"
         }
       ],
       "patches": [
@@ -490,11 +490,11 @@
           "date": "2026-12-12",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 12",
-          "start_time": "12:15 pm",
+          "start_time": "12:30 pm",
           "end_time": "3:45 pm",
-          "time_range": "12:15 pm - 3:45 pm",
-          "display": "12:15 pm - 3:45 pm",
-          "display_full": "Saturday, Dec 12: 12:15 pm - 3:45 pm"
+          "time_range": "12:30 pm - 3:45 pm",
+          "display": "12:30 pm - 3:45 pm",
+          "display_full": "Saturday, Dec 12: 12:30 pm - 3:45 pm"
         }
       ],
       "scrape_status": "ok",
@@ -552,11 +552,11 @@
           "date": "2026-12-11",
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
-          "start_time": "11:45 am",
+          "start_time": "12:15 pm",
           "end_time": "1:45 pm",
-          "time_range": "11:45 am - 1:45 pm",
-          "display": "11:45 am - 1:45 pm",
-          "display_full": "Friday, Dec 11: 11:45 am - 1:45 pm"
+          "time_range": "12:15 pm - 1:45 pm",
+          "display": "12:15 pm - 1:45 pm",
+          "display_full": "Friday, Dec 11: 12:15 pm - 1:45 pm"
         }
       ],
       "patches": [
@@ -564,15 +564,15 @@
           "date": "2026-12-11",
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
-          "start_time": "11:45 am",
+          "start_time": "12:15 pm",
           "end_time": "1:45 pm",
-          "time_range": "11:45 am - 1:45 pm",
-          "display": "11:45 am - 1:45 pm",
-          "display_full": "Friday, Dec 11: 11:45 am - 1:45 pm"
+          "time_range": "12:15 pm - 1:45 pm",
+          "display": "12:15 pm - 1:45 pm",
+          "display_full": "Friday, Dec 11: 12:15 pm - 1:45 pm"
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 11 from 11:45 am - 1:45 pm"
+      "availability": "Friday, Dec 11 from 12:15 pm - 1:45 pm"
     },
     "Dr. Aisha Asghar": {
       "doctor_id": 150207,
@@ -1112,16 +1112,6 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/kearneys-spring-QLD-4350/gp-ultra-hub-toowoomba-plaza/doctors/dr-nauman-ahmed-1",
       "availability_patches": [
         {
-          "date": "2026-12-09",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 09",
-          "start_time": "6:20 pm",
-          "end_time": "6:20 pm",
-          "time_range": "6:20 pm",
-          "display": "6:20 pm",
-          "display_full": "Wednesday, Dec 09: 6:20 pm"
-        },
-        {
           "date": "2026-12-10",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 10",
@@ -1144,16 +1134,6 @@
       ],
       "patches": [
         {
-          "date": "2026-12-09",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 09",
-          "start_time": "6:20 pm",
-          "end_time": "6:20 pm",
-          "time_range": "6:20 pm",
-          "display": "6:20 pm",
-          "display_full": "Wednesday, Dec 09: 6:20 pm"
-        },
-        {
           "date": "2026-12-10",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 10",
@@ -1175,7 +1155,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 09 from 6:20 pm"
+      "availability": "Thursday, Dec 10 from 12:20 pm - 6:40 pm"
     },
     "Dr. Aasma Sheraz": {
       "doctor_id": 242874,
