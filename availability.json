@@ -552,11 +552,11 @@
           "date": "2026-12-11",
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
-          "start_time": "12:15 pm",
+          "start_time": "11:45 am",
           "end_time": "1:45 pm",
-          "time_range": "12:15 pm - 1:45 pm",
-          "display": "12:15 pm - 1:45 pm",
-          "display_full": "Friday, Dec 11: 12:15 pm - 1:45 pm"
+          "time_range": "11:45 am - 1:45 pm",
+          "display": "11:45 am - 1:45 pm",
+          "display_full": "Friday, Dec 11: 11:45 am - 1:45 pm"
         }
       ],
       "patches": [
@@ -564,15 +564,15 @@
           "date": "2026-12-11",
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
-          "start_time": "12:15 pm",
+          "start_time": "11:45 am",
           "end_time": "1:45 pm",
-          "time_range": "12:15 pm - 1:45 pm",
-          "display": "12:15 pm - 1:45 pm",
-          "display_full": "Friday, Dec 11: 12:15 pm - 1:45 pm"
+          "time_range": "11:45 am - 1:45 pm",
+          "display": "11:45 am - 1:45 pm",
+          "display_full": "Friday, Dec 11: 11:45 am - 1:45 pm"
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 11 from 12:15 pm - 1:45 pm"
+      "availability": "Friday, Dec 11 from 11:45 am - 1:45 pm"
     },
     "Dr. Aisha Asghar": {
       "doctor_id": 150207,
@@ -807,11 +807,11 @@
           "date": "2026-12-10",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 10",
-          "start_time": "12:45 pm",
+          "start_time": "1:00 pm",
           "end_time": "2:15 pm",
-          "time_range": "12:45 pm - 2:15 pm",
-          "display": "12:45 pm - 2:15 pm",
-          "display_full": "Thursday, Dec 10: 12:45 pm - 2:15 pm"
+          "time_range": "1:00 pm - 2:15 pm",
+          "display": "1:00 pm - 2:15 pm",
+          "display_full": "Thursday, Dec 10: 1:00 pm - 2:15 pm"
         },
         {
           "date": "2026-12-11",
@@ -839,11 +839,11 @@
           "date": "2026-12-10",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 10",
-          "start_time": "12:45 pm",
+          "start_time": "1:00 pm",
           "end_time": "2:15 pm",
-          "time_range": "12:45 pm - 2:15 pm",
-          "display": "12:45 pm - 2:15 pm",
-          "display_full": "Thursday, Dec 10: 12:45 pm - 2:15 pm"
+          "time_range": "1:00 pm - 2:15 pm",
+          "display": "1:00 pm - 2:15 pm",
+          "display_full": "Thursday, Dec 10: 1:00 pm - 2:15 pm"
         },
         {
           "date": "2026-12-11",
@@ -867,7 +867,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Thursday, Dec 10 from 12:45 pm - 2:15 pm"
+      "availability": "Thursday, Dec 10 from 1:00 pm - 2:15 pm"
     }
   },
   "Burnett Heads": {
@@ -1283,11 +1283,11 @@
           "date": "2026-12-10",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 10",
-          "start_time": "8:10 am",
+          "start_time": "9:10 am",
           "end_time": "4:00 pm",
-          "time_range": "8:10 am - 4:00 pm",
-          "display": "8:10 am - 4:00 pm",
-          "display_full": "Thursday, Dec 10: 8:10 am - 4:00 pm"
+          "time_range": "9:10 am - 4:00 pm",
+          "display": "9:10 am - 4:00 pm",
+          "display_full": "Thursday, Dec 10: 9:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-11",
@@ -1305,11 +1305,11 @@
           "date": "2026-12-10",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 10",
-          "start_time": "8:10 am",
+          "start_time": "9:10 am",
           "end_time": "4:00 pm",
-          "time_range": "8:10 am - 4:00 pm",
-          "display": "8:10 am - 4:00 pm",
-          "display_full": "Thursday, Dec 10: 8:10 am - 4:00 pm"
+          "time_range": "9:10 am - 4:00 pm",
+          "display": "9:10 am - 4:00 pm",
+          "display_full": "Thursday, Dec 10: 9:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-11",
@@ -1323,7 +1323,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Thursday, Dec 10 from 8:10 am - 4:00 pm"
+      "availability": "Thursday, Dec 10 from 9:10 am - 4:00 pm"
     },
     "Dr. Umair Siddiqui": {
       "doctor_id": 218037,
