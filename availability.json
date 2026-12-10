@@ -238,11 +238,11 @@
           "date": "2026-12-11",
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
-          "start_time": "12:45 pm",
+          "start_time": "2:30 pm",
           "end_time": "6:30 pm",
-          "time_range": "12:45 pm - 6:30 pm",
-          "display": "12:45 pm - 6:30 pm",
-          "display_full": "Friday, Dec 11: 12:45 pm - 6:30 pm"
+          "time_range": "2:30 pm - 6:30 pm",
+          "display": "2:30 pm - 6:30 pm",
+          "display_full": "Friday, Dec 11: 2:30 pm - 6:30 pm"
         },
         {
           "date": "2026-12-13",
@@ -280,11 +280,11 @@
           "date": "2026-12-11",
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
-          "start_time": "12:45 pm",
+          "start_time": "2:30 pm",
           "end_time": "6:30 pm",
-          "time_range": "12:45 pm - 6:30 pm",
-          "display": "12:45 pm - 6:30 pm",
-          "display_full": "Friday, Dec 11: 12:45 pm - 6:30 pm"
+          "time_range": "2:30 pm - 6:30 pm",
+          "display": "2:30 pm - 6:30 pm",
+          "display_full": "Friday, Dec 11: 2:30 pm - 6:30 pm"
         },
         {
           "date": "2026-12-13",
@@ -318,7 +318,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 11 from 12:45 pm - 6:30 pm"
+      "availability": "Friday, Dec 11 from 2:30 pm - 6:30 pm"
     },
     "Dr. Bushra Khan": {
       "doctor_id": 195622,
@@ -453,14 +453,24 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-shahid",
       "availability_patches": [
         {
+          "date": "2026-12-11",
+          "day_name": "Friday",
+          "date_label": "Friday, Dec 11",
+          "start_time": "7:45 am",
+          "end_time": "7:45 am",
+          "time_range": "7:45 am",
+          "display": "7:45 am",
+          "display_full": "Friday, Dec 11: 7:45 am"
+        },
+        {
           "date": "2026-12-12",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 12",
-          "start_time": "12:45 pm",
+          "start_time": "1:15 pm",
           "end_time": "3:15 pm",
-          "time_range": "12:45 pm - 3:15 pm",
-          "display": "12:45 pm - 3:15 pm",
-          "display_full": "Saturday, Dec 12: 12:45 pm - 3:15 pm"
+          "time_range": "1:15 pm - 3:15 pm",
+          "display": "1:15 pm - 3:15 pm",
+          "display_full": "Saturday, Dec 12: 1:15 pm - 3:15 pm"
         },
         {
           "date": "2026-12-14",
@@ -485,14 +495,24 @@
       ],
       "patches": [
         {
+          "date": "2026-12-11",
+          "day_name": "Friday",
+          "date_label": "Friday, Dec 11",
+          "start_time": "7:45 am",
+          "end_time": "7:45 am",
+          "time_range": "7:45 am",
+          "display": "7:45 am",
+          "display_full": "Friday, Dec 11: 7:45 am"
+        },
+        {
           "date": "2026-12-12",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 12",
-          "start_time": "12:45 pm",
+          "start_time": "1:15 pm",
           "end_time": "3:15 pm",
-          "time_range": "12:45 pm - 3:15 pm",
-          "display": "12:45 pm - 3:15 pm",
-          "display_full": "Saturday, Dec 12: 12:45 pm - 3:15 pm"
+          "time_range": "1:15 pm - 3:15 pm",
+          "display": "1:15 pm - 3:15 pm",
+          "display_full": "Saturday, Dec 12: 1:15 pm - 3:15 pm"
         },
         {
           "date": "2026-12-14",
@@ -516,7 +536,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Saturday, Dec 12 from 12:45 pm - 3:15 pm"
+      "availability": "Friday, Dec 11 from 7:45 am"
     }
   },
   "Calliope": {
