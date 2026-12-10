@@ -1243,11 +1243,11 @@
           "date": "2026-12-11",
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
-          "start_time": "8:10 am",
+          "start_time": "9:10 am",
           "end_time": "4:00 pm",
-          "time_range": "8:10 am - 4:00 pm",
-          "display": "8:10 am - 4:00 pm",
-          "display_full": "Friday, Dec 11: 8:10 am - 4:00 pm"
+          "time_range": "9:10 am - 4:00 pm",
+          "display": "9:10 am - 4:00 pm",
+          "display_full": "Friday, Dec 11: 9:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-14",
@@ -1265,11 +1265,11 @@
           "date": "2026-12-11",
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
-          "start_time": "8:10 am",
+          "start_time": "9:10 am",
           "end_time": "4:00 pm",
-          "time_range": "8:10 am - 4:00 pm",
-          "display": "8:10 am - 4:00 pm",
-          "display_full": "Friday, Dec 11: 8:10 am - 4:00 pm"
+          "time_range": "9:10 am - 4:00 pm",
+          "display": "9:10 am - 4:00 pm",
+          "display_full": "Friday, Dec 11: 9:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-14",
@@ -1283,7 +1283,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 11 from 8:10 am - 4:00 pm"
+      "availability": "Friday, Dec 11 from 9:10 am - 4:00 pm"
     },
     "Dr. Umair Siddiqui": {
       "doctor_id": 218037,
