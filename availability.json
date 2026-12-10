@@ -44,8 +44,8 @@
       "gender": "Male",
       "qualifications": [
         "Dip Occ Med (RCPI)",
-        "MRCGP",
-        "MBBS"
+        "MBBS",
+        "MRCGP"
       ],
       "areas_of_interest": [
         "Family Medicine",
@@ -72,16 +72,6 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-elsadig-hassan",
       "availability_patches": [
         {
-          "date": "2026-12-11",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 11",
-          "start_time": "12:30 pm",
-          "end_time": "3:00 pm",
-          "time_range": "12:30 pm - 3:00 pm",
-          "display": "12:30 pm - 3:00 pm",
-          "display_full": "Friday, Dec 11: 12:30 pm - 3:00 pm"
-        },
-        {
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
@@ -94,16 +84,6 @@
       ],
       "patches": [
         {
-          "date": "2026-12-11",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 11",
-          "start_time": "12:30 pm",
-          "end_time": "3:00 pm",
-          "time_range": "12:30 pm - 3:00 pm",
-          "display": "12:30 pm - 3:00 pm",
-          "display_full": "Friday, Dec 11: 12:30 pm - 3:00 pm"
-        },
-        {
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
@@ -115,7 +95,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 11 from 12:30 pm - 3:00 pm"
+      "availability": "Monday, Dec 14 from 8:45 am - 4:15 pm"
     },
     "Practice Nurse": {
       "doctor_id": 198821,
@@ -145,10 +125,10 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MRCGP",
         "MCPS (Family Medicine)",
         "MCPS",
-        "MBBS"
+        "MBBS",
+        "MRCGP"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -186,30 +166,30 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-mehwish-javaid",
       "availability_patches": [
         {
-          "date": "2026-12-10",
-          "day_name": "Thursday",
-          "date_label": "Thursday, Dec 10",
-          "start_time": "6:15 pm",
-          "end_time": "6:45 pm",
-          "time_range": "6:15 pm - 6:45 pm",
-          "display": "6:15 pm - 6:45 pm",
-          "display_full": "Thursday, Dec 10: 6:15 pm - 6:45 pm"
+          "date": "2026-12-11",
+          "day_name": "Friday",
+          "date_label": "Friday, Dec 11",
+          "start_time": "4:00 pm",
+          "end_time": "4:00 pm",
+          "time_range": "4:00 pm",
+          "display": "4:00 pm",
+          "display_full": "Friday, Dec 11: 4:00 pm"
         }
       ],
       "patches": [
         {
-          "date": "2026-12-10",
-          "day_name": "Thursday",
-          "date_label": "Thursday, Dec 10",
-          "start_time": "6:15 pm",
-          "end_time": "6:45 pm",
-          "time_range": "6:15 pm - 6:45 pm",
-          "display": "6:15 pm - 6:45 pm",
-          "display_full": "Thursday, Dec 10: 6:15 pm - 6:45 pm"
+          "date": "2026-12-11",
+          "day_name": "Friday",
+          "date_label": "Friday, Dec 11",
+          "start_time": "4:00 pm",
+          "end_time": "4:00 pm",
+          "time_range": "4:00 pm",
+          "display": "4:00 pm",
+          "display_full": "Friday, Dec 11: 4:00 pm"
         }
       ],
       "scrape_status": "ok",
-      "availability": "Thursday, Dec 10 from 6:15 pm - 6:45 pm"
+      "availability": "Friday, Dec 11 from 4:00 pm"
     },
     "Dr. Nasim Ullah": {
       "doctor_id": 246027,
@@ -219,10 +199,10 @@
       "gender": "Male",
       "qualifications": [
         "General Practitioner",
-        "DFM",
         "MCPS",
         "MRCGP",
-        "MBBS"
+        "MBBS",
+        "DFM"
       ],
       "areas_of_interest": [
         "Chronic disease management",
@@ -378,9 +358,9 @@
       "provider_type": "Physiotherapist",
       "gender": "Female",
       "qualifications": [
-        "MRCGP",
         "MCPS (Family Medicine)",
-        "MBBS"
+        "MBBS",
+        "MRCGP"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -455,16 +435,6 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-shahid",
       "availability_patches": [
         {
-          "date": "2026-12-11",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 11",
-          "start_time": "7:00 am",
-          "end_time": "7:00 am",
-          "time_range": "7:00 am",
-          "display": "7:00 am",
-          "display_full": "Friday, Dec 11: 7:00 am"
-        },
-        {
           "date": "2026-12-12",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 12",
@@ -487,16 +457,6 @@
       ],
       "patches": [
         {
-          "date": "2026-12-11",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 11",
-          "start_time": "7:00 am",
-          "end_time": "7:00 am",
-          "time_range": "7:00 am",
-          "display": "7:00 am",
-          "display_full": "Friday, Dec 11: 7:00 am"
-        },
-        {
           "date": "2026-12-12",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 12",
@@ -518,7 +478,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 11 from 7:00 am"
+      "availability": "Saturday, Dec 12 from 12:45 pm - 3:15 pm"
     }
   },
   "Calliope": {
@@ -788,8 +748,8 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MRCGP",
-        "MBBS"
+        "MBBS",
+        "MRCGP"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -1112,24 +1072,14 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/kearneys-spring-QLD-4350/gp-ultra-hub-toowoomba-plaza/doctors/dr-nauman-ahmed-1",
       "availability_patches": [
         {
-          "date": "2026-12-10",
-          "day_name": "Thursday",
-          "date_label": "Thursday, Dec 10",
-          "start_time": "6:10 pm",
-          "end_time": "6:40 pm",
-          "time_range": "6:10 pm - 6:40 pm",
-          "display": "6:10 pm - 6:40 pm",
-          "display_full": "Thursday, Dec 10: 6:10 pm - 6:40 pm"
-        },
-        {
           "date": "2026-12-11",
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
-          "start_time": "12:00 pm",
+          "start_time": "1:50 pm",
           "end_time": "6:40 pm",
-          "time_range": "12:00 pm - 6:40 pm",
-          "display": "12:00 pm - 6:40 pm",
-          "display_full": "Friday, Dec 11: 12:00 pm - 6:40 pm"
+          "time_range": "1:50 pm - 6:40 pm",
+          "display": "1:50 pm - 6:40 pm",
+          "display_full": "Friday, Dec 11: 1:50 pm - 6:40 pm"
         },
         {
           "date": "2026-12-14",
@@ -1144,24 +1094,14 @@
       ],
       "patches": [
         {
-          "date": "2026-12-10",
-          "day_name": "Thursday",
-          "date_label": "Thursday, Dec 10",
-          "start_time": "6:10 pm",
-          "end_time": "6:40 pm",
-          "time_range": "6:10 pm - 6:40 pm",
-          "display": "6:10 pm - 6:40 pm",
-          "display_full": "Thursday, Dec 10: 6:10 pm - 6:40 pm"
-        },
-        {
           "date": "2026-12-11",
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
-          "start_time": "12:00 pm",
+          "start_time": "1:50 pm",
           "end_time": "6:40 pm",
-          "time_range": "12:00 pm - 6:40 pm",
-          "display": "12:00 pm - 6:40 pm",
-          "display_full": "Friday, Dec 11: 12:00 pm - 6:40 pm"
+          "time_range": "1:50 pm - 6:40 pm",
+          "display": "1:50 pm - 6:40 pm",
+          "display_full": "Friday, Dec 11: 1:50 pm - 6:40 pm"
         },
         {
           "date": "2026-12-14",
@@ -1175,7 +1115,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Thursday, Dec 10 from 6:10 pm - 6:40 pm"
+      "availability": "Friday, Dec 11 from 1:50 pm - 6:40 pm"
     },
     "Dr. Aasma Sheraz": {
       "doctor_id": 242874,
@@ -1184,9 +1124,9 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MRCGP",
         "MRCPG",
-        "MBBS"
+        "MBBS",
+        "MRCGP"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
