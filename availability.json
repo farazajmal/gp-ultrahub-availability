@@ -85,11 +85,11 @@
           "date": "2026-12-15",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 15",
-          "start_time": "9:00 am",
+          "start_time": "10:15 am",
           "end_time": "3:45 pm",
-          "time_range": "9:00 am - 3:45 pm",
-          "display": "9:00 am - 3:45 pm",
-          "display_full": "Tuesday, Dec 15: 9:00 am - 3:45 pm"
+          "time_range": "10:15 am - 3:45 pm",
+          "display": "10:15 am - 3:45 pm",
+          "display_full": "Tuesday, Dec 15: 10:15 am - 3:45 pm"
         }
       ],
       "patches": [
@@ -107,11 +107,11 @@
           "date": "2026-12-15",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 15",
-          "start_time": "9:00 am",
+          "start_time": "10:15 am",
           "end_time": "3:45 pm",
-          "time_range": "9:00 am - 3:45 pm",
-          "display": "9:00 am - 3:45 pm",
-          "display_full": "Tuesday, Dec 15: 9:00 am - 3:45 pm"
+          "time_range": "10:15 am - 3:45 pm",
+          "display": "10:15 am - 3:45 pm",
+          "display_full": "Tuesday, Dec 15: 10:15 am - 3:45 pm"
         }
       ],
       "scrape_status": "ok",
@@ -184,32 +184,10 @@
       ],
       "profile_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-mehwish-javaid",
       "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-mehwish-javaid",
-      "availability_patches": [
-        {
-          "date": "2026-12-11",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 11",
-          "start_time": "2:15 pm",
-          "end_time": "2:15 pm",
-          "time_range": "2:15 pm",
-          "display": "2:15 pm",
-          "display_full": "Friday, Dec 11: 2:15 pm"
-        }
-      ],
-      "patches": [
-        {
-          "date": "2026-12-11",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 11",
-          "start_time": "2:15 pm",
-          "end_time": "2:15 pm",
-          "time_range": "2:15 pm",
-          "display": "2:15 pm",
-          "display_full": "Friday, Dec 11: 2:15 pm"
-        }
-      ],
-      "scrape_status": "ok",
-      "availability": "Friday, Dec 11 from 2:15 pm"
+      "availability_patches": [],
+      "patches": [],
+      "scrape_status": "no_availability",
+      "availability": "Call clinic to book"
     },
     "Dr. Nasim Ullah": {
       "doctor_id": 246027,
@@ -999,32 +977,10 @@
       ],
       "profile_url": "https://www.hotdoc.com.au/medical-centres/burnett-heads-QLD-4670/gp-ultra-hub-burnett-heads/doctors/dr-carmen-au-1",
       "booking_url": "https://www.hotdoc.com.au/medical-centres/burnett-heads-QLD-4670/gp-ultra-hub-burnett-heads/doctors/dr-carmen-au-1",
-      "availability_patches": [
-        {
-          "date": "2026-12-15",
-          "day_name": "Tuesday",
-          "date_label": "Tuesday, Dec 15",
-          "start_time": "3:30 pm",
-          "end_time": "3:30 pm",
-          "time_range": "3:30 pm",
-          "display": "3:30 pm",
-          "display_full": "Tuesday, Dec 15: 3:30 pm"
-        }
-      ],
-      "patches": [
-        {
-          "date": "2026-12-15",
-          "day_name": "Tuesday",
-          "date_label": "Tuesday, Dec 15",
-          "start_time": "3:30 pm",
-          "end_time": "3:30 pm",
-          "time_range": "3:30 pm",
-          "display": "3:30 pm",
-          "display_full": "Tuesday, Dec 15: 3:30 pm"
-        }
-      ],
-      "scrape_status": "ok",
-      "availability": "Tuesday, Dec 15 from 3:30 pm"
+      "availability_patches": [],
+      "patches": [],
+      "scrape_status": "no_availability",
+      "availability": "Call clinic to book"
     },
     "Dr. Rezwan Alam": {
       "doctor_id": 239619,
@@ -1075,11 +1031,11 @@
           "date": "2026-12-11",
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
-          "start_time": "11:45 am",
+          "start_time": "3:15 pm",
           "end_time": "3:15 pm",
-          "time_range": "11:45 am - 3:15 pm",
-          "display": "11:45 am - 3:15 pm",
-          "display_full": "Friday, Dec 11: 11:45 am - 3:15 pm"
+          "time_range": "3:15 pm",
+          "display": "3:15 pm",
+          "display_full": "Friday, Dec 11: 3:15 pm"
         },
         {
           "date": "2026-12-15",
@@ -1097,11 +1053,11 @@
           "date": "2026-12-11",
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
-          "start_time": "11:45 am",
+          "start_time": "3:15 pm",
           "end_time": "3:15 pm",
-          "time_range": "11:45 am - 3:15 pm",
-          "display": "11:45 am - 3:15 pm",
-          "display_full": "Friday, Dec 11: 11:45 am - 3:15 pm"
+          "time_range": "3:15 pm",
+          "display": "3:15 pm",
+          "display_full": "Friday, Dec 11: 3:15 pm"
         },
         {
           "date": "2026-12-15",
@@ -1115,7 +1071,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 11 from 11:45 am - 3:15 pm"
+      "availability": "Friday, Dec 11 from 3:15 pm"
     }
   },
   "Toowoomba": {
@@ -1197,11 +1153,11 @@
           "date": "2026-12-11",
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
-          "start_time": "3:40 pm",
+          "start_time": "5:50 pm",
           "end_time": "6:40 pm",
-          "time_range": "3:40 pm - 6:40 pm",
-          "display": "3:40 pm - 6:40 pm",
-          "display_full": "Friday, Dec 11: 3:40 pm - 6:40 pm"
+          "time_range": "5:50 pm - 6:40 pm",
+          "display": "5:50 pm - 6:40 pm",
+          "display_full": "Friday, Dec 11: 5:50 pm - 6:40 pm"
         },
         {
           "date": "2026-12-14",
@@ -1229,11 +1185,11 @@
           "date": "2026-12-11",
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
-          "start_time": "3:40 pm",
+          "start_time": "5:50 pm",
           "end_time": "6:40 pm",
-          "time_range": "3:40 pm - 6:40 pm",
-          "display": "3:40 pm - 6:40 pm",
-          "display_full": "Friday, Dec 11: 3:40 pm - 6:40 pm"
+          "time_range": "5:50 pm - 6:40 pm",
+          "display": "5:50 pm - 6:40 pm",
+          "display_full": "Friday, Dec 11: 5:50 pm - 6:40 pm"
         },
         {
           "date": "2026-12-14",
@@ -1257,7 +1213,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 11 from 3:40 pm - 6:40 pm"
+      "availability": "Friday, Dec 11 from 5:50 pm - 6:40 pm"
     },
     "Dr. Aasma Sheraz": {
       "doctor_id": 242874,
@@ -1310,21 +1266,21 @@
           "date": "2026-12-11",
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
-          "start_time": "8:50 am",
+          "start_time": "12:10 pm",
           "end_time": "3:30 pm",
-          "time_range": "8:50 am - 3:30 pm",
-          "display": "8:50 am - 3:30 pm",
-          "display_full": "Friday, Dec 11: 8:50 am - 3:30 pm"
+          "time_range": "12:10 pm - 3:30 pm",
+          "display": "12:10 pm - 3:30 pm",
+          "display_full": "Friday, Dec 11: 12:10 pm - 3:30 pm"
         },
         {
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
           "start_time": "1:00 pm",
-          "end_time": "6:40 pm",
-          "time_range": "1:00 pm - 6:40 pm",
-          "display": "1:00 pm - 6:40 pm",
-          "display_full": "Monday, Dec 14: 1:00 pm - 6:40 pm"
+          "end_time": "6:30 pm",
+          "time_range": "1:00 pm - 6:30 pm",
+          "display": "1:00 pm - 6:30 pm",
+          "display_full": "Monday, Dec 14: 1:00 pm - 6:30 pm"
         },
         {
           "date": "2026-12-15",
@@ -1342,21 +1298,21 @@
           "date": "2026-12-11",
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
-          "start_time": "8:50 am",
+          "start_time": "12:10 pm",
           "end_time": "3:30 pm",
-          "time_range": "8:50 am - 3:30 pm",
-          "display": "8:50 am - 3:30 pm",
-          "display_full": "Friday, Dec 11: 8:50 am - 3:30 pm"
+          "time_range": "12:10 pm - 3:30 pm",
+          "display": "12:10 pm - 3:30 pm",
+          "display_full": "Friday, Dec 11: 12:10 pm - 3:30 pm"
         },
         {
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
           "start_time": "1:00 pm",
-          "end_time": "6:40 pm",
-          "time_range": "1:00 pm - 6:40 pm",
-          "display": "1:00 pm - 6:40 pm",
-          "display_full": "Monday, Dec 14: 1:00 pm - 6:40 pm"
+          "end_time": "6:30 pm",
+          "time_range": "1:00 pm - 6:30 pm",
+          "display": "1:00 pm - 6:30 pm",
+          "display_full": "Monday, Dec 14: 1:00 pm - 6:30 pm"
         },
         {
           "date": "2026-12-15",
@@ -1370,7 +1326,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 11 from 8:50 am - 3:30 pm"
+      "availability": "Friday, Dec 11 from 12:10 pm - 3:30 pm"
     },
     "Dr. Jahangir Khan": {
       "doctor_id": 228958,
