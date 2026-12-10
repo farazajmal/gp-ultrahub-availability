@@ -43,9 +43,9 @@
       "provider_type": "GP",
       "gender": "Male",
       "qualifications": [
+        "Dip Occ Med (RCPI)",
         "MRCGP",
-        "MBBS",
-        "Dip Occ Med (RCPI)"
+        "MBBS"
       ],
       "areas_of_interest": [
         "Family Medicine",
@@ -75,11 +75,11 @@
           "date": "2026-12-11",
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
-          "start_time": "12:00 pm",
+          "start_time": "12:30 pm",
           "end_time": "3:00 pm",
-          "time_range": "12:00 pm - 3:00 pm",
-          "display": "12:00 pm - 3:00 pm",
-          "display_full": "Friday, Dec 11: 12:00 pm - 3:00 pm"
+          "time_range": "12:30 pm - 3:00 pm",
+          "display": "12:30 pm - 3:00 pm",
+          "display_full": "Friday, Dec 11: 12:30 pm - 3:00 pm"
         },
         {
           "date": "2026-12-14",
@@ -97,11 +97,11 @@
           "date": "2026-12-11",
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
-          "start_time": "12:00 pm",
+          "start_time": "12:30 pm",
           "end_time": "3:00 pm",
-          "time_range": "12:00 pm - 3:00 pm",
-          "display": "12:00 pm - 3:00 pm",
-          "display_full": "Friday, Dec 11: 12:00 pm - 3:00 pm"
+          "time_range": "12:30 pm - 3:00 pm",
+          "display": "12:30 pm - 3:00 pm",
+          "display_full": "Friday, Dec 11: 12:30 pm - 3:00 pm"
         },
         {
           "date": "2026-12-14",
@@ -115,7 +115,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 11 from 12:00 pm - 3:00 pm"
+      "availability": "Friday, Dec 11 from 12:30 pm - 3:00 pm"
     },
     "Practice Nurse": {
       "doctor_id": 198821,
@@ -145,9 +145,9 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MCPS",
         "MRCGP",
         "MCPS (Family Medicine)",
+        "MCPS",
         "MBBS"
       ],
       "areas_of_interest": [
@@ -184,10 +184,32 @@
       ],
       "profile_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-mehwish-javaid",
       "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-mehwish-javaid",
-      "availability_patches": [],
-      "patches": [],
-      "scrape_status": "no_availability",
-      "availability": "Call clinic to book"
+      "availability_patches": [
+        {
+          "date": "2026-12-10",
+          "day_name": "Thursday",
+          "date_label": "Thursday, Dec 10",
+          "start_time": "6:15 pm",
+          "end_time": "6:45 pm",
+          "time_range": "6:15 pm - 6:45 pm",
+          "display": "6:15 pm - 6:45 pm",
+          "display_full": "Thursday, Dec 10: 6:15 pm - 6:45 pm"
+        }
+      ],
+      "patches": [
+        {
+          "date": "2026-12-10",
+          "day_name": "Thursday",
+          "date_label": "Thursday, Dec 10",
+          "start_time": "6:15 pm",
+          "end_time": "6:45 pm",
+          "time_range": "6:15 pm - 6:45 pm",
+          "display": "6:15 pm - 6:45 pm",
+          "display_full": "Thursday, Dec 10: 6:15 pm - 6:45 pm"
+        }
+      ],
+      "scrape_status": "ok",
+      "availability": "Thursday, Dec 10 from 6:15 pm - 6:45 pm"
     },
     "Dr. Nasim Ullah": {
       "doctor_id": 246027,
@@ -196,11 +218,11 @@
       "provider_type": "GP",
       "gender": "Male",
       "qualifications": [
-        "MRCGP",
-        "DFM",
-        "MBBS",
         "General Practitioner",
-        "MCPS"
+        "DFM",
+        "MCPS",
+        "MRCGP",
+        "MBBS"
       ],
       "areas_of_interest": [
         "Chronic disease management",
@@ -805,11 +827,11 @@
           "date": "2026-12-11",
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
-          "start_time": "7:45 am",
+          "start_time": "8:00 am",
           "end_time": "2:15 pm",
-          "time_range": "7:45 am - 2:15 pm",
-          "display": "7:45 am - 2:15 pm",
-          "display_full": "Friday, Dec 11: 7:45 am - 2:15 pm"
+          "time_range": "8:00 am - 2:15 pm",
+          "display": "8:00 am - 2:15 pm",
+          "display_full": "Friday, Dec 11: 8:00 am - 2:15 pm"
         },
         {
           "date": "2026-12-12",
@@ -837,11 +859,11 @@
           "date": "2026-12-11",
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
-          "start_time": "7:45 am",
+          "start_time": "8:00 am",
           "end_time": "2:15 pm",
-          "time_range": "7:45 am - 2:15 pm",
-          "display": "7:45 am - 2:15 pm",
-          "display_full": "Friday, Dec 11: 7:45 am - 2:15 pm"
+          "time_range": "8:00 am - 2:15 pm",
+          "display": "8:00 am - 2:15 pm",
+          "display_full": "Friday, Dec 11: 8:00 am - 2:15 pm"
         },
         {
           "date": "2026-12-12",
@@ -865,7 +887,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 11 from 7:45 am - 2:15 pm"
+      "availability": "Friday, Dec 11 from 8:00 am - 2:15 pm"
     }
   },
   "Burnett Heads": {
@@ -1093,11 +1115,11 @@
           "date": "2026-12-10",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 10",
-          "start_time": "4:30 pm",
+          "start_time": "6:10 pm",
           "end_time": "6:40 pm",
-          "time_range": "4:30 pm - 6:40 pm",
-          "display": "4:30 pm - 6:40 pm",
-          "display_full": "Thursday, Dec 10: 4:30 pm - 6:40 pm"
+          "time_range": "6:10 pm - 6:40 pm",
+          "display": "6:10 pm - 6:40 pm",
+          "display_full": "Thursday, Dec 10: 6:10 pm - 6:40 pm"
         },
         {
           "date": "2026-12-11",
@@ -1125,11 +1147,11 @@
           "date": "2026-12-10",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 10",
-          "start_time": "4:30 pm",
+          "start_time": "6:10 pm",
           "end_time": "6:40 pm",
-          "time_range": "4:30 pm - 6:40 pm",
-          "display": "4:30 pm - 6:40 pm",
-          "display_full": "Thursday, Dec 10: 4:30 pm - 6:40 pm"
+          "time_range": "6:10 pm - 6:40 pm",
+          "display": "6:10 pm - 6:40 pm",
+          "display_full": "Thursday, Dec 10: 6:10 pm - 6:40 pm"
         },
         {
           "date": "2026-12-11",
@@ -1153,7 +1175,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Thursday, Dec 10 from 4:30 pm - 6:40 pm"
+      "availability": "Thursday, Dec 10 from 6:10 pm - 6:40 pm"
     },
     "Dr. Aasma Sheraz": {
       "doctor_id": 242874,
