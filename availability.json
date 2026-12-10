@@ -43,9 +43,9 @@
       "provider_type": "GP",
       "gender": "Male",
       "qualifications": [
+        "MRCGP",
         "Dip Occ Med (RCPI)",
-        "MBBS",
-        "MRCGP"
+        "MBBS"
       ],
       "areas_of_interest": [
         "Family Medicine",
@@ -147,8 +147,8 @@
       "qualifications": [
         "MCPS (Family Medicine)",
         "MCPS",
-        "MBBS",
-        "MRCGP"
+        "MRCGP",
+        "MBBS"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -184,32 +184,10 @@
       ],
       "profile_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-mehwish-javaid",
       "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-mehwish-javaid",
-      "availability_patches": [
-        {
-          "date": "2026-12-11",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 11",
-          "start_time": "4:00 pm",
-          "end_time": "4:00 pm",
-          "time_range": "4:00 pm",
-          "display": "4:00 pm",
-          "display_full": "Friday, Dec 11: 4:00 pm"
-        }
-      ],
-      "patches": [
-        {
-          "date": "2026-12-11",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 11",
-          "start_time": "4:00 pm",
-          "end_time": "4:00 pm",
-          "time_range": "4:00 pm",
-          "display": "4:00 pm",
-          "display_full": "Friday, Dec 11: 4:00 pm"
-        }
-      ],
-      "scrape_status": "ok",
-      "availability": "Friday, Dec 11 from 4:00 pm"
+      "availability_patches": [],
+      "patches": [],
+      "scrape_status": "no_availability",
+      "availability": "Call clinic to book"
     },
     "Dr. Nasim Ullah": {
       "doctor_id": 246027,
@@ -218,11 +196,11 @@
       "provider_type": "GP",
       "gender": "Male",
       "qualifications": [
+        "MBBS",
         "General Practitioner",
         "MCPS",
-        "MRCGP",
-        "MBBS",
-        "DFM"
+        "DFM",
+        "MRCGP"
       ],
       "areas_of_interest": [
         "Chronic disease management",
@@ -260,11 +238,11 @@
           "date": "2026-12-11",
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
-          "start_time": "12:30 pm",
+          "start_time": "12:45 pm",
           "end_time": "6:30 pm",
-          "time_range": "12:30 pm - 6:30 pm",
-          "display": "12:30 pm - 6:30 pm",
-          "display_full": "Friday, Dec 11: 12:30 pm - 6:30 pm"
+          "time_range": "12:45 pm - 6:30 pm",
+          "display": "12:45 pm - 6:30 pm",
+          "display_full": "Friday, Dec 11: 12:45 pm - 6:30 pm"
         },
         {
           "date": "2026-12-13",
@@ -302,11 +280,11 @@
           "date": "2026-12-11",
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
-          "start_time": "12:30 pm",
+          "start_time": "12:45 pm",
           "end_time": "6:30 pm",
-          "time_range": "12:30 pm - 6:30 pm",
-          "display": "12:30 pm - 6:30 pm",
-          "display_full": "Friday, Dec 11: 12:30 pm - 6:30 pm"
+          "time_range": "12:45 pm - 6:30 pm",
+          "display": "12:45 pm - 6:30 pm",
+          "display_full": "Friday, Dec 11: 12:45 pm - 6:30 pm"
         },
         {
           "date": "2026-12-13",
@@ -340,7 +318,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 11 from 12:30 pm - 6:30 pm"
+      "availability": "Friday, Dec 11 from 12:45 pm - 6:30 pm"
     },
     "Dr. Bushra Khan": {
       "doctor_id": 195622,
@@ -399,8 +377,8 @@
       "gender": "Female",
       "qualifications": [
         "MCPS (Family Medicine)",
-        "MBBS",
-        "MRCGP"
+        "MRCGP",
+        "MBBS"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -848,8 +826,8 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MBBS",
-        "MRCGP"
+        "MRCGP",
+        "MBBS"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -887,11 +865,11 @@
           "date": "2026-12-11",
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
-          "start_time": "11:30 am",
+          "start_time": "12:00 pm",
           "end_time": "12:00 pm",
-          "time_range": "11:30 am - 12:00 pm",
-          "display": "11:30 am - 12:00 pm",
-          "display_full": "Friday, Dec 11: 11:30 am - 12:00 pm"
+          "time_range": "12:00 pm",
+          "display": "12:00 pm",
+          "display_full": "Friday, Dec 11: 12:00 pm"
         },
         {
           "date": "2026-12-12",
@@ -919,11 +897,11 @@
           "date": "2026-12-11",
           "day_name": "Friday",
           "date_label": "Friday, Dec 11",
-          "start_time": "11:30 am",
+          "start_time": "12:00 pm",
           "end_time": "12:00 pm",
-          "time_range": "11:30 am - 12:00 pm",
-          "display": "11:30 am - 12:00 pm",
-          "display_full": "Friday, Dec 11: 11:30 am - 12:00 pm"
+          "time_range": "12:00 pm",
+          "display": "12:00 pm",
+          "display_full": "Friday, Dec 11: 12:00 pm"
         },
         {
           "date": "2026-12-12",
@@ -947,7 +925,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 11 from 11:30 am - 12:00 pm"
+      "availability": "Friday, Dec 11 from 12:00 pm"
     }
   },
   "Burnett Heads": {
@@ -1286,9 +1264,9 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
+        "MRCGP",
         "MRCPG",
-        "MBBS",
-        "MRCGP"
+        "MBBS"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
