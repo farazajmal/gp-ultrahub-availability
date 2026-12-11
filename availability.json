@@ -1259,11 +1259,11 @@
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
-          "start_time": "9:50 am",
+          "start_time": "10:20 am",
           "end_time": "3:40 pm",
-          "time_range": "9:50 am - 3:40 pm",
-          "display": "9:50 am - 3:40 pm",
-          "display_full": "Monday, Dec 14: 9:50 am - 3:40 pm"
+          "time_range": "10:20 am - 3:40 pm",
+          "display": "10:20 am - 3:40 pm",
+          "display_full": "Monday, Dec 14: 10:20 am - 3:40 pm"
         },
         {
           "date": "2026-12-15",
@@ -1291,11 +1291,11 @@
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
-          "start_time": "9:50 am",
+          "start_time": "10:20 am",
           "end_time": "3:40 pm",
-          "time_range": "9:50 am - 3:40 pm",
-          "display": "9:50 am - 3:40 pm",
-          "display_full": "Monday, Dec 14: 9:50 am - 3:40 pm"
+          "time_range": "10:20 am - 3:40 pm",
+          "display": "10:20 am - 3:40 pm",
+          "display_full": "Monday, Dec 14: 10:20 am - 3:40 pm"
         },
         {
           "date": "2026-12-15",
@@ -1319,7 +1319,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 14 from 9:50 am - 3:40 pm"
+      "availability": "Monday, Dec 14 from 10:20 am - 3:40 pm"
     },
     "Dr. Aasma Sheraz": {
       "doctor_id": 242874,
