@@ -569,32 +569,10 @@
       ],
       "profile_url": "https://www.hotdoc.com.au/medical-centres/calliope-QLD-4680/outback-gp/doctors/dr-aisha-asghar-1",
       "booking_url": "https://www.hotdoc.com.au/medical-centres/calliope-QLD-4680/outback-gp/doctors/dr-aisha-asghar-1",
-      "availability_patches": [
-        {
-          "date": "2026-12-14",
-          "day_name": "Monday",
-          "date_label": "Monday, Dec 14",
-          "start_time": "1:45 pm",
-          "end_time": "1:45 pm",
-          "time_range": "1:45 pm",
-          "display": "1:45 pm",
-          "display_full": "Monday, Dec 14: 1:45 pm"
-        }
-      ],
-      "patches": [
-        {
-          "date": "2026-12-14",
-          "day_name": "Monday",
-          "date_label": "Monday, Dec 14",
-          "start_time": "1:45 pm",
-          "end_time": "1:45 pm",
-          "time_range": "1:45 pm",
-          "display": "1:45 pm",
-          "display_full": "Monday, Dec 14: 1:45 pm"
-        }
-      ],
-      "scrape_status": "ok",
-      "availability": "Monday, Dec 14 from 1:45 pm"
+      "availability_patches": [],
+      "patches": [],
+      "scrape_status": "no_availability",
+      "availability": "Call clinic to book"
     },
     "Dr. Arif": {
       "doctor_id": 232607,
@@ -1019,11 +997,11 @@
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
-          "start_time": "8:20 am",
+          "start_time": "9:50 am",
           "end_time": "3:40 pm",
-          "time_range": "8:20 am - 3:40 pm",
-          "display": "8:20 am - 3:40 pm",
-          "display_full": "Monday, Dec 14: 8:20 am - 3:40 pm"
+          "time_range": "9:50 am - 3:40 pm",
+          "display": "9:50 am - 3:40 pm",
+          "display_full": "Monday, Dec 14: 9:50 am - 3:40 pm"
         },
         {
           "date": "2026-12-15",
@@ -1041,11 +1019,11 @@
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
-          "start_time": "8:20 am",
+          "start_time": "9:50 am",
           "end_time": "3:40 pm",
-          "time_range": "8:20 am - 3:40 pm",
-          "display": "8:20 am - 3:40 pm",
-          "display_full": "Monday, Dec 14: 8:20 am - 3:40 pm"
+          "time_range": "9:50 am - 3:40 pm",
+          "display": "9:50 am - 3:40 pm",
+          "display_full": "Monday, Dec 14: 9:50 am - 3:40 pm"
         },
         {
           "date": "2026-12-15",
@@ -1059,7 +1037,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 14 from 8:20 am - 3:40 pm"
+      "availability": "Monday, Dec 14 from 9:50 am - 3:40 pm"
     },
     "Dr. Aasma Sheraz": {
       "doctor_id": 242874,
