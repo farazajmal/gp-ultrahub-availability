@@ -744,11 +744,11 @@
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
-          "start_time": "11:30 am",
+          "start_time": "11:45 am",
           "end_time": "5:15 pm",
-          "time_range": "11:30 am - 5:15 pm",
-          "display": "11:30 am - 5:15 pm",
-          "display_full": "Monday, Dec 14: 11:30 am - 5:15 pm"
+          "time_range": "11:45 am - 5:15 pm",
+          "display": "11:45 am - 5:15 pm",
+          "display_full": "Monday, Dec 14: 11:45 am - 5:15 pm"
         },
         {
           "date": "2026-12-15",
@@ -766,11 +766,11 @@
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
-          "start_time": "11:30 am",
+          "start_time": "11:45 am",
           "end_time": "5:15 pm",
-          "time_range": "11:30 am - 5:15 pm",
-          "display": "11:30 am - 5:15 pm",
-          "display_full": "Monday, Dec 14: 11:30 am - 5:15 pm"
+          "time_range": "11:45 am - 5:15 pm",
+          "display": "11:45 am - 5:15 pm",
+          "display_full": "Monday, Dec 14: 11:45 am - 5:15 pm"
         },
         {
           "date": "2026-12-15",
@@ -784,7 +784,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 14 from 11:30 am - 5:15 pm"
+      "availability": "Monday, Dec 14 from 11:45 am - 5:15 pm"
     },
     "Dr. Saiqa Syeda": {
       "doctor_id": 129248,
