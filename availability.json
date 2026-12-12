@@ -868,11 +868,11 @@
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
-          "start_time": "11:45 am",
+          "start_time": "12:00 pm",
           "end_time": "5:15 pm",
-          "time_range": "11:45 am - 5:15 pm",
-          "display": "11:45 am - 5:15 pm",
-          "display_full": "Monday, Dec 14: 11:45 am - 5:15 pm"
+          "time_range": "12:00 pm - 5:15 pm",
+          "display": "12:00 pm - 5:15 pm",
+          "display_full": "Monday, Dec 14: 12:00 pm - 5:15 pm"
         },
         {
           "date": "2026-12-15",
@@ -900,11 +900,11 @@
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
-          "start_time": "11:45 am",
+          "start_time": "12:00 pm",
           "end_time": "5:15 pm",
-          "time_range": "11:45 am - 5:15 pm",
-          "display": "11:45 am - 5:15 pm",
-          "display_full": "Monday, Dec 14: 11:45 am - 5:15 pm"
+          "time_range": "12:00 pm - 5:15 pm",
+          "display": "12:00 pm - 5:15 pm",
+          "display_full": "Monday, Dec 14: 12:00 pm - 5:15 pm"
         },
         {
           "date": "2026-12-15",
@@ -928,7 +928,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 14 from 11:45 am - 5:15 pm"
+      "availability": "Monday, Dec 14 from 12:00 pm - 5:15 pm"
     },
     "Dr. Saiqa Syeda": {
       "doctor_id": 129248,
@@ -1421,11 +1421,11 @@
           "date": "2026-12-16",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 16",
-          "start_time": "8:20 am",
+          "start_time": "8:40 am",
           "end_time": "3:40 pm",
-          "time_range": "8:20 am - 3:40 pm",
-          "display": "8:20 am - 3:40 pm",
-          "display_full": "Wednesday, Dec 16: 8:20 am - 3:40 pm"
+          "time_range": "8:40 am - 3:40 pm",
+          "display": "8:40 am - 3:40 pm",
+          "display_full": "Wednesday, Dec 16: 8:40 am - 3:40 pm"
         },
         {
           "date": "2026-12-17",
@@ -1463,11 +1463,11 @@
           "date": "2026-12-16",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 16",
-          "start_time": "8:20 am",
+          "start_time": "8:40 am",
           "end_time": "3:40 pm",
-          "time_range": "8:20 am - 3:40 pm",
-          "display": "8:20 am - 3:40 pm",
-          "display_full": "Wednesday, Dec 16: 8:20 am - 3:40 pm"
+          "time_range": "8:40 am - 3:40 pm",
+          "display": "8:40 am - 3:40 pm",
+          "display_full": "Wednesday, Dec 16: 8:40 am - 3:40 pm"
         },
         {
           "date": "2026-12-17",
