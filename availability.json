@@ -43,9 +43,9 @@
       "provider_type": "GP",
       "gender": "Male",
       "qualifications": [
-        "MRCGP",
+        "MBBS",
         "Dip Occ Med (RCPI)",
-        "MBBS"
+        "MRCGP"
       ],
       "areas_of_interest": [
         "Family Medicine",
@@ -165,10 +165,10 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MRCGP",
-        "MCPS (Family Medicine)",
         "MCPS",
-        "MBBS"
+        "MBBS",
+        "MCPS (Family Medicine)",
+        "MRCGP"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -216,11 +216,11 @@
       "provider_type": "GP",
       "gender": "Male",
       "qualifications": [
-        "General Practitioner",
-        "MBBS",
+        "DFM",
         "MRCGP",
         "MCPS",
-        "DFM"
+        "MBBS",
+        "General Practitioner"
       ],
       "areas_of_interest": [
         "Chronic disease management",
@@ -258,11 +258,11 @@
           "date": "2026-12-13",
           "day_name": "Sunday",
           "date_label": "Sunday, Dec 13",
-          "start_time": "11:15 am",
+          "start_time": "1:15 pm",
           "end_time": "3:15 pm",
-          "time_range": "11:15 am - 3:15 pm",
-          "display": "11:15 am - 3:15 pm",
-          "display_full": "Sunday, Dec 13: 11:15 am - 3:15 pm"
+          "time_range": "1:15 pm - 3:15 pm",
+          "display": "1:15 pm - 3:15 pm",
+          "display_full": "Sunday, Dec 13: 1:15 pm - 3:15 pm"
         },
         {
           "date": "2026-12-14",
@@ -300,11 +300,11 @@
           "date": "2026-12-13",
           "day_name": "Sunday",
           "date_label": "Sunday, Dec 13",
-          "start_time": "11:15 am",
+          "start_time": "1:15 pm",
           "end_time": "3:15 pm",
-          "time_range": "11:15 am - 3:15 pm",
-          "display": "11:15 am - 3:15 pm",
-          "display_full": "Sunday, Dec 13: 11:15 am - 3:15 pm"
+          "time_range": "1:15 pm - 3:15 pm",
+          "display": "1:15 pm - 3:15 pm",
+          "display_full": "Sunday, Dec 13: 1:15 pm - 3:15 pm"
         },
         {
           "date": "2026-12-14",
@@ -338,7 +338,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Sunday, Dec 13 from 11:15 am - 3:15 pm"
+      "availability": "Sunday, Dec 13 from 1:15 pm - 3:15 pm"
     },
     "Dr. Bushra Khan": {
       "doctor_id": 195622,
@@ -396,9 +396,9 @@
       "provider_type": "Physiotherapist",
       "gender": "Female",
       "qualifications": [
-        "MRCGP",
+        "MBBS",
         "MCPS (Family Medicine)",
-        "MBBS"
+        "MRCGP"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -487,10 +487,10 @@
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 15",
           "start_time": "7:00 am",
-          "end_time": "2:45 pm",
-          "time_range": "7:00 am - 2:45 pm",
-          "display": "7:00 am - 2:45 pm",
-          "display_full": "Tuesday, Dec 15: 7:00 am - 2:45 pm"
+          "end_time": "2:30 pm",
+          "time_range": "7:00 am - 2:30 pm",
+          "display": "7:00 am - 2:30 pm",
+          "display_full": "Tuesday, Dec 15: 7:00 am - 2:30 pm"
         }
       ],
       "patches": [
@@ -509,10 +509,10 @@
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 15",
           "start_time": "7:00 am",
-          "end_time": "2:45 pm",
-          "time_range": "7:00 am - 2:45 pm",
-          "display": "7:00 am - 2:45 pm",
-          "display_full": "Tuesday, Dec 15: 7:00 am - 2:45 pm"
+          "end_time": "2:30 pm",
+          "time_range": "7:00 am - 2:30 pm",
+          "display": "7:00 am - 2:30 pm",
+          "display_full": "Tuesday, Dec 15: 7:00 am - 2:30 pm"
         }
       ],
       "scrape_status": "ok",
@@ -848,8 +848,8 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MRCGP",
-        "MBBS"
+        "MBBS",
+        "MRCGP"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -1197,11 +1197,11 @@
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
-          "start_time": "10:20 am",
+          "start_time": "11:40 am",
           "end_time": "3:40 pm",
-          "time_range": "10:20 am - 3:40 pm",
-          "display": "10:20 am - 3:40 pm",
-          "display_full": "Monday, Dec 14: 10:20 am - 3:40 pm"
+          "time_range": "11:40 am - 3:40 pm",
+          "display": "11:40 am - 3:40 pm",
+          "display_full": "Monday, Dec 14: 11:40 am - 3:40 pm"
         },
         {
           "date": "2026-12-15",
@@ -1229,11 +1229,11 @@
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
-          "start_time": "10:20 am",
+          "start_time": "11:40 am",
           "end_time": "3:40 pm",
-          "time_range": "10:20 am - 3:40 pm",
-          "display": "10:20 am - 3:40 pm",
-          "display_full": "Monday, Dec 14: 10:20 am - 3:40 pm"
+          "time_range": "11:40 am - 3:40 pm",
+          "display": "11:40 am - 3:40 pm",
+          "display_full": "Monday, Dec 14: 11:40 am - 3:40 pm"
         },
         {
           "date": "2026-12-15",
@@ -1257,7 +1257,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 14 from 10:20 am - 3:40 pm"
+      "availability": "Monday, Dec 14 from 11:40 am - 3:40 pm"
     },
     "Dr. Aasma Sheraz": {
       "doctor_id": 242874,
@@ -1266,9 +1266,9 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MRCGP",
+        "MBBS",
         "MRCPG",
-        "MBBS"
+        "MRCGP"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
