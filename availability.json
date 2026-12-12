@@ -258,11 +258,11 @@
           "date": "2026-12-13",
           "day_name": "Sunday",
           "date_label": "Sunday, Dec 13",
-          "start_time": "1:15 pm",
+          "start_time": "11:15 am",
           "end_time": "3:15 pm",
-          "time_range": "1:15 pm - 3:15 pm",
-          "display": "1:15 pm - 3:15 pm",
-          "display_full": "Sunday, Dec 13: 1:15 pm - 3:15 pm"
+          "time_range": "11:15 am - 3:15 pm",
+          "display": "11:15 am - 3:15 pm",
+          "display_full": "Sunday, Dec 13: 11:15 am - 3:15 pm"
         },
         {
           "date": "2026-12-14",
@@ -300,11 +300,11 @@
           "date": "2026-12-13",
           "day_name": "Sunday",
           "date_label": "Sunday, Dec 13",
-          "start_time": "1:15 pm",
+          "start_time": "11:15 am",
           "end_time": "3:15 pm",
-          "time_range": "1:15 pm - 3:15 pm",
-          "display": "1:15 pm - 3:15 pm",
-          "display_full": "Sunday, Dec 13: 1:15 pm - 3:15 pm"
+          "time_range": "11:15 am - 3:15 pm",
+          "display": "11:15 am - 3:15 pm",
+          "display_full": "Sunday, Dec 13: 11:15 am - 3:15 pm"
         },
         {
           "date": "2026-12-14",
@@ -338,7 +338,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Sunday, Dec 13 from 1:15 pm - 3:15 pm"
+      "availability": "Sunday, Dec 13 from 11:15 am - 3:15 pm"
     },
     "Dr. Bushra Khan": {
       "doctor_id": 195622,
@@ -674,10 +674,10 @@
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 16",
           "start_time": "10:00 am",
-          "end_time": "12:15 pm",
-          "time_range": "10:00 am - 12:15 pm",
-          "display": "10:00 am - 12:15 pm",
-          "display_full": "Wednesday, Dec 16: 10:00 am - 12:15 pm"
+          "end_time": "10:00 am",
+          "time_range": "10:00 am",
+          "display": "10:00 am",
+          "display_full": "Wednesday, Dec 16: 10:00 am"
         }
       ],
       "patches": [
@@ -696,10 +696,10 @@
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 16",
           "start_time": "10:00 am",
-          "end_time": "12:15 pm",
-          "time_range": "10:00 am - 12:15 pm",
-          "display": "10:00 am - 12:15 pm",
-          "display_full": "Wednesday, Dec 16: 10:00 am - 12:15 pm"
+          "end_time": "10:00 am",
+          "time_range": "10:00 am",
+          "display": "10:00 am",
+          "display_full": "Wednesday, Dec 16: 10:00 am"
         }
       ],
       "scrape_status": "ok",
@@ -884,16 +884,6 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/calliope-QLD-4680/outback-gp/doctors/dr-beenish-zafar",
       "availability_patches": [
         {
-          "date": "2026-12-12",
-          "day_name": "Saturday",
-          "date_label": "Saturday, Dec 12",
-          "start_time": "3:15 pm",
-          "end_time": "3:30 pm",
-          "time_range": "3:15 pm - 3:30 pm",
-          "display": "3:15 pm - 3:30 pm",
-          "display_full": "Saturday, Dec 12: 3:15 pm - 3:30 pm"
-        },
-        {
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
@@ -916,16 +906,6 @@
       ],
       "patches": [
         {
-          "date": "2026-12-12",
-          "day_name": "Saturday",
-          "date_label": "Saturday, Dec 12",
-          "start_time": "3:15 pm",
-          "end_time": "3:30 pm",
-          "time_range": "3:15 pm - 3:30 pm",
-          "display": "3:15 pm - 3:30 pm",
-          "display_full": "Saturday, Dec 12: 3:15 pm - 3:30 pm"
-        },
-        {
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
@@ -947,7 +927,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Saturday, Dec 12 from 3:15 pm - 3:30 pm"
+      "availability": "Monday, Dec 14 from 8:30 am - 2:15 pm"
     }
   },
   "Burnett Heads": {
