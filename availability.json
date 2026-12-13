@@ -75,11 +75,11 @@
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
-          "start_time": "9:00 am",
+          "start_time": "8:45 am",
           "end_time": "4:15 pm",
-          "time_range": "9:00 am - 4:15 pm",
-          "display": "9:00 am - 4:15 pm",
-          "display_full": "Monday, Dec 14: 9:00 am - 4:15 pm"
+          "time_range": "8:45 am - 4:15 pm",
+          "display": "8:45 am - 4:15 pm",
+          "display_full": "Monday, Dec 14: 8:45 am - 4:15 pm"
         },
         {
           "date": "2026-12-15",
@@ -117,11 +117,11 @@
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
-          "start_time": "9:00 am",
+          "start_time": "8:45 am",
           "end_time": "4:15 pm",
-          "time_range": "9:00 am - 4:15 pm",
-          "display": "9:00 am - 4:15 pm",
-          "display_full": "Monday, Dec 14: 9:00 am - 4:15 pm"
+          "time_range": "8:45 am - 4:15 pm",
+          "display": "8:45 am - 4:15 pm",
+          "display_full": "Monday, Dec 14: 8:45 am - 4:15 pm"
         },
         {
           "date": "2026-12-15",
@@ -155,7 +155,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 14 from 9:00 am - 4:15 pm"
+      "availability": "Monday, Dec 14 from 8:45 am - 4:15 pm"
     },
     "Practice Nurse": {
       "doctor_id": 198821,
@@ -297,16 +297,6 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-nasim-ullah",
       "availability_patches": [
         {
-          "date": "2026-12-13",
-          "day_name": "Sunday",
-          "date_label": "Sunday, Dec 13",
-          "start_time": "3:30 pm",
-          "end_time": "3:30 pm",
-          "time_range": "3:30 pm",
-          "display": "3:30 pm",
-          "display_full": "Sunday, Dec 13: 3:30 pm"
-        },
-        {
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
@@ -349,16 +339,6 @@
       ],
       "patches": [
         {
-          "date": "2026-12-13",
-          "day_name": "Sunday",
-          "date_label": "Sunday, Dec 13",
-          "start_time": "3:30 pm",
-          "end_time": "3:30 pm",
-          "time_range": "3:30 pm",
-          "display": "3:30 pm",
-          "display_full": "Sunday, Dec 13: 3:30 pm"
-        },
-        {
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
@@ -400,7 +380,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Sunday, Dec 13 from 3:30 pm"
+      "availability": "Monday, Dec 14 from 11:45 am - 5:30 pm"
     },
     "Dr. Bushra Khan": {
       "doctor_id": 195622,
@@ -649,6 +629,16 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/calliope-QLD-4680/outback-gp/doctors/dr-arooj-fatima-1",
       "availability_patches": [
         {
+          "date": "2026-12-14",
+          "day_name": "Monday",
+          "date_label": "Monday, Dec 14",
+          "start_time": "7:45 am",
+          "end_time": "7:45 am",
+          "time_range": "7:45 am",
+          "display": "7:45 am",
+          "display_full": "Monday, Dec 14: 7:45 am"
+        },
+        {
           "date": "2026-12-15",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 15",
@@ -681,6 +671,16 @@
       ],
       "patches": [
         {
+          "date": "2026-12-14",
+          "day_name": "Monday",
+          "date_label": "Monday, Dec 14",
+          "start_time": "7:45 am",
+          "end_time": "7:45 am",
+          "time_range": "7:45 am",
+          "display": "7:45 am",
+          "display_full": "Monday, Dec 14: 7:45 am"
+        },
+        {
           "date": "2026-12-15",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 15",
@@ -712,7 +712,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Tuesday, Dec 15 from 7:30 am - 2:15 pm"
+      "availability": "Monday, Dec 14 from 7:45 am"
     },
     "Dr. Aisha Asghar": {
       "doctor_id": 150207,
