@@ -43,9 +43,9 @@
       "provider_type": "GP",
       "gender": "Male",
       "qualifications": [
-        "Dip Occ Med (RCPI)",
         "MBBS",
-        "MRCGP"
+        "MRCGP",
+        "Dip Occ Med (RCPI)"
       ],
       "areas_of_interest": [
         "Family Medicine",
@@ -186,9 +186,9 @@
       "gender": "Female",
       "qualifications": [
         "MCPS (Family Medicine)",
-        "MCPS",
         "MBBS",
-        "MRCGP"
+        "MRCGP",
+        "MCPS"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -258,11 +258,11 @@
       "provider_type": "GP",
       "gender": "Male",
       "qualifications": [
-        "General Practitioner",
-        "MCPS",
-        "MBBS",
         "DFM",
-        "MRCGP"
+        "MBBS",
+        "MRCGP",
+        "General Practitioner",
+        "MCPS"
       ],
       "areas_of_interest": [
         "Chronic disease management",
@@ -301,20 +301,20 @@
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
           "start_time": "12:45 pm",
-          "end_time": "5:30 pm",
-          "time_range": "12:45 pm - 5:30 pm",
-          "display": "12:45 pm - 5:30 pm",
-          "display_full": "Monday, Dec 14: 12:45 pm - 5:30 pm"
+          "end_time": "6:15 pm",
+          "time_range": "12:45 pm - 6:15 pm",
+          "display": "12:45 pm - 6:15 pm",
+          "display_full": "Monday, Dec 14: 12:45 pm - 6:15 pm"
         },
         {
           "date": "2026-12-15",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 15",
-          "start_time": "11:00 am",
+          "start_time": "11:15 am",
           "end_time": "6:45 pm",
-          "time_range": "11:00 am - 6:45 pm",
-          "display": "11:00 am - 6:45 pm",
-          "display_full": "Tuesday, Dec 15: 11:00 am - 6:45 pm"
+          "time_range": "11:15 am - 6:45 pm",
+          "display": "11:15 am - 6:45 pm",
+          "display_full": "Tuesday, Dec 15: 11:15 am - 6:45 pm"
         },
         {
           "date": "2026-12-16",
@@ -343,20 +343,20 @@
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
           "start_time": "12:45 pm",
-          "end_time": "5:30 pm",
-          "time_range": "12:45 pm - 5:30 pm",
-          "display": "12:45 pm - 5:30 pm",
-          "display_full": "Monday, Dec 14: 12:45 pm - 5:30 pm"
+          "end_time": "6:15 pm",
+          "time_range": "12:45 pm - 6:15 pm",
+          "display": "12:45 pm - 6:15 pm",
+          "display_full": "Monday, Dec 14: 12:45 pm - 6:15 pm"
         },
         {
           "date": "2026-12-15",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 15",
-          "start_time": "11:00 am",
+          "start_time": "11:15 am",
           "end_time": "6:45 pm",
-          "time_range": "11:00 am - 6:45 pm",
-          "display": "11:00 am - 6:45 pm",
-          "display_full": "Tuesday, Dec 15: 11:00 am - 6:45 pm"
+          "time_range": "11:15 am - 6:45 pm",
+          "display": "11:15 am - 6:45 pm",
+          "display_full": "Tuesday, Dec 15: 11:15 am - 6:45 pm"
         },
         {
           "date": "2026-12-16",
@@ -380,7 +380,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 14 from 12:45 pm - 5:30 pm"
+      "availability": "Monday, Dec 14 from 12:45 pm - 6:15 pm"
     },
     "Dr. Bushra Khan": {
       "doctor_id": 195622,
@@ -765,11 +765,11 @@
           "date": "2026-12-15",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 15",
-          "start_time": "12:00 pm",
+          "start_time": "12:15 pm",
           "end_time": "12:15 pm",
-          "time_range": "12:00 pm - 12:15 pm",
-          "display": "12:00 pm - 12:15 pm",
-          "display_full": "Tuesday, Dec 15: 12:00 pm - 12:15 pm"
+          "time_range": "12:15 pm",
+          "display": "12:15 pm",
+          "display_full": "Tuesday, Dec 15: 12:15 pm"
         },
         {
           "date": "2026-12-16",
@@ -787,11 +787,11 @@
           "date": "2026-12-15",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 15",
-          "start_time": "12:00 pm",
+          "start_time": "12:15 pm",
           "end_time": "12:15 pm",
-          "time_range": "12:00 pm - 12:15 pm",
-          "display": "12:00 pm - 12:15 pm",
-          "display_full": "Tuesday, Dec 15: 12:00 pm - 12:15 pm"
+          "time_range": "12:15 pm",
+          "display": "12:15 pm",
+          "display_full": "Tuesday, Dec 15: 12:15 pm"
         },
         {
           "date": "2026-12-16",
@@ -805,7 +805,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Tuesday, Dec 15 from 12:00 pm - 12:15 pm"
+      "availability": "Tuesday, Dec 15 from 12:15 pm"
     },
     "Dr. Arif": {
       "doctor_id": 232607,
