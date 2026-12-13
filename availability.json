@@ -75,11 +75,11 @@
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
-          "start_time": "8:45 am",
+          "start_time": "9:00 am",
           "end_time": "4:15 pm",
-          "time_range": "8:45 am - 4:15 pm",
-          "display": "8:45 am - 4:15 pm",
-          "display_full": "Monday, Dec 14: 8:45 am - 4:15 pm"
+          "time_range": "9:00 am - 4:15 pm",
+          "display": "9:00 am - 4:15 pm",
+          "display_full": "Monday, Dec 14: 9:00 am - 4:15 pm"
         },
         {
           "date": "2026-12-15",
@@ -117,11 +117,11 @@
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
-          "start_time": "8:45 am",
+          "start_time": "9:00 am",
           "end_time": "4:15 pm",
-          "time_range": "8:45 am - 4:15 pm",
-          "display": "8:45 am - 4:15 pm",
-          "display_full": "Monday, Dec 14: 8:45 am - 4:15 pm"
+          "time_range": "9:00 am - 4:15 pm",
+          "display": "9:00 am - 4:15 pm",
+          "display_full": "Monday, Dec 14: 9:00 am - 4:15 pm"
         },
         {
           "date": "2026-12-15",
@@ -155,7 +155,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 14 from 8:45 am - 4:15 pm"
+      "availability": "Monday, Dec 14 from 9:00 am - 4:15 pm"
     },
     "Practice Nurse": {
       "doctor_id": 198821,
@@ -300,11 +300,11 @@
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
-          "start_time": "11:45 am",
+          "start_time": "12:45 pm",
           "end_time": "5:30 pm",
-          "time_range": "11:45 am - 5:30 pm",
-          "display": "11:45 am - 5:30 pm",
-          "display_full": "Monday, Dec 14: 11:45 am - 5:30 pm"
+          "time_range": "12:45 pm - 5:30 pm",
+          "display": "12:45 pm - 5:30 pm",
+          "display_full": "Monday, Dec 14: 12:45 pm - 5:30 pm"
         },
         {
           "date": "2026-12-15",
@@ -342,11 +342,11 @@
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
-          "start_time": "11:45 am",
+          "start_time": "12:45 pm",
           "end_time": "5:30 pm",
-          "time_range": "11:45 am - 5:30 pm",
-          "display": "11:45 am - 5:30 pm",
-          "display_full": "Monday, Dec 14: 11:45 am - 5:30 pm"
+          "time_range": "12:45 pm - 5:30 pm",
+          "display": "12:45 pm - 5:30 pm",
+          "display_full": "Monday, Dec 14: 12:45 pm - 5:30 pm"
         },
         {
           "date": "2026-12-15",
@@ -380,7 +380,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 14 from 11:45 am - 5:30 pm"
+      "availability": "Monday, Dec 14 from 12:45 pm - 5:30 pm"
     },
     "Dr. Bushra Khan": {
       "doctor_id": 195622,
@@ -518,11 +518,11 @@
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
-          "start_time": "7:00 am",
+          "start_time": "7:15 am",
           "end_time": "1:45 pm",
-          "time_range": "7:00 am - 1:45 pm",
-          "display": "7:00 am - 1:45 pm",
-          "display_full": "Monday, Dec 14: 7:00 am - 1:45 pm"
+          "time_range": "7:15 am - 1:45 pm",
+          "display": "7:15 am - 1:45 pm",
+          "display_full": "Monday, Dec 14: 7:15 am - 1:45 pm"
         },
         {
           "date": "2026-12-15",
@@ -550,11 +550,11 @@
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
-          "start_time": "7:00 am",
+          "start_time": "7:15 am",
           "end_time": "1:45 pm",
-          "time_range": "7:00 am - 1:45 pm",
-          "display": "7:00 am - 1:45 pm",
-          "display_full": "Monday, Dec 14: 7:00 am - 1:45 pm"
+          "time_range": "7:15 am - 1:45 pm",
+          "display": "7:15 am - 1:45 pm",
+          "display_full": "Monday, Dec 14: 7:15 am - 1:45 pm"
         },
         {
           "date": "2026-12-15",
@@ -578,7 +578,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 14 from 7:00 am - 1:45 pm"
+      "availability": "Monday, Dec 14 from 7:15 am - 1:45 pm"
     }
   },
   "Calliope": {
