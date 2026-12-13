@@ -539,10 +539,10 @@
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
           "start_time": "7:15 am",
-          "end_time": "12:45 pm",
-          "time_range": "7:15 am - 12:45 pm",
-          "display": "7:15 am - 12:45 pm",
-          "display_full": "Monday, Dec 14: 7:15 am - 12:45 pm"
+          "end_time": "12:30 pm",
+          "time_range": "7:15 am - 12:30 pm",
+          "display": "7:15 am - 12:30 pm",
+          "display_full": "Monday, Dec 14: 7:15 am - 12:30 pm"
         },
         {
           "date": "2026-12-15",
@@ -571,10 +571,10 @@
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
           "start_time": "7:15 am",
-          "end_time": "12:45 pm",
-          "time_range": "7:15 am - 12:45 pm",
-          "display": "7:15 am - 12:45 pm",
-          "display_full": "Monday, Dec 14: 7:15 am - 12:45 pm"
+          "end_time": "12:30 pm",
+          "time_range": "7:15 am - 12:30 pm",
+          "display": "7:15 am - 12:30 pm",
+          "display_full": "Monday, Dec 14: 7:15 am - 12:30 pm"
         },
         {
           "date": "2026-12-15",
@@ -598,7 +598,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 14 from 7:15 am - 12:45 pm"
+      "availability": "Monday, Dec 14 from 7:15 am - 12:30 pm"
     }
   },
   "Calliope": {
@@ -760,32 +760,10 @@
       ],
       "profile_url": "https://www.hotdoc.com.au/medical-centres/calliope-QLD-4680/outback-gp/doctors/dr-aisha-asghar-1",
       "booking_url": "https://www.hotdoc.com.au/medical-centres/calliope-QLD-4680/outback-gp/doctors/dr-aisha-asghar-1",
-      "availability_patches": [
-        {
-          "date": "2026-12-16",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 16",
-          "start_time": "10:00 am",
-          "end_time": "10:00 am",
-          "time_range": "10:00 am",
-          "display": "10:00 am",
-          "display_full": "Wednesday, Dec 16: 10:00 am"
-        }
-      ],
-      "patches": [
-        {
-          "date": "2026-12-16",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 16",
-          "start_time": "10:00 am",
-          "end_time": "10:00 am",
-          "time_range": "10:00 am",
-          "display": "10:00 am",
-          "display_full": "Wednesday, Dec 16: 10:00 am"
-        }
-      ],
-      "scrape_status": "ok",
-      "availability": "Wednesday, Dec 16 from 10:00 am"
+      "availability_patches": [],
+      "patches": [],
+      "scrape_status": "no_availability",
+      "availability": "Call clinic to book"
     },
     "Dr. Arif": {
       "doctor_id": 232607,
@@ -1319,11 +1297,11 @@
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
-          "start_time": "8:20 am",
+          "start_time": "11:40 am",
           "end_time": "3:40 pm",
-          "time_range": "8:20 am - 3:40 pm",
-          "display": "8:20 am - 3:40 pm",
-          "display_full": "Monday, Dec 14: 8:20 am - 3:40 pm"
+          "time_range": "11:40 am - 3:40 pm",
+          "display": "11:40 am - 3:40 pm",
+          "display_full": "Monday, Dec 14: 11:40 am - 3:40 pm"
         },
         {
           "date": "2026-12-15",
@@ -1339,11 +1317,11 @@
           "date": "2026-12-16",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 16",
-          "start_time": "8:40 am",
+          "start_time": "9:10 am",
           "end_time": "3:40 pm",
-          "time_range": "8:40 am - 3:40 pm",
-          "display": "8:40 am - 3:40 pm",
-          "display_full": "Wednesday, Dec 16: 8:40 am - 3:40 pm"
+          "time_range": "9:10 am - 3:40 pm",
+          "display": "9:10 am - 3:40 pm",
+          "display_full": "Wednesday, Dec 16: 9:10 am - 3:40 pm"
         },
         {
           "date": "2026-12-17",
@@ -1361,11 +1339,11 @@
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
-          "start_time": "8:20 am",
+          "start_time": "11:40 am",
           "end_time": "3:40 pm",
-          "time_range": "8:20 am - 3:40 pm",
-          "display": "8:20 am - 3:40 pm",
-          "display_full": "Monday, Dec 14: 8:20 am - 3:40 pm"
+          "time_range": "11:40 am - 3:40 pm",
+          "display": "11:40 am - 3:40 pm",
+          "display_full": "Monday, Dec 14: 11:40 am - 3:40 pm"
         },
         {
           "date": "2026-12-15",
@@ -1381,11 +1359,11 @@
           "date": "2026-12-16",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 16",
-          "start_time": "8:40 am",
+          "start_time": "9:10 am",
           "end_time": "3:40 pm",
-          "time_range": "8:40 am - 3:40 pm",
-          "display": "8:40 am - 3:40 pm",
-          "display_full": "Wednesday, Dec 16: 8:40 am - 3:40 pm"
+          "time_range": "9:10 am - 3:40 pm",
+          "display": "9:10 am - 3:40 pm",
+          "display_full": "Wednesday, Dec 16: 9:10 am - 3:40 pm"
         },
         {
           "date": "2026-12-17",
@@ -1399,7 +1377,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 14 from 8:20 am - 3:40 pm"
+      "availability": "Monday, Dec 14 from 11:40 am - 3:40 pm"
     },
     "Dr. Aasma Sheraz": {
       "doctor_id": 242874,
@@ -1567,11 +1545,11 @@
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
-          "start_time": "9:10 am",
+          "start_time": "10:10 am",
           "end_time": "4:00 pm",
-          "time_range": "9:10 am - 4:00 pm",
-          "display": "9:10 am - 4:00 pm",
-          "display_full": "Monday, Dec 14: 9:10 am - 4:00 pm"
+          "time_range": "10:10 am - 4:00 pm",
+          "display": "10:10 am - 4:00 pm",
+          "display_full": "Monday, Dec 14: 10:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-15",
@@ -1609,11 +1587,11 @@
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
-          "start_time": "9:10 am",
+          "start_time": "10:10 am",
           "end_time": "4:00 pm",
-          "time_range": "9:10 am - 4:00 pm",
-          "display": "9:10 am - 4:00 pm",
-          "display_full": "Monday, Dec 14: 9:10 am - 4:00 pm"
+          "time_range": "10:10 am - 4:00 pm",
+          "display": "10:10 am - 4:00 pm",
+          "display_full": "Monday, Dec 14: 10:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-15",
@@ -1647,7 +1625,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 14 from 9:10 am - 4:00 pm"
+      "availability": "Monday, Dec 14 from 10:10 am - 4:00 pm"
     },
     "Dr. Umair Siddiqui": {
       "doctor_id": 218037,
