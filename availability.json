@@ -300,21 +300,21 @@
           "date": "2026-12-13",
           "day_name": "Sunday",
           "date_label": "Sunday, Dec 13",
-          "start_time": "2:15 pm",
+          "start_time": "3:30 pm",
           "end_time": "3:30 pm",
-          "time_range": "2:15 pm - 3:30 pm",
-          "display": "2:15 pm - 3:30 pm",
-          "display_full": "Sunday, Dec 13: 2:15 pm - 3:30 pm"
+          "time_range": "3:30 pm",
+          "display": "3:30 pm",
+          "display_full": "Sunday, Dec 13: 3:30 pm"
         },
         {
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
           "start_time": "11:45 am",
-          "end_time": "6:15 pm",
-          "time_range": "11:45 am - 6:15 pm",
-          "display": "11:45 am - 6:15 pm",
-          "display_full": "Monday, Dec 14: 11:45 am - 6:15 pm"
+          "end_time": "5:30 pm",
+          "time_range": "11:45 am - 5:30 pm",
+          "display": "11:45 am - 5:30 pm",
+          "display_full": "Monday, Dec 14: 11:45 am - 5:30 pm"
         },
         {
           "date": "2026-12-15",
@@ -352,21 +352,21 @@
           "date": "2026-12-13",
           "day_name": "Sunday",
           "date_label": "Sunday, Dec 13",
-          "start_time": "2:15 pm",
+          "start_time": "3:30 pm",
           "end_time": "3:30 pm",
-          "time_range": "2:15 pm - 3:30 pm",
-          "display": "2:15 pm - 3:30 pm",
-          "display_full": "Sunday, Dec 13: 2:15 pm - 3:30 pm"
+          "time_range": "3:30 pm",
+          "display": "3:30 pm",
+          "display_full": "Sunday, Dec 13: 3:30 pm"
         },
         {
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
           "start_time": "11:45 am",
-          "end_time": "6:15 pm",
-          "time_range": "11:45 am - 6:15 pm",
-          "display": "11:45 am - 6:15 pm",
-          "display_full": "Monday, Dec 14: 11:45 am - 6:15 pm"
+          "end_time": "5:30 pm",
+          "time_range": "11:45 am - 5:30 pm",
+          "display": "11:45 am - 5:30 pm",
+          "display_full": "Monday, Dec 14: 11:45 am - 5:30 pm"
         },
         {
           "date": "2026-12-15",
@@ -400,7 +400,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Sunday, Dec 13 from 2:15 pm - 3:30 pm"
+      "availability": "Sunday, Dec 13 from 3:30 pm"
     },
     "Dr. Bushra Khan": {
       "doctor_id": 195622,
@@ -446,32 +446,10 @@
       ],
       "profile_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-bushra-khan",
       "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-bushra-khan",
-      "availability_patches": [
-        {
-          "date": "2026-12-17",
-          "day_name": "Thursday",
-          "date_label": "Thursday, Dec 17",
-          "start_time": "2:21 pm",
-          "end_time": "2:21 pm",
-          "time_range": "2:21 pm",
-          "display": "2:21 pm",
-          "display_full": "Thursday, Dec 17: 2:21 pm"
-        }
-      ],
-      "patches": [
-        {
-          "date": "2026-12-17",
-          "day_name": "Thursday",
-          "date_label": "Thursday, Dec 17",
-          "start_time": "2:21 pm",
-          "end_time": "2:21 pm",
-          "time_range": "2:21 pm",
-          "display": "2:21 pm",
-          "display_full": "Thursday, Dec 17: 2:21 pm"
-        }
-      ],
-      "scrape_status": "ok",
-      "availability": "Thursday, Dec 17 from 2:21 pm"
+      "availability_patches": [],
+      "patches": [],
+      "scrape_status": "no_availability",
+      "availability": "Call clinic to book"
     },
     "Mehwish Saghir": {
       "doctor_id": 219466,
@@ -865,16 +843,6 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/calliope-QLD-4680/outback-gp/doctors/dr-arif-2",
       "availability_patches": [
         {
-          "date": "2026-12-14",
-          "day_name": "Monday",
-          "date_label": "Monday, Dec 14",
-          "start_time": "5:15 pm",
-          "end_time": "5:15 pm",
-          "time_range": "5:15 pm",
-          "display": "5:15 pm",
-          "display_full": "Monday, Dec 14: 5:15 pm"
-        },
-        {
           "date": "2026-12-15",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 15",
@@ -897,16 +865,6 @@
       ],
       "patches": [
         {
-          "date": "2026-12-14",
-          "day_name": "Monday",
-          "date_label": "Monday, Dec 14",
-          "start_time": "5:15 pm",
-          "end_time": "5:15 pm",
-          "time_range": "5:15 pm",
-          "display": "5:15 pm",
-          "display_full": "Monday, Dec 14: 5:15 pm"
-        },
-        {
           "date": "2026-12-15",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 15",
@@ -928,7 +886,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 14 from 5:15 pm"
+      "availability": "Tuesday, Dec 15 from 10:30 am - 5:15 pm"
     },
     "Dr. Saiqa Syeda": {
       "doctor_id": 129248,
@@ -1031,11 +989,11 @@
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
-          "start_time": "12:00 pm",
+          "start_time": "2:15 pm",
           "end_time": "2:15 pm",
-          "time_range": "12:00 pm - 2:15 pm",
-          "display": "12:00 pm - 2:15 pm",
-          "display_full": "Monday, Dec 14: 12:00 pm - 2:15 pm"
+          "time_range": "2:15 pm",
+          "display": "2:15 pm",
+          "display_full": "Monday, Dec 14: 2:15 pm"
         },
         {
           "date": "2026-12-16",
@@ -1063,11 +1021,11 @@
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
-          "start_time": "12:00 pm",
+          "start_time": "2:15 pm",
           "end_time": "2:15 pm",
-          "time_range": "12:00 pm - 2:15 pm",
-          "display": "12:00 pm - 2:15 pm",
-          "display_full": "Monday, Dec 14: 12:00 pm - 2:15 pm"
+          "time_range": "2:15 pm",
+          "display": "2:15 pm",
+          "display_full": "Monday, Dec 14: 2:15 pm"
         },
         {
           "date": "2026-12-16",
@@ -1091,7 +1049,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 14 from 12:00 pm - 2:15 pm"
+      "availability": "Monday, Dec 14 from 2:15 pm"
     }
   },
   "Burnett Heads": {
@@ -1179,10 +1137,10 @@
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 17",
           "start_time": "11:45 am",
-          "end_time": "3:45 pm",
-          "time_range": "11:45 am - 3:45 pm",
-          "display": "11:45 am - 3:45 pm",
-          "display_full": "Thursday, Dec 17: 11:45 am - 3:45 pm"
+          "end_time": "2:30 pm",
+          "time_range": "11:45 am - 2:30 pm",
+          "display": "11:45 am - 2:30 pm",
+          "display_full": "Thursday, Dec 17: 11:45 am - 2:30 pm"
         }
       ],
       "patches": [
@@ -1201,10 +1159,10 @@
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 17",
           "start_time": "11:45 am",
-          "end_time": "3:45 pm",
-          "time_range": "11:45 am - 3:45 pm",
-          "display": "11:45 am - 3:45 pm",
-          "display_full": "Thursday, Dec 17: 11:45 am - 3:45 pm"
+          "end_time": "2:30 pm",
+          "time_range": "11:45 am - 2:30 pm",
+          "display": "11:45 am - 2:30 pm",
+          "display_full": "Thursday, Dec 17: 11:45 am - 2:30 pm"
         }
       ],
       "scrape_status": "ok",
@@ -1534,11 +1492,11 @@
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
-          "start_time": "1:30 pm",
-          "end_time": "6:30 pm",
-          "time_range": "1:30 pm - 6:30 pm",
-          "display": "1:30 pm - 6:30 pm",
-          "display_full": "Monday, Dec 14: 1:30 pm - 6:30 pm"
+          "start_time": "1:50 pm",
+          "end_time": "6:20 pm",
+          "time_range": "1:50 pm - 6:20 pm",
+          "display": "1:50 pm - 6:20 pm",
+          "display_full": "Monday, Dec 14: 1:50 pm - 6:20 pm"
         },
         {
           "date": "2026-12-15",
@@ -1576,11 +1534,11 @@
           "date": "2026-12-14",
           "day_name": "Monday",
           "date_label": "Monday, Dec 14",
-          "start_time": "1:30 pm",
-          "end_time": "6:30 pm",
-          "time_range": "1:30 pm - 6:30 pm",
-          "display": "1:30 pm - 6:30 pm",
-          "display_full": "Monday, Dec 14: 1:30 pm - 6:30 pm"
+          "start_time": "1:50 pm",
+          "end_time": "6:20 pm",
+          "time_range": "1:50 pm - 6:20 pm",
+          "display": "1:50 pm - 6:20 pm",
+          "display_full": "Monday, Dec 14: 1:50 pm - 6:20 pm"
         },
         {
           "date": "2026-12-15",
@@ -1614,7 +1572,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 14 from 1:30 pm - 6:30 pm"
+      "availability": "Monday, Dec 14 from 1:50 pm - 6:20 pm"
     },
     "Dr. Jahangir Khan": {
       "doctor_id": 228958,
