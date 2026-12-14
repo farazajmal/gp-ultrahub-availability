@@ -75,11 +75,11 @@
           "date": "2026-12-15",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 15",
-          "start_time": "1:45 pm",
+          "start_time": "3:15 pm",
           "end_time": "3:15 pm",
-          "time_range": "1:45 pm - 3:15 pm",
-          "display": "1:45 pm - 3:15 pm",
-          "display_full": "Tuesday, Dec 15: 1:45 pm - 3:15 pm"
+          "time_range": "3:15 pm",
+          "display": "3:15 pm",
+          "display_full": "Tuesday, Dec 15: 3:15 pm"
         },
         {
           "date": "2026-12-16",
@@ -117,11 +117,11 @@
           "date": "2026-12-15",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 15",
-          "start_time": "1:45 pm",
+          "start_time": "3:15 pm",
           "end_time": "3:15 pm",
-          "time_range": "1:45 pm - 3:15 pm",
-          "display": "1:45 pm - 3:15 pm",
-          "display_full": "Tuesday, Dec 15: 1:45 pm - 3:15 pm"
+          "time_range": "3:15 pm",
+          "display": "3:15 pm",
+          "display_full": "Tuesday, Dec 15: 3:15 pm"
         },
         {
           "date": "2026-12-16",
@@ -155,7 +155,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Tuesday, Dec 15 from 1:45 pm - 3:15 pm"
+      "availability": "Tuesday, Dec 15 from 3:15 pm"
     },
     "Practice Nurse": {
       "doctor_id": 198821,
@@ -560,11 +560,11 @@
           "date": "2026-12-15",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 15",
-          "start_time": "1:15 pm",
+          "start_time": "1:45 pm",
           "end_time": "2:15 pm",
-          "time_range": "1:15 pm - 2:15 pm",
-          "display": "1:15 pm - 2:15 pm",
-          "display_full": "Tuesday, Dec 15: 1:15 pm - 2:15 pm"
+          "time_range": "1:45 pm - 2:15 pm",
+          "display": "1:45 pm - 2:15 pm",
+          "display_full": "Tuesday, Dec 15: 1:45 pm - 2:15 pm"
         },
         {
           "date": "2026-12-17",
@@ -592,11 +592,11 @@
           "date": "2026-12-15",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 15",
-          "start_time": "1:15 pm",
+          "start_time": "1:45 pm",
           "end_time": "2:15 pm",
-          "time_range": "1:15 pm - 2:15 pm",
-          "display": "1:15 pm - 2:15 pm",
-          "display_full": "Tuesday, Dec 15: 1:15 pm - 2:15 pm"
+          "time_range": "1:45 pm - 2:15 pm",
+          "display": "1:45 pm - 2:15 pm",
+          "display_full": "Tuesday, Dec 15: 1:45 pm - 2:15 pm"
         },
         {
           "date": "2026-12-17",
@@ -620,7 +620,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Tuesday, Dec 15 from 1:15 pm - 2:15 pm"
+      "availability": "Tuesday, Dec 15 from 1:45 pm - 2:15 pm"
     }
   },
   "Calliope": {
@@ -1359,11 +1359,11 @@
           "date": "2026-12-15",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 15",
-          "start_time": "1:20 pm",
+          "start_time": "1:30 pm",
           "end_time": "3:00 pm",
-          "time_range": "1:20 pm - 3:00 pm",
-          "display": "1:20 pm - 3:00 pm",
-          "display_full": "Tuesday, Dec 15: 1:20 pm - 3:00 pm"
+          "time_range": "1:30 pm - 3:00 pm",
+          "display": "1:30 pm - 3:00 pm",
+          "display_full": "Tuesday, Dec 15: 1:30 pm - 3:00 pm"
         },
         {
           "date": "2026-12-16",
@@ -1401,11 +1401,11 @@
           "date": "2026-12-15",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 15",
-          "start_time": "1:20 pm",
+          "start_time": "1:30 pm",
           "end_time": "3:00 pm",
-          "time_range": "1:20 pm - 3:00 pm",
-          "display": "1:20 pm - 3:00 pm",
-          "display_full": "Tuesday, Dec 15: 1:20 pm - 3:00 pm"
+          "time_range": "1:30 pm - 3:00 pm",
+          "display": "1:30 pm - 3:00 pm",
+          "display_full": "Tuesday, Dec 15: 1:30 pm - 3:00 pm"
         },
         {
           "date": "2026-12-16",
@@ -1439,7 +1439,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Tuesday, Dec 15 from 1:20 pm - 3:00 pm"
+      "availability": "Tuesday, Dec 15 from 1:30 pm - 3:00 pm"
     },
     "Dr. Aasma Sheraz": {
       "doctor_id": 242874,
@@ -1512,11 +1512,11 @@
           "date": "2026-12-17",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 17",
-          "start_time": "12:50 pm",
+          "start_time": "1:00 pm",
           "end_time": "6:40 pm",
-          "time_range": "12:50 pm - 6:40 pm",
-          "display": "12:50 pm - 6:40 pm",
-          "display_full": "Thursday, Dec 17: 12:50 pm - 6:40 pm"
+          "time_range": "1:00 pm - 6:40 pm",
+          "display": "1:00 pm - 6:40 pm",
+          "display_full": "Thursday, Dec 17: 1:00 pm - 6:40 pm"
         },
         {
           "date": "2026-12-18",
@@ -1554,11 +1554,11 @@
           "date": "2026-12-17",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 17",
-          "start_time": "12:50 pm",
+          "start_time": "1:00 pm",
           "end_time": "6:40 pm",
-          "time_range": "12:50 pm - 6:40 pm",
-          "display": "12:50 pm - 6:40 pm",
-          "display_full": "Thursday, Dec 17: 12:50 pm - 6:40 pm"
+          "time_range": "1:00 pm - 6:40 pm",
+          "display": "1:00 pm - 6:40 pm",
+          "display_full": "Thursday, Dec 17: 1:00 pm - 6:40 pm"
         },
         {
           "date": "2026-12-18",
@@ -1607,11 +1607,11 @@
           "date": "2026-12-15",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 15",
-          "start_time": "10:10 am",
+          "start_time": "11:10 am",
           "end_time": "4:00 pm",
-          "time_range": "10:10 am - 4:00 pm",
-          "display": "10:10 am - 4:00 pm",
-          "display_full": "Tuesday, Dec 15: 10:10 am - 4:00 pm"
+          "time_range": "11:10 am - 4:00 pm",
+          "display": "11:10 am - 4:00 pm",
+          "display_full": "Tuesday, Dec 15: 11:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-16",
@@ -1649,11 +1649,11 @@
           "date": "2026-12-15",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 15",
-          "start_time": "10:10 am",
+          "start_time": "11:10 am",
           "end_time": "4:00 pm",
-          "time_range": "10:10 am - 4:00 pm",
-          "display": "10:10 am - 4:00 pm",
-          "display_full": "Tuesday, Dec 15: 10:10 am - 4:00 pm"
+          "time_range": "11:10 am - 4:00 pm",
+          "display": "11:10 am - 4:00 pm",
+          "display_full": "Tuesday, Dec 15: 11:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-16",
@@ -1687,7 +1687,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Tuesday, Dec 15 from 10:10 am - 4:00 pm"
+      "availability": "Tuesday, Dec 15 from 11:10 am - 4:00 pm"
     },
     "Dr. Umair Siddiqui": {
       "doctor_id": 218037,
