@@ -1359,21 +1359,21 @@
           "date": "2026-12-15",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 15",
-          "start_time": "8:30 am",
+          "start_time": "1:20 pm",
           "end_time": "3:00 pm",
-          "time_range": "8:30 am - 3:00 pm",
-          "display": "8:30 am - 3:00 pm",
-          "display_full": "Tuesday, Dec 15: 8:30 am - 3:00 pm"
+          "time_range": "1:20 pm - 3:00 pm",
+          "display": "1:20 pm - 3:00 pm",
+          "display_full": "Tuesday, Dec 15: 1:20 pm - 3:00 pm"
         },
         {
           "date": "2026-12-16",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 16",
-          "start_time": "9:20 am",
+          "start_time": "9:00 am",
           "end_time": "3:40 pm",
-          "time_range": "9:20 am - 3:40 pm",
-          "display": "9:20 am - 3:40 pm",
-          "display_full": "Wednesday, Dec 16: 9:20 am - 3:40 pm"
+          "time_range": "9:00 am - 3:40 pm",
+          "display": "9:00 am - 3:40 pm",
+          "display_full": "Wednesday, Dec 16: 9:00 am - 3:40 pm"
         },
         {
           "date": "2026-12-17",
@@ -1389,11 +1389,11 @@
           "date": "2026-12-18",
           "day_name": "Friday",
           "date_label": "Friday, Dec 18",
-          "start_time": "8:20 am",
+          "start_time": "8:30 am",
           "end_time": "3:40 pm",
-          "time_range": "8:20 am - 3:40 pm",
-          "display": "8:20 am - 3:40 pm",
-          "display_full": "Friday, Dec 18: 8:20 am - 3:40 pm"
+          "time_range": "8:30 am - 3:40 pm",
+          "display": "8:30 am - 3:40 pm",
+          "display_full": "Friday, Dec 18: 8:30 am - 3:40 pm"
         }
       ],
       "patches": [
@@ -1401,21 +1401,21 @@
           "date": "2026-12-15",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 15",
-          "start_time": "8:30 am",
+          "start_time": "1:20 pm",
           "end_time": "3:00 pm",
-          "time_range": "8:30 am - 3:00 pm",
-          "display": "8:30 am - 3:00 pm",
-          "display_full": "Tuesday, Dec 15: 8:30 am - 3:00 pm"
+          "time_range": "1:20 pm - 3:00 pm",
+          "display": "1:20 pm - 3:00 pm",
+          "display_full": "Tuesday, Dec 15: 1:20 pm - 3:00 pm"
         },
         {
           "date": "2026-12-16",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 16",
-          "start_time": "9:20 am",
+          "start_time": "9:00 am",
           "end_time": "3:40 pm",
-          "time_range": "9:20 am - 3:40 pm",
-          "display": "9:20 am - 3:40 pm",
-          "display_full": "Wednesday, Dec 16: 9:20 am - 3:40 pm"
+          "time_range": "9:00 am - 3:40 pm",
+          "display": "9:00 am - 3:40 pm",
+          "display_full": "Wednesday, Dec 16: 9:00 am - 3:40 pm"
         },
         {
           "date": "2026-12-17",
@@ -1431,15 +1431,15 @@
           "date": "2026-12-18",
           "day_name": "Friday",
           "date_label": "Friday, Dec 18",
-          "start_time": "8:20 am",
+          "start_time": "8:30 am",
           "end_time": "3:40 pm",
-          "time_range": "8:20 am - 3:40 pm",
-          "display": "8:20 am - 3:40 pm",
-          "display_full": "Friday, Dec 18: 8:20 am - 3:40 pm"
+          "time_range": "8:30 am - 3:40 pm",
+          "display": "8:30 am - 3:40 pm",
+          "display_full": "Friday, Dec 18: 8:30 am - 3:40 pm"
         }
       ],
       "scrape_status": "ok",
-      "availability": "Tuesday, Dec 15 from 8:30 am - 3:00 pm"
+      "availability": "Tuesday, Dec 15 from 1:20 pm - 3:00 pm"
     },
     "Dr. Aasma Sheraz": {
       "doctor_id": 242874,
