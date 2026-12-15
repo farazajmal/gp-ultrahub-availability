@@ -44,8 +44,8 @@
       "gender": "Male",
       "qualifications": [
         "MBBS",
-        "Dip Occ Med (RCPI)",
-        "MRCGP"
+        "MRCGP",
+        "Dip Occ Med (RCPI)"
       ],
       "areas_of_interest": [
         "Family Medicine",
@@ -167,8 +167,8 @@
       "qualifications": [
         "MCPS",
         "MBBS",
-        "MCPS (Family Medicine)",
-        "MRCGP"
+        "MRCGP",
+        "MCPS (Family Medicine)"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -259,10 +259,10 @@
       "gender": "Male",
       "qualifications": [
         "MBBS",
+        "MCPS",
         "DFM",
-        "MRCGP",
         "General Practitioner",
-        "MCPS"
+        "MRCGP"
       ],
       "areas_of_interest": [
         "Chronic disease management",
@@ -419,8 +419,8 @@
       "gender": "Female",
       "qualifications": [
         "MBBS",
-        "MCPS (Family Medicine)",
-        "MRCGP"
+        "MRCGP",
+        "MCPS (Family Medicine)"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -1264,8 +1264,8 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MRCPG",
         "MBBS",
+        "MRCPG",
         "MRCGP"
       ],
       "areas_of_interest": [
@@ -1403,11 +1403,11 @@
           "date": "2026-12-16",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 16",
-          "start_time": "10:10 am",
+          "start_time": "11:10 am",
           "end_time": "4:00 pm",
-          "time_range": "10:10 am - 4:00 pm",
-          "display": "10:10 am - 4:00 pm",
-          "display_full": "Wednesday, Dec 16: 10:10 am - 4:00 pm"
+          "time_range": "11:10 am - 4:00 pm",
+          "display": "11:10 am - 4:00 pm",
+          "display_full": "Wednesday, Dec 16: 11:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-17",
@@ -1435,11 +1435,11 @@
           "date": "2026-12-16",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 16",
-          "start_time": "10:10 am",
+          "start_time": "11:10 am",
           "end_time": "4:00 pm",
-          "time_range": "10:10 am - 4:00 pm",
-          "display": "10:10 am - 4:00 pm",
-          "display_full": "Wednesday, Dec 16: 10:10 am - 4:00 pm"
+          "time_range": "11:10 am - 4:00 pm",
+          "display": "11:10 am - 4:00 pm",
+          "display_full": "Wednesday, Dec 16: 11:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-17",
@@ -1463,7 +1463,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 16 from 10:10 am - 4:00 pm"
+      "availability": "Wednesday, Dec 16 from 11:10 am - 4:00 pm"
     },
     "Dr. Umair Siddiqui": {
       "doctor_id": 218037,
