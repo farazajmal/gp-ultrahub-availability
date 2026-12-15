@@ -43,9 +43,9 @@
       "provider_type": "GP",
       "gender": "Male",
       "qualifications": [
-        "MRCGP",
+        "MBBS",
         "Dip Occ Med (RCPI)",
-        "MBBS"
+        "MRCGP"
       ],
       "areas_of_interest": [
         "Family Medicine",
@@ -75,11 +75,11 @@
           "date": "2026-12-16",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 16",
-          "start_time": "7:30 am",
+          "start_time": "8:45 am",
           "end_time": "2:30 pm",
-          "time_range": "7:30 am - 2:30 pm",
-          "display": "7:30 am - 2:30 pm",
-          "display_full": "Wednesday, Dec 16: 7:30 am - 2:30 pm"
+          "time_range": "8:45 am - 2:30 pm",
+          "display": "8:45 am - 2:30 pm",
+          "display_full": "Wednesday, Dec 16: 8:45 am - 2:30 pm"
         },
         {
           "date": "2026-12-17",
@@ -107,11 +107,11 @@
           "date": "2026-12-16",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 16",
-          "start_time": "7:30 am",
+          "start_time": "8:45 am",
           "end_time": "2:30 pm",
-          "time_range": "7:30 am - 2:30 pm",
-          "display": "7:30 am - 2:30 pm",
-          "display_full": "Wednesday, Dec 16: 7:30 am - 2:30 pm"
+          "time_range": "8:45 am - 2:30 pm",
+          "display": "8:45 am - 2:30 pm",
+          "display_full": "Wednesday, Dec 16: 8:45 am - 2:30 pm"
         },
         {
           "date": "2026-12-17",
@@ -135,7 +135,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 16 from 7:30 am - 2:30 pm"
+      "availability": "Wednesday, Dec 16 from 8:45 am - 2:30 pm"
     },
     "Practice Nurse": {
       "doctor_id": 198821,
@@ -166,9 +166,9 @@
       "gender": "Female",
       "qualifications": [
         "MCPS",
+        "MBBS",
         "MCPS (Family Medicine)",
-        "MRCGP",
-        "MBBS"
+        "MRCGP"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -209,11 +209,11 @@
           "date": "2026-12-16",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 16",
-          "start_time": "11:45 am",
+          "start_time": "9:15 am",
           "end_time": "11:45 am",
-          "time_range": "11:45 am",
-          "display": "11:45 am",
-          "display_full": "Wednesday, Dec 16: 11:45 am"
+          "time_range": "9:15 am - 11:45 am",
+          "display": "9:15 am - 11:45 am",
+          "display_full": "Wednesday, Dec 16: 9:15 am - 11:45 am"
         },
         {
           "date": "2026-12-17",
@@ -239,11 +239,11 @@
           "date": "2026-12-19",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 19",
-          "start_time": "10:45 am",
+          "start_time": "11:00 am",
           "end_time": "3:45 pm",
-          "time_range": "10:45 am - 3:45 pm",
-          "display": "10:45 am - 3:45 pm",
-          "display_full": "Saturday, Dec 19: 10:45 am - 3:45 pm"
+          "time_range": "11:00 am - 3:45 pm",
+          "display": "11:00 am - 3:45 pm",
+          "display_full": "Saturday, Dec 19: 11:00 am - 3:45 pm"
         }
       ],
       "patches": [
@@ -251,11 +251,11 @@
           "date": "2026-12-16",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 16",
-          "start_time": "11:45 am",
+          "start_time": "9:15 am",
           "end_time": "11:45 am",
-          "time_range": "11:45 am",
-          "display": "11:45 am",
-          "display_full": "Wednesday, Dec 16: 11:45 am"
+          "time_range": "9:15 am - 11:45 am",
+          "display": "9:15 am - 11:45 am",
+          "display_full": "Wednesday, Dec 16: 9:15 am - 11:45 am"
         },
         {
           "date": "2026-12-17",
@@ -281,15 +281,15 @@
           "date": "2026-12-19",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 19",
-          "start_time": "10:45 am",
+          "start_time": "11:00 am",
           "end_time": "3:45 pm",
-          "time_range": "10:45 am - 3:45 pm",
-          "display": "10:45 am - 3:45 pm",
-          "display_full": "Saturday, Dec 19: 10:45 am - 3:45 pm"
+          "time_range": "11:00 am - 3:45 pm",
+          "display": "11:00 am - 3:45 pm",
+          "display_full": "Saturday, Dec 19: 11:00 am - 3:45 pm"
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 16 from 11:45 am"
+      "availability": "Wednesday, Dec 16 from 9:15 am - 11:45 am"
     },
     "Dr. Nasim Ullah": {
       "doctor_id": 246027,
@@ -299,10 +299,10 @@
       "gender": "Male",
       "qualifications": [
         "MBBS",
-        "MRCGP",
         "DFM",
-        "MCPS",
-        "General Practitioner"
+        "MRCGP",
+        "General Practitioner",
+        "MCPS"
       ],
       "areas_of_interest": [
         "Chronic disease management",
@@ -337,24 +337,14 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-nasim-ullah",
       "availability_patches": [
         {
-          "date": "2026-12-15",
-          "day_name": "Tuesday",
-          "date_label": "Tuesday, Dec 15",
-          "start_time": "6:15 pm",
-          "end_time": "6:30 pm",
-          "time_range": "6:15 pm - 6:30 pm",
-          "display": "6:15 pm - 6:30 pm",
-          "display_full": "Tuesday, Dec 15: 6:15 pm - 6:30 pm"
-        },
-        {
           "date": "2026-12-16",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 16",
-          "start_time": "11:30 am",
+          "start_time": "11:45 am",
           "end_time": "6:45 pm",
-          "time_range": "11:30 am - 6:45 pm",
-          "display": "11:30 am - 6:45 pm",
-          "display_full": "Wednesday, Dec 16: 11:30 am - 6:45 pm"
+          "time_range": "11:45 am - 6:45 pm",
+          "display": "11:45 am - 6:45 pm",
+          "display_full": "Wednesday, Dec 16: 11:45 am - 6:45 pm"
         },
         {
           "date": "2026-12-17",
@@ -370,33 +360,23 @@
           "date": "2026-12-18",
           "day_name": "Friday",
           "date_label": "Friday, Dec 18",
-          "start_time": "11:00 am",
+          "start_time": "11:15 am",
           "end_time": "6:45 pm",
-          "time_range": "11:00 am - 6:45 pm",
-          "display": "11:00 am - 6:45 pm",
-          "display_full": "Friday, Dec 18: 11:00 am - 6:45 pm"
+          "time_range": "11:15 am - 6:45 pm",
+          "display": "11:15 am - 6:45 pm",
+          "display_full": "Friday, Dec 18: 11:15 am - 6:45 pm"
         }
       ],
       "patches": [
         {
-          "date": "2026-12-15",
-          "day_name": "Tuesday",
-          "date_label": "Tuesday, Dec 15",
-          "start_time": "6:15 pm",
-          "end_time": "6:30 pm",
-          "time_range": "6:15 pm - 6:30 pm",
-          "display": "6:15 pm - 6:30 pm",
-          "display_full": "Tuesday, Dec 15: 6:15 pm - 6:30 pm"
-        },
-        {
           "date": "2026-12-16",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 16",
-          "start_time": "11:30 am",
+          "start_time": "11:45 am",
           "end_time": "6:45 pm",
-          "time_range": "11:30 am - 6:45 pm",
-          "display": "11:30 am - 6:45 pm",
-          "display_full": "Wednesday, Dec 16: 11:30 am - 6:45 pm"
+          "time_range": "11:45 am - 6:45 pm",
+          "display": "11:45 am - 6:45 pm",
+          "display_full": "Wednesday, Dec 16: 11:45 am - 6:45 pm"
         },
         {
           "date": "2026-12-17",
@@ -412,15 +392,15 @@
           "date": "2026-12-18",
           "day_name": "Friday",
           "date_label": "Friday, Dec 18",
-          "start_time": "11:00 am",
+          "start_time": "11:15 am",
           "end_time": "6:45 pm",
-          "time_range": "11:00 am - 6:45 pm",
-          "display": "11:00 am - 6:45 pm",
-          "display_full": "Friday, Dec 18: 11:00 am - 6:45 pm"
+          "time_range": "11:15 am - 6:45 pm",
+          "display": "11:15 am - 6:45 pm",
+          "display_full": "Friday, Dec 18: 11:15 am - 6:45 pm"
         }
       ],
       "scrape_status": "ok",
-      "availability": "Tuesday, Dec 15 from 6:15 pm - 6:30 pm"
+      "availability": "Wednesday, Dec 16 from 11:45 am - 6:45 pm"
     },
     "Dr. Bushra Khan": {
       "doctor_id": 195622,
@@ -466,10 +446,32 @@
       ],
       "profile_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-bushra-khan",
       "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-bushra-khan",
-      "availability_patches": [],
-      "patches": [],
-      "scrape_status": "no_availability",
-      "availability": "Call clinic to book"
+      "availability_patches": [
+        {
+          "date": "2026-12-16",
+          "day_name": "Wednesday",
+          "date_label": "Wednesday, Dec 16",
+          "start_time": "1:33 pm",
+          "end_time": "1:33 pm",
+          "time_range": "1:33 pm",
+          "display": "1:33 pm",
+          "display_full": "Wednesday, Dec 16: 1:33 pm"
+        }
+      ],
+      "patches": [
+        {
+          "date": "2026-12-16",
+          "day_name": "Wednesday",
+          "date_label": "Wednesday, Dec 16",
+          "start_time": "1:33 pm",
+          "end_time": "1:33 pm",
+          "time_range": "1:33 pm",
+          "display": "1:33 pm",
+          "display_full": "Wednesday, Dec 16: 1:33 pm"
+        }
+      ],
+      "scrape_status": "ok",
+      "availability": "Wednesday, Dec 16 from 1:33 pm"
     },
     "Mehwish Saghir": {
       "doctor_id": 219466,
@@ -478,9 +480,9 @@
       "provider_type": "Physiotherapist",
       "gender": "Female",
       "qualifications": [
-        "MRCGP",
+        "MBBS",
         "MCPS (Family Medicine)",
-        "MBBS"
+        "MRCGP"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -888,8 +890,8 @@
       "provider_type": "GP",
       "gender": "Female",
       "qualifications": [
-        "MRCGP",
-        "MBBS"
+        "MBBS",
+        "MRCGP"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
@@ -1130,16 +1132,6 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/burnett-heads-QLD-4670/gp-ultra-hub-burnett-heads/doctors/dr-rezwan-alam",
       "availability_patches": [
         {
-          "date": "2026-12-16",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 16",
-          "start_time": "2:30 pm",
-          "end_time": "2:30 pm",
-          "time_range": "2:30 pm",
-          "display": "2:30 pm",
-          "display_full": "Wednesday, Dec 16: 2:30 pm"
-        },
-        {
           "date": "2026-12-17",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 17",
@@ -1162,16 +1154,6 @@
       ],
       "patches": [
         {
-          "date": "2026-12-16",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 16",
-          "start_time": "2:30 pm",
-          "end_time": "2:30 pm",
-          "time_range": "2:30 pm",
-          "display": "2:30 pm",
-          "display_full": "Wednesday, Dec 16: 2:30 pm"
-        },
-        {
           "date": "2026-12-17",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 17",
@@ -1193,7 +1175,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 16 from 2:30 pm"
+      "availability": "Thursday, Dec 17 from 8:45 am - 4:15 pm"
     }
   },
   "Toowoomba": {
@@ -1345,8 +1327,8 @@
       "gender": "Female",
       "qualifications": [
         "MRCPG",
-        "MRCGP",
-        "MBBS"
+        "MBBS",
+        "MRCGP"
       ],
       "areas_of_interest": [
         "Women\u2019s health",
