@@ -75,21 +75,21 @@
           "date": "2026-12-16",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 16",
-          "start_time": "8:30 am",
+          "start_time": "9:15 am",
           "end_time": "2:00 pm",
-          "time_range": "8:30 am - 2:00 pm",
-          "display": "8:30 am - 2:00 pm",
-          "display_full": "Wednesday, Dec 16: 8:30 am - 2:00 pm"
+          "time_range": "9:15 am - 2:00 pm",
+          "display": "9:15 am - 2:00 pm",
+          "display_full": "Wednesday, Dec 16: 9:15 am - 2:00 pm"
         },
         {
           "date": "2026-12-17",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 17",
           "start_time": "9:45 am",
-          "end_time": "3:30 pm",
-          "time_range": "9:45 am - 3:30 pm",
-          "display": "9:45 am - 3:30 pm",
-          "display_full": "Thursday, Dec 17: 9:45 am - 3:30 pm"
+          "end_time": "3:00 pm",
+          "time_range": "9:45 am - 3:00 pm",
+          "display": "9:45 am - 3:00 pm",
+          "display_full": "Thursday, Dec 17: 9:45 am - 3:00 pm"
         },
         {
           "date": "2026-12-18",
@@ -107,21 +107,21 @@
           "date": "2026-12-16",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 16",
-          "start_time": "8:30 am",
+          "start_time": "9:15 am",
           "end_time": "2:00 pm",
-          "time_range": "8:30 am - 2:00 pm",
-          "display": "8:30 am - 2:00 pm",
-          "display_full": "Wednesday, Dec 16: 8:30 am - 2:00 pm"
+          "time_range": "9:15 am - 2:00 pm",
+          "display": "9:15 am - 2:00 pm",
+          "display_full": "Wednesday, Dec 16: 9:15 am - 2:00 pm"
         },
         {
           "date": "2026-12-17",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 17",
           "start_time": "9:45 am",
-          "end_time": "3:30 pm",
-          "time_range": "9:45 am - 3:30 pm",
-          "display": "9:45 am - 3:30 pm",
-          "display_full": "Thursday, Dec 17: 9:45 am - 3:30 pm"
+          "end_time": "3:00 pm",
+          "time_range": "9:45 am - 3:00 pm",
+          "display": "9:45 am - 3:00 pm",
+          "display_full": "Thursday, Dec 17: 9:45 am - 3:00 pm"
         },
         {
           "date": "2026-12-18",
@@ -135,7 +135,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 16 from 8:30 am - 2:00 pm"
+      "availability": "Wednesday, Dec 16 from 9:15 am - 2:00 pm"
     },
     "Practice Nurse": {
       "doctor_id": 198821,
@@ -642,11 +642,11 @@
           "date": "2026-12-18",
           "day_name": "Friday",
           "date_label": "Friday, Dec 18",
-          "start_time": "7:45 am",
+          "start_time": "8:00 am",
           "end_time": "2:15 pm",
-          "time_range": "7:45 am - 2:15 pm",
-          "display": "7:45 am - 2:15 pm",
-          "display_full": "Friday, Dec 18: 7:45 am - 2:15 pm"
+          "time_range": "8:00 am - 2:15 pm",
+          "display": "8:00 am - 2:15 pm",
+          "display_full": "Friday, Dec 18: 8:00 am - 2:15 pm"
         }
       ],
       "patches": [
@@ -664,11 +664,11 @@
           "date": "2026-12-18",
           "day_name": "Friday",
           "date_label": "Friday, Dec 18",
-          "start_time": "7:45 am",
+          "start_time": "8:00 am",
           "end_time": "2:15 pm",
-          "time_range": "7:45 am - 2:15 pm",
-          "display": "7:45 am - 2:15 pm",
-          "display_full": "Friday, Dec 18: 7:45 am - 2:15 pm"
+          "time_range": "8:00 am - 2:15 pm",
+          "display": "8:00 am - 2:15 pm",
+          "display_full": "Friday, Dec 18: 8:00 am - 2:15 pm"
         }
       ],
       "scrape_status": "ok",
@@ -907,11 +907,11 @@
           "date": "2026-12-16",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 16",
-          "start_time": "1:45 pm",
+          "start_time": "1:15 pm",
           "end_time": "5:15 pm",
-          "time_range": "1:45 pm - 5:15 pm",
-          "display": "1:45 pm - 5:15 pm",
-          "display_full": "Wednesday, Dec 16: 1:45 pm - 5:15 pm"
+          "time_range": "1:15 pm - 5:15 pm",
+          "display": "1:15 pm - 5:15 pm",
+          "display_full": "Wednesday, Dec 16: 1:15 pm - 5:15 pm"
         },
         {
           "date": "2026-12-17",
@@ -949,11 +949,11 @@
           "date": "2026-12-16",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 16",
-          "start_time": "1:45 pm",
+          "start_time": "1:15 pm",
           "end_time": "5:15 pm",
-          "time_range": "1:45 pm - 5:15 pm",
-          "display": "1:45 pm - 5:15 pm",
-          "display_full": "Wednesday, Dec 16: 1:45 pm - 5:15 pm"
+          "time_range": "1:15 pm - 5:15 pm",
+          "display": "1:15 pm - 5:15 pm",
+          "display_full": "Wednesday, Dec 16: 1:15 pm - 5:15 pm"
         },
         {
           "date": "2026-12-17",
@@ -987,7 +987,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 16 from 1:45 pm - 5:15 pm"
+      "availability": "Wednesday, Dec 16 from 1:15 pm - 5:15 pm"
     }
   },
   "Burnett Heads": {
@@ -1245,11 +1245,11 @@
           "date": "2026-12-17",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 17",
-          "start_time": "8:30 am",
+          "start_time": "8:40 am",
           "end_time": "3:30 pm",
-          "time_range": "8:30 am - 3:30 pm",
-          "display": "8:30 am - 3:30 pm",
-          "display_full": "Thursday, Dec 17: 8:30 am - 3:30 pm"
+          "time_range": "8:40 am - 3:30 pm",
+          "display": "8:40 am - 3:30 pm",
+          "display_full": "Thursday, Dec 17: 8:40 am - 3:30 pm"
         },
         {
           "date": "2026-12-18",
@@ -1277,11 +1277,11 @@
           "date": "2026-12-17",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 17",
-          "start_time": "8:30 am",
+          "start_time": "8:40 am",
           "end_time": "3:30 pm",
-          "time_range": "8:30 am - 3:30 pm",
-          "display": "8:30 am - 3:30 pm",
-          "display_full": "Thursday, Dec 17: 8:30 am - 3:30 pm"
+          "time_range": "8:40 am - 3:30 pm",
+          "display": "8:40 am - 3:30 pm",
+          "display_full": "Thursday, Dec 17: 8:40 am - 3:30 pm"
         },
         {
           "date": "2026-12-18",
