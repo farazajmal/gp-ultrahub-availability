@@ -206,6 +206,16 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-mehwish-javaid",
       "availability_patches": [
         {
+          "date": "2026-12-17",
+          "day_name": "Thursday",
+          "date_label": "Thursday, Dec 17",
+          "start_time": "6:45 pm",
+          "end_time": "6:45 pm",
+          "time_range": "6:45 pm",
+          "display": "6:45 pm",
+          "display_full": "Thursday, Dec 17: 6:45 pm"
+        },
+        {
           "date": "2026-12-18",
           "day_name": "Friday",
           "date_label": "Friday, Dec 18",
@@ -228,6 +238,16 @@
       ],
       "patches": [
         {
+          "date": "2026-12-17",
+          "day_name": "Thursday",
+          "date_label": "Thursday, Dec 17",
+          "start_time": "6:45 pm",
+          "end_time": "6:45 pm",
+          "time_range": "6:45 pm",
+          "display": "6:45 pm",
+          "display_full": "Thursday, Dec 17: 6:45 pm"
+        },
+        {
           "date": "2026-12-18",
           "day_name": "Friday",
           "date_label": "Friday, Dec 18",
@@ -249,7 +269,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 18 from 1:15 pm - 2:45 pm"
+      "availability": "Thursday, Dec 17 from 6:45 pm"
     },
     "Dr. Nasim Ullah": {
       "doctor_id": 246027,
@@ -300,11 +320,11 @@
           "date": "2026-12-16",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 16",
-          "start_time": "12:45 pm",
+          "start_time": "1:15 pm",
           "end_time": "6:45 pm",
-          "time_range": "12:45 pm - 6:45 pm",
-          "display": "12:45 pm - 6:45 pm",
-          "display_full": "Wednesday, Dec 16: 12:45 pm - 6:45 pm"
+          "time_range": "1:15 pm - 6:45 pm",
+          "display": "1:15 pm - 6:45 pm",
+          "display_full": "Wednesday, Dec 16: 1:15 pm - 6:45 pm"
         },
         {
           "date": "2026-12-17",
@@ -332,11 +352,11 @@
           "date": "2026-12-16",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 16",
-          "start_time": "12:45 pm",
+          "start_time": "1:15 pm",
           "end_time": "6:45 pm",
-          "time_range": "12:45 pm - 6:45 pm",
-          "display": "12:45 pm - 6:45 pm",
-          "display_full": "Wednesday, Dec 16: 12:45 pm - 6:45 pm"
+          "time_range": "1:15 pm - 6:45 pm",
+          "display": "1:15 pm - 6:45 pm",
+          "display_full": "Wednesday, Dec 16: 1:15 pm - 6:45 pm"
         },
         {
           "date": "2026-12-17",
@@ -360,7 +380,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 16 from 12:45 pm - 6:45 pm"
+      "availability": "Wednesday, Dec 16 from 1:15 pm - 6:45 pm"
     },
     "Dr. Bushra Khan": {
       "doctor_id": 195622,
@@ -1103,11 +1123,11 @@
           "date": "2026-12-18",
           "day_name": "Friday",
           "date_label": "Friday, Dec 18",
-          "start_time": "8:30 am",
+          "start_time": "9:45 am",
           "end_time": "3:45 pm",
-          "time_range": "8:30 am - 3:45 pm",
-          "display": "8:30 am - 3:45 pm",
-          "display_full": "Friday, Dec 18: 8:30 am - 3:45 pm"
+          "time_range": "9:45 am - 3:45 pm",
+          "display": "9:45 am - 3:45 pm",
+          "display_full": "Friday, Dec 18: 9:45 am - 3:45 pm"
         }
       ],
       "patches": [
@@ -1125,11 +1145,11 @@
           "date": "2026-12-18",
           "day_name": "Friday",
           "date_label": "Friday, Dec 18",
-          "start_time": "8:30 am",
+          "start_time": "9:45 am",
           "end_time": "3:45 pm",
-          "time_range": "8:30 am - 3:45 pm",
-          "display": "8:30 am - 3:45 pm",
-          "display_full": "Friday, Dec 18: 8:30 am - 3:45 pm"
+          "time_range": "9:45 am - 3:45 pm",
+          "display": "9:45 am - 3:45 pm",
+          "display_full": "Friday, Dec 18: 9:45 am - 3:45 pm"
         }
       ],
       "scrape_status": "ok",
