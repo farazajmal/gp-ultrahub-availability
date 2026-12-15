@@ -426,32 +426,10 @@
       ],
       "profile_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-bushra-khan",
       "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-bushra-khan",
-      "availability_patches": [
-        {
-          "date": "2026-12-16",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 16",
-          "start_time": "1:33 pm",
-          "end_time": "1:33 pm",
-          "time_range": "1:33 pm",
-          "display": "1:33 pm",
-          "display_full": "Wednesday, Dec 16: 1:33 pm"
-        }
-      ],
-      "patches": [
-        {
-          "date": "2026-12-16",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 16",
-          "start_time": "1:33 pm",
-          "end_time": "1:33 pm",
-          "time_range": "1:33 pm",
-          "display": "1:33 pm",
-          "display_full": "Wednesday, Dec 16: 1:33 pm"
-        }
-      ],
-      "scrape_status": "ok",
-      "availability": "Wednesday, Dec 16 from 1:33 pm"
+      "availability_patches": [],
+      "patches": [],
+      "scrape_status": "no_availability",
+      "availability": "Call clinic to book"
     },
     "Mehwish Saghir": {
       "doctor_id": 219466,
@@ -909,11 +887,11 @@
           "date": "2026-12-16",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 16",
-          "start_time": "1:30 pm",
+          "start_time": "1:45 pm",
           "end_time": "5:00 pm",
-          "time_range": "1:30 pm - 5:00 pm",
-          "display": "1:30 pm - 5:00 pm",
-          "display_full": "Wednesday, Dec 16: 1:30 pm - 5:00 pm"
+          "time_range": "1:45 pm - 5:00 pm",
+          "display": "1:45 pm - 5:00 pm",
+          "display_full": "Wednesday, Dec 16: 1:45 pm - 5:00 pm"
         },
         {
           "date": "2026-12-17",
@@ -951,11 +929,11 @@
           "date": "2026-12-16",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 16",
-          "start_time": "1:30 pm",
+          "start_time": "1:45 pm",
           "end_time": "5:00 pm",
-          "time_range": "1:30 pm - 5:00 pm",
-          "display": "1:30 pm - 5:00 pm",
-          "display_full": "Wednesday, Dec 16: 1:30 pm - 5:00 pm"
+          "time_range": "1:45 pm - 5:00 pm",
+          "display": "1:45 pm - 5:00 pm",
+          "display_full": "Wednesday, Dec 16: 1:45 pm - 5:00 pm"
         },
         {
           "date": "2026-12-17",
@@ -989,7 +967,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 16 from 1:30 pm - 5:00 pm"
+      "availability": "Wednesday, Dec 16 from 1:45 pm - 5:00 pm"
     }
   },
   "Burnett Heads": {
@@ -1445,11 +1423,11 @@
           "date": "2026-12-16",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 16",
-          "start_time": "8:00 am",
+          "start_time": "8:10 am",
           "end_time": "4:00 pm",
-          "time_range": "8:00 am - 4:00 pm",
-          "display": "8:00 am - 4:00 pm",
-          "display_full": "Wednesday, Dec 16: 8:00 am - 4:00 pm"
+          "time_range": "8:10 am - 4:00 pm",
+          "display": "8:10 am - 4:00 pm",
+          "display_full": "Wednesday, Dec 16: 8:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-17",
@@ -1477,11 +1455,11 @@
           "date": "2026-12-16",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 16",
-          "start_time": "8:00 am",
+          "start_time": "8:10 am",
           "end_time": "4:00 pm",
-          "time_range": "8:00 am - 4:00 pm",
-          "display": "8:00 am - 4:00 pm",
-          "display_full": "Wednesday, Dec 16: 8:00 am - 4:00 pm"
+          "time_range": "8:10 am - 4:00 pm",
+          "display": "8:10 am - 4:00 pm",
+          "display_full": "Wednesday, Dec 16: 8:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-17",
@@ -1505,7 +1483,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 16 from 8:00 am - 4:00 pm"
+      "availability": "Wednesday, Dec 16 from 8:10 am - 4:00 pm"
     },
     "Dr. Umair Siddiqui": {
       "doctor_id": 218037,
