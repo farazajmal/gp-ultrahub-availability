@@ -185,6 +185,16 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-mehwish-javaid",
       "availability_patches": [
         {
+          "date": "2026-12-17",
+          "day_name": "Thursday",
+          "date_label": "Thursday, Dec 17",
+          "start_time": "5:45 pm",
+          "end_time": "6:00 pm",
+          "time_range": "5:45 pm - 6:00 pm",
+          "display": "5:45 pm - 6:00 pm",
+          "display_full": "Thursday, Dec 17: 5:45 pm - 6:00 pm"
+        },
+        {
           "date": "2026-12-19",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 19",
@@ -207,6 +217,16 @@
       ],
       "patches": [
         {
+          "date": "2026-12-17",
+          "day_name": "Thursday",
+          "date_label": "Thursday, Dec 17",
+          "start_time": "5:45 pm",
+          "end_time": "6:00 pm",
+          "time_range": "5:45 pm - 6:00 pm",
+          "display": "5:45 pm - 6:00 pm",
+          "display_full": "Thursday, Dec 17: 5:45 pm - 6:00 pm"
+        },
+        {
           "date": "2026-12-19",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 19",
@@ -228,7 +248,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Saturday, Dec 19 from 12:15 pm - 3:45 pm"
+      "availability": "Thursday, Dec 17 from 5:45 pm - 6:00 pm"
     },
     "Dr. Nasim Ullah": {
       "doctor_id": 246027,
@@ -570,11 +590,11 @@
           "date": "2026-12-18",
           "day_name": "Friday",
           "date_label": "Friday, Dec 18",
-          "start_time": "12:45 pm",
+          "start_time": "1:30 pm",
           "end_time": "1:30 pm",
-          "time_range": "12:45 pm - 1:30 pm",
-          "display": "12:45 pm - 1:30 pm",
-          "display_full": "Friday, Dec 18: 12:45 pm - 1:30 pm"
+          "time_range": "1:30 pm",
+          "display": "1:30 pm",
+          "display_full": "Friday, Dec 18: 1:30 pm"
         }
       ],
       "patches": [
@@ -582,15 +602,15 @@
           "date": "2026-12-18",
           "day_name": "Friday",
           "date_label": "Friday, Dec 18",
-          "start_time": "12:45 pm",
+          "start_time": "1:30 pm",
           "end_time": "1:30 pm",
-          "time_range": "12:45 pm - 1:30 pm",
-          "display": "12:45 pm - 1:30 pm",
-          "display_full": "Friday, Dec 18: 12:45 pm - 1:30 pm"
+          "time_range": "1:30 pm",
+          "display": "1:30 pm",
+          "display_full": "Friday, Dec 18: 1:30 pm"
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 18 from 12:45 pm - 1:30 pm"
+      "availability": "Friday, Dec 18 from 1:30 pm"
     },
     "Dr. Aisha Asghar": {
       "doctor_id": 150207,
@@ -804,11 +824,11 @@
           "date": "2026-12-17",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 17",
-          "start_time": "12:45 pm",
-          "end_time": "3:45 pm",
-          "time_range": "12:45 pm - 3:45 pm",
-          "display": "12:45 pm - 3:45 pm",
-          "display_full": "Thursday, Dec 17: 12:45 pm - 3:45 pm"
+          "start_time": "1:00 pm",
+          "end_time": "3:30 pm",
+          "time_range": "1:00 pm - 3:30 pm",
+          "display": "1:00 pm - 3:30 pm",
+          "display_full": "Thursday, Dec 17: 1:00 pm - 3:30 pm"
         },
         {
           "date": "2026-12-18",
@@ -846,11 +866,11 @@
           "date": "2026-12-17",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 17",
-          "start_time": "12:45 pm",
-          "end_time": "3:45 pm",
-          "time_range": "12:45 pm - 3:45 pm",
-          "display": "12:45 pm - 3:45 pm",
-          "display_full": "Thursday, Dec 17: 12:45 pm - 3:45 pm"
+          "start_time": "1:00 pm",
+          "end_time": "3:30 pm",
+          "time_range": "1:00 pm - 3:30 pm",
+          "display": "1:00 pm - 3:30 pm",
+          "display_full": "Thursday, Dec 17: 1:00 pm - 3:30 pm"
         },
         {
           "date": "2026-12-18",
@@ -884,7 +904,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Thursday, Dec 17 from 12:45 pm - 3:45 pm"
+      "availability": "Thursday, Dec 17 from 1:00 pm - 3:30 pm"
     }
   },
   "Burnett Heads": {
