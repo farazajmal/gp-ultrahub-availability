@@ -75,11 +75,11 @@
           "date": "2026-12-17",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 17",
-          "start_time": "12:45 pm",
+          "start_time": "1:45 pm",
           "end_time": "3:00 pm",
-          "time_range": "12:45 pm - 3:00 pm",
-          "display": "12:45 pm - 3:00 pm",
-          "display_full": "Thursday, Dec 17: 12:45 pm - 3:00 pm"
+          "time_range": "1:45 pm - 3:00 pm",
+          "display": "1:45 pm - 3:00 pm",
+          "display_full": "Thursday, Dec 17: 1:45 pm - 3:00 pm"
         },
         {
           "date": "2026-12-18",
@@ -97,11 +97,11 @@
           "date": "2026-12-17",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 17",
-          "start_time": "12:45 pm",
+          "start_time": "1:45 pm",
           "end_time": "3:00 pm",
-          "time_range": "12:45 pm - 3:00 pm",
-          "display": "12:45 pm - 3:00 pm",
-          "display_full": "Thursday, Dec 17: 12:45 pm - 3:00 pm"
+          "time_range": "1:45 pm - 3:00 pm",
+          "display": "1:45 pm - 3:00 pm",
+          "display_full": "Thursday, Dec 17: 1:45 pm - 3:00 pm"
         },
         {
           "date": "2026-12-18",
@@ -115,7 +115,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Thursday, Dec 17 from 12:45 pm - 3:00 pm"
+      "availability": "Thursday, Dec 17 from 1:45 pm - 3:00 pm"
     },
     "Practice Nurse": {
       "doctor_id": 198821,
@@ -475,6 +475,16 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-shahid",
       "availability_patches": [
         {
+          "date": "2026-12-17",
+          "day_name": "Thursday",
+          "date_label": "Thursday, Dec 17",
+          "start_time": "12:30 pm",
+          "end_time": "12:45 pm",
+          "time_range": "12:30 pm - 12:45 pm",
+          "display": "12:30 pm - 12:45 pm",
+          "display_full": "Thursday, Dec 17: 12:30 pm - 12:45 pm"
+        },
+        {
           "date": "2026-12-18",
           "day_name": "Friday",
           "date_label": "Friday, Dec 18",
@@ -497,6 +507,16 @@
       ],
       "patches": [
         {
+          "date": "2026-12-17",
+          "day_name": "Thursday",
+          "date_label": "Thursday, Dec 17",
+          "start_time": "12:30 pm",
+          "end_time": "12:45 pm",
+          "time_range": "12:30 pm - 12:45 pm",
+          "display": "12:30 pm - 12:45 pm",
+          "display_full": "Thursday, Dec 17: 12:30 pm - 12:45 pm"
+        },
+        {
           "date": "2026-12-18",
           "day_name": "Friday",
           "date_label": "Friday, Dec 18",
@@ -518,7 +538,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 18 from 12:30 pm - 1:00 pm"
+      "availability": "Thursday, Dec 17 from 12:30 pm - 12:45 pm"
     }
   },
   "Calliope": {
@@ -1283,11 +1303,11 @@
           "date": "2026-12-17",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 17",
-          "start_time": "8:00 am",
+          "start_time": "8:10 am",
           "end_time": "4:00 pm",
-          "time_range": "8:00 am - 4:00 pm",
-          "display": "8:00 am - 4:00 pm",
-          "display_full": "Thursday, Dec 17: 8:00 am - 4:00 pm"
+          "time_range": "8:10 am - 4:00 pm",
+          "display": "8:10 am - 4:00 pm",
+          "display_full": "Thursday, Dec 17: 8:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-18",
@@ -1305,11 +1325,11 @@
           "date": "2026-12-17",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 17",
-          "start_time": "8:00 am",
+          "start_time": "8:10 am",
           "end_time": "4:00 pm",
-          "time_range": "8:00 am - 4:00 pm",
-          "display": "8:00 am - 4:00 pm",
-          "display_full": "Thursday, Dec 17: 8:00 am - 4:00 pm"
+          "time_range": "8:10 am - 4:00 pm",
+          "display": "8:10 am - 4:00 pm",
+          "display_full": "Thursday, Dec 17: 8:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-18",
@@ -1323,7 +1343,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Thursday, Dec 17 from 8:00 am - 4:00 pm"
+      "availability": "Thursday, Dec 17 from 8:10 am - 4:00 pm"
     },
     "Dr. Umair Siddiqui": {
       "doctor_id": 218037,
