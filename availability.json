@@ -280,11 +280,11 @@
           "date": "2026-12-16",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 16",
-          "start_time": "5:15 pm",
+          "start_time": "6:30 pm",
           "end_time": "6:30 pm",
-          "time_range": "5:15 pm - 6:30 pm",
-          "display": "5:15 pm - 6:30 pm",
-          "display_full": "Wednesday, Dec 16: 5:15 pm - 6:30 pm"
+          "time_range": "6:30 pm",
+          "display": "6:30 pm",
+          "display_full": "Wednesday, Dec 16: 6:30 pm"
         },
         {
           "date": "2026-12-17",
@@ -312,11 +312,11 @@
           "date": "2026-12-16",
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 16",
-          "start_time": "5:15 pm",
+          "start_time": "6:30 pm",
           "end_time": "6:30 pm",
-          "time_range": "5:15 pm - 6:30 pm",
-          "display": "5:15 pm - 6:30 pm",
-          "display_full": "Wednesday, Dec 16: 5:15 pm - 6:30 pm"
+          "time_range": "6:30 pm",
+          "display": "6:30 pm",
+          "display_full": "Wednesday, Dec 16: 6:30 pm"
         },
         {
           "date": "2026-12-17",
@@ -340,7 +340,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 16 from 5:15 pm - 6:30 pm"
+      "availability": "Wednesday, Dec 16 from 6:30 pm"
     },
     "Dr. Bushra Khan": {
       "doctor_id": 195622,
@@ -573,10 +573,10 @@
           "day_name": "Friday",
           "date_label": "Friday, Dec 18",
           "start_time": "8:00 am",
-          "end_time": "2:15 pm",
-          "time_range": "8:00 am - 2:15 pm",
-          "display": "8:00 am - 2:15 pm",
-          "display_full": "Friday, Dec 18: 8:00 am - 2:15 pm"
+          "end_time": "1:30 pm",
+          "time_range": "8:00 am - 1:30 pm",
+          "display": "8:00 am - 1:30 pm",
+          "display_full": "Friday, Dec 18: 8:00 am - 1:30 pm"
         }
       ],
       "patches": [
@@ -585,14 +585,14 @@
           "day_name": "Friday",
           "date_label": "Friday, Dec 18",
           "start_time": "8:00 am",
-          "end_time": "2:15 pm",
-          "time_range": "8:00 am - 2:15 pm",
-          "display": "8:00 am - 2:15 pm",
-          "display_full": "Friday, Dec 18: 8:00 am - 2:15 pm"
+          "end_time": "1:30 pm",
+          "time_range": "8:00 am - 1:30 pm",
+          "display": "8:00 am - 1:30 pm",
+          "display_full": "Friday, Dec 18: 8:00 am - 1:30 pm"
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 18 from 8:00 am - 2:15 pm"
+      "availability": "Friday, Dec 18 from 8:00 am - 1:30 pm"
     },
     "Dr. Aisha Asghar": {
       "doctor_id": 150207,
@@ -1205,16 +1205,6 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/kearneys-spring-QLD-4350/gp-ultra-hub-toowoomba-plaza/doctors/dr-aasma-sheraz",
       "availability_patches": [
         {
-          "date": "2026-12-16",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 16",
-          "start_time": "6:30 pm",
-          "end_time": "6:30 pm",
-          "time_range": "6:30 pm",
-          "display": "6:30 pm",
-          "display_full": "Wednesday, Dec 16: 6:30 pm"
-        },
-        {
           "date": "2026-12-17",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 17",
@@ -1237,16 +1227,6 @@
       ],
       "patches": [
         {
-          "date": "2026-12-16",
-          "day_name": "Wednesday",
-          "date_label": "Wednesday, Dec 16",
-          "start_time": "6:30 pm",
-          "end_time": "6:30 pm",
-          "time_range": "6:30 pm",
-          "display": "6:30 pm",
-          "display_full": "Wednesday, Dec 16: 6:30 pm"
-        },
-        {
           "date": "2026-12-17",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 17",
@@ -1268,7 +1248,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Wednesday, Dec 16 from 6:30 pm"
+      "availability": "Thursday, Dec 17 from 1:40 pm - 6:40 pm"
     },
     "Dr. Jahangir Khan": {
       "doctor_id": 228958,
