@@ -76,10 +76,10 @@
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 17",
           "start_time": "1:45 pm",
-          "end_time": "3:00 pm",
-          "time_range": "1:45 pm - 3:00 pm",
-          "display": "1:45 pm - 3:00 pm",
-          "display_full": "Thursday, Dec 17: 1:45 pm - 3:00 pm"
+          "end_time": "2:30 pm",
+          "time_range": "1:45 pm - 2:30 pm",
+          "display": "1:45 pm - 2:30 pm",
+          "display_full": "Thursday, Dec 17: 1:45 pm - 2:30 pm"
         },
         {
           "date": "2026-12-18",
@@ -98,10 +98,10 @@
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 17",
           "start_time": "1:45 pm",
-          "end_time": "3:00 pm",
-          "time_range": "1:45 pm - 3:00 pm",
-          "display": "1:45 pm - 3:00 pm",
-          "display_full": "Thursday, Dec 17: 1:45 pm - 3:00 pm"
+          "end_time": "2:30 pm",
+          "time_range": "1:45 pm - 2:30 pm",
+          "display": "1:45 pm - 2:30 pm",
+          "display_full": "Thursday, Dec 17: 1:45 pm - 2:30 pm"
         },
         {
           "date": "2026-12-18",
@@ -115,7 +115,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Thursday, Dec 17 from 1:45 pm - 3:00 pm"
+      "availability": "Thursday, Dec 17 from 1:45 pm - 2:30 pm"
     },
     "Practice Nurse": {
       "doctor_id": 198821,
@@ -186,16 +186,6 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-mehwish-javaid",
       "availability_patches": [
         {
-          "date": "2026-12-18",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 18",
-          "start_time": "2:15 pm",
-          "end_time": "2:15 pm",
-          "time_range": "2:15 pm",
-          "display": "2:15 pm",
-          "display_full": "Friday, Dec 18: 2:15 pm"
-        },
-        {
           "date": "2026-12-19",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 19",
@@ -208,16 +198,6 @@
       ],
       "patches": [
         {
-          "date": "2026-12-18",
-          "day_name": "Friday",
-          "date_label": "Friday, Dec 18",
-          "start_time": "2:15 pm",
-          "end_time": "2:15 pm",
-          "time_range": "2:15 pm",
-          "display": "2:15 pm",
-          "display_full": "Friday, Dec 18: 2:15 pm"
-        },
-        {
           "date": "2026-12-19",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 19",
@@ -229,7 +209,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 18 from 2:15 pm"
+      "availability": "Saturday, Dec 19 from 12:15 pm - 3:45 pm"
     },
     "Dr. Nasim Ullah": {
       "doctor_id": 246027,
@@ -1283,11 +1263,11 @@
           "date": "2026-12-17",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 17",
-          "start_time": "10:10 am",
+          "start_time": "11:10 am",
           "end_time": "4:00 pm",
-          "time_range": "10:10 am - 4:00 pm",
-          "display": "10:10 am - 4:00 pm",
-          "display_full": "Thursday, Dec 17: 10:10 am - 4:00 pm"
+          "time_range": "11:10 am - 4:00 pm",
+          "display": "11:10 am - 4:00 pm",
+          "display_full": "Thursday, Dec 17: 11:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-18",
@@ -1305,11 +1285,11 @@
           "date": "2026-12-17",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 17",
-          "start_time": "10:10 am",
+          "start_time": "11:10 am",
           "end_time": "4:00 pm",
-          "time_range": "10:10 am - 4:00 pm",
-          "display": "10:10 am - 4:00 pm",
-          "display_full": "Thursday, Dec 17: 10:10 am - 4:00 pm"
+          "time_range": "11:10 am - 4:00 pm",
+          "display": "11:10 am - 4:00 pm",
+          "display_full": "Thursday, Dec 17: 11:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-18",
@@ -1323,7 +1303,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Thursday, Dec 17 from 10:10 am - 4:00 pm"
+      "availability": "Thursday, Dec 17 from 11:10 am - 4:00 pm"
     },
     "Dr. Umair Siddiqui": {
       "doctor_id": 218037,
