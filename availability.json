@@ -75,21 +75,31 @@
           "date": "2026-12-17",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 17",
-          "start_time": "1:45 pm",
+          "start_time": "9:45 am",
           "end_time": "2:30 pm",
-          "time_range": "1:45 pm - 2:30 pm",
-          "display": "1:45 pm - 2:30 pm",
-          "display_full": "Thursday, Dec 17: 1:45 pm - 2:30 pm"
+          "time_range": "9:45 am - 2:30 pm",
+          "display": "9:45 am - 2:30 pm",
+          "display_full": "Thursday, Dec 17: 9:45 am - 2:30 pm"
         },
         {
           "date": "2026-12-18",
           "day_name": "Friday",
           "date_label": "Friday, Dec 18",
-          "start_time": "9:15 am",
+          "start_time": "9:45 am",
           "end_time": "4:15 pm",
-          "time_range": "9:15 am - 4:15 pm",
-          "display": "9:15 am - 4:15 pm",
-          "display_full": "Friday, Dec 18: 9:15 am - 4:15 pm"
+          "time_range": "9:45 am - 4:15 pm",
+          "display": "9:45 am - 4:15 pm",
+          "display_full": "Friday, Dec 18: 9:45 am - 4:15 pm"
+        },
+        {
+          "date": "2026-12-21",
+          "day_name": "Monday",
+          "date_label": "Monday, Dec 21",
+          "start_time": "7:15 am",
+          "end_time": "2:45 pm",
+          "time_range": "7:15 am - 2:45 pm",
+          "display": "7:15 am - 2:45 pm",
+          "display_full": "Monday, Dec 21: 7:15 am - 2:45 pm"
         }
       ],
       "patches": [
@@ -97,25 +107,35 @@
           "date": "2026-12-17",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 17",
-          "start_time": "1:45 pm",
+          "start_time": "9:45 am",
           "end_time": "2:30 pm",
-          "time_range": "1:45 pm - 2:30 pm",
-          "display": "1:45 pm - 2:30 pm",
-          "display_full": "Thursday, Dec 17: 1:45 pm - 2:30 pm"
+          "time_range": "9:45 am - 2:30 pm",
+          "display": "9:45 am - 2:30 pm",
+          "display_full": "Thursday, Dec 17: 9:45 am - 2:30 pm"
         },
         {
           "date": "2026-12-18",
           "day_name": "Friday",
           "date_label": "Friday, Dec 18",
-          "start_time": "9:15 am",
+          "start_time": "9:45 am",
           "end_time": "4:15 pm",
-          "time_range": "9:15 am - 4:15 pm",
-          "display": "9:15 am - 4:15 pm",
-          "display_full": "Friday, Dec 18: 9:15 am - 4:15 pm"
+          "time_range": "9:45 am - 4:15 pm",
+          "display": "9:45 am - 4:15 pm",
+          "display_full": "Friday, Dec 18: 9:45 am - 4:15 pm"
+        },
+        {
+          "date": "2026-12-21",
+          "day_name": "Monday",
+          "date_label": "Monday, Dec 21",
+          "start_time": "7:15 am",
+          "end_time": "2:45 pm",
+          "time_range": "7:15 am - 2:45 pm",
+          "display": "7:15 am - 2:45 pm",
+          "display_full": "Monday, Dec 21: 7:15 am - 2:45 pm"
         }
       ],
       "scrape_status": "ok",
-      "availability": "Thursday, Dec 17 from 1:45 pm - 2:30 pm"
+      "availability": "Thursday, Dec 17 from 9:45 am - 2:30 pm"
     },
     "Practice Nurse": {
       "doctor_id": 198821,
@@ -194,6 +214,16 @@
           "time_range": "12:15 pm - 3:45 pm",
           "display": "12:15 pm - 3:45 pm",
           "display_full": "Saturday, Dec 19: 12:15 pm - 3:45 pm"
+        },
+        {
+          "date": "2026-12-21",
+          "day_name": "Monday",
+          "date_label": "Monday, Dec 21",
+          "start_time": "9:15 am",
+          "end_time": "4:15 pm",
+          "time_range": "9:15 am - 4:15 pm",
+          "display": "9:15 am - 4:15 pm",
+          "display_full": "Monday, Dec 21: 9:15 am - 4:15 pm"
         }
       ],
       "patches": [
@@ -206,6 +236,16 @@
           "time_range": "12:15 pm - 3:45 pm",
           "display": "12:15 pm - 3:45 pm",
           "display_full": "Saturday, Dec 19: 12:15 pm - 3:45 pm"
+        },
+        {
+          "date": "2026-12-21",
+          "day_name": "Monday",
+          "date_label": "Monday, Dec 21",
+          "start_time": "9:15 am",
+          "end_time": "4:15 pm",
+          "time_range": "9:15 am - 4:15 pm",
+          "display": "9:15 am - 4:15 pm",
+          "display_full": "Monday, Dec 21: 9:15 am - 4:15 pm"
         }
       ],
       "scrape_status": "ok",
@@ -346,10 +386,32 @@
       ],
       "profile_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-bushra-khan",
       "booking_url": "https://www.hotdoc.com.au/medical-centres/gladstone-QLD-4680/gp-ultra-hub-gladstone/doctors/dr-bushra-khan",
-      "availability_patches": [],
-      "patches": [],
-      "scrape_status": "no_availability",
-      "availability": "Call clinic to book"
+      "availability_patches": [
+        {
+          "date": "2026-12-21",
+          "day_name": "Monday",
+          "date_label": "Monday, Dec 21",
+          "start_time": "1:33 pm",
+          "end_time": "2:24 pm",
+          "time_range": "1:33 pm - 2:24 pm",
+          "display": "1:33 pm - 2:24 pm",
+          "display_full": "Monday, Dec 21: 1:33 pm - 2:24 pm"
+        }
+      ],
+      "patches": [
+        {
+          "date": "2026-12-21",
+          "day_name": "Monday",
+          "date_label": "Monday, Dec 21",
+          "start_time": "1:33 pm",
+          "end_time": "2:24 pm",
+          "time_range": "1:33 pm - 2:24 pm",
+          "display": "1:33 pm - 2:24 pm",
+          "display_full": "Monday, Dec 21: 1:33 pm - 2:24 pm"
+        }
+      ],
+      "scrape_status": "ok",
+      "availability": "Monday, Dec 21 from 1:33 pm - 2:24 pm"
     },
     "Mehwish Saghir": {
       "doctor_id": 219466,
@@ -463,6 +525,16 @@
           "time_range": "10:30 am - 3:45 pm",
           "display": "10:30 am - 3:45 pm",
           "display_full": "Sunday, Dec 20: 10:30 am - 3:45 pm"
+        },
+        {
+          "date": "2026-12-21",
+          "day_name": "Monday",
+          "date_label": "Monday, Dec 21",
+          "start_time": "12:45 pm",
+          "end_time": "6:45 pm",
+          "time_range": "12:45 pm - 6:45 pm",
+          "display": "12:45 pm - 6:45 pm",
+          "display_full": "Monday, Dec 21: 12:45 pm - 6:45 pm"
         }
       ],
       "patches": [
@@ -495,6 +567,16 @@
           "time_range": "10:30 am - 3:45 pm",
           "display": "10:30 am - 3:45 pm",
           "display_full": "Sunday, Dec 20: 10:30 am - 3:45 pm"
+        },
+        {
+          "date": "2026-12-21",
+          "day_name": "Monday",
+          "date_label": "Monday, Dec 21",
+          "start_time": "12:45 pm",
+          "end_time": "6:45 pm",
+          "time_range": "12:45 pm - 6:45 pm",
+          "display": "12:45 pm - 6:45 pm",
+          "display_full": "Monday, Dec 21: 12:45 pm - 6:45 pm"
         }
       ],
       "scrape_status": "ok",
@@ -669,6 +751,16 @@
           "time_range": "4:30 pm - 5:15 pm",
           "display": "4:30 pm - 5:15 pm",
           "display_full": "Friday, Dec 18: 4:30 pm - 5:15 pm"
+        },
+        {
+          "date": "2026-12-21",
+          "day_name": "Monday",
+          "date_label": "Monday, Dec 21",
+          "start_time": "12:00 pm",
+          "end_time": "5:15 pm",
+          "time_range": "12:00 pm - 5:15 pm",
+          "display": "12:00 pm - 5:15 pm",
+          "display_full": "Monday, Dec 21: 12:00 pm - 5:15 pm"
         }
       ],
       "patches": [
@@ -681,6 +773,16 @@
           "time_range": "4:30 pm - 5:15 pm",
           "display": "4:30 pm - 5:15 pm",
           "display_full": "Friday, Dec 18: 4:30 pm - 5:15 pm"
+        },
+        {
+          "date": "2026-12-21",
+          "day_name": "Monday",
+          "date_label": "Monday, Dec 21",
+          "start_time": "12:00 pm",
+          "end_time": "5:15 pm",
+          "time_range": "12:00 pm - 5:15 pm",
+          "display": "12:00 pm - 5:15 pm",
+          "display_full": "Monday, Dec 21: 12:00 pm - 5:15 pm"
         }
       ],
       "scrape_status": "ok",
@@ -812,6 +914,16 @@
           "time_range": "8:45 am - 3:45 pm",
           "display": "8:45 am - 3:45 pm",
           "display_full": "Saturday, Dec 19: 8:45 am - 3:45 pm"
+        },
+        {
+          "date": "2026-12-21",
+          "day_name": "Monday",
+          "date_label": "Monday, Dec 21",
+          "start_time": "7:15 am",
+          "end_time": "2:15 pm",
+          "time_range": "7:15 am - 2:15 pm",
+          "display": "7:15 am - 2:15 pm",
+          "display_full": "Monday, Dec 21: 7:15 am - 2:15 pm"
         }
       ],
       "patches": [
@@ -844,6 +956,16 @@
           "time_range": "8:45 am - 3:45 pm",
           "display": "8:45 am - 3:45 pm",
           "display_full": "Saturday, Dec 19: 8:45 am - 3:45 pm"
+        },
+        {
+          "date": "2026-12-21",
+          "day_name": "Monday",
+          "date_label": "Monday, Dec 21",
+          "start_time": "7:15 am",
+          "end_time": "2:15 pm",
+          "time_range": "7:15 am - 2:15 pm",
+          "display": "7:15 am - 2:15 pm",
+          "display_full": "Monday, Dec 21: 7:15 am - 2:15 pm"
         }
       ],
       "scrape_status": "ok",
@@ -1110,6 +1232,16 @@
           "time_range": "8:30 am - 3:40 pm",
           "display": "8:30 am - 3:40 pm",
           "display_full": "Friday, Dec 18: 8:30 am - 3:40 pm"
+        },
+        {
+          "date": "2026-12-21",
+          "day_name": "Monday",
+          "date_label": "Monday, Dec 21",
+          "start_time": "11:20 am",
+          "end_time": "6:40 pm",
+          "time_range": "11:20 am - 6:40 pm",
+          "display": "11:20 am - 6:40 pm",
+          "display_full": "Monday, Dec 21: 11:20 am - 6:40 pm"
         }
       ],
       "patches": [
@@ -1132,6 +1264,16 @@
           "time_range": "8:30 am - 3:40 pm",
           "display": "8:30 am - 3:40 pm",
           "display_full": "Friday, Dec 18: 8:30 am - 3:40 pm"
+        },
+        {
+          "date": "2026-12-21",
+          "day_name": "Monday",
+          "date_label": "Monday, Dec 21",
+          "start_time": "11:20 am",
+          "end_time": "6:40 pm",
+          "time_range": "11:20 am - 6:40 pm",
+          "display": "11:20 am - 6:40 pm",
+          "display_full": "Monday, Dec 21: 11:20 am - 6:40 pm"
         }
       ],
       "scrape_status": "ok",
@@ -1203,6 +1345,16 @@
           "time_range": "12:20 pm - 6:40 pm",
           "display": "12:20 pm - 6:40 pm",
           "display_full": "Friday, Dec 18: 12:20 pm - 6:40 pm"
+        },
+        {
+          "date": "2026-12-21",
+          "day_name": "Monday",
+          "date_label": "Monday, Dec 21",
+          "start_time": "9:20 am",
+          "end_time": "3:40 pm",
+          "time_range": "9:20 am - 3:40 pm",
+          "display": "9:20 am - 3:40 pm",
+          "display_full": "Monday, Dec 21: 9:20 am - 3:40 pm"
         }
       ],
       "patches": [
@@ -1225,6 +1377,16 @@
           "time_range": "12:20 pm - 6:40 pm",
           "display": "12:20 pm - 6:40 pm",
           "display_full": "Friday, Dec 18: 12:20 pm - 6:40 pm"
+        },
+        {
+          "date": "2026-12-21",
+          "day_name": "Monday",
+          "date_label": "Monday, Dec 21",
+          "start_time": "9:20 am",
+          "end_time": "3:40 pm",
+          "time_range": "9:20 am - 3:40 pm",
+          "display": "9:20 am - 3:40 pm",
+          "display_full": "Monday, Dec 21: 9:20 am - 3:40 pm"
         }
       ],
       "scrape_status": "ok",
@@ -1263,11 +1425,11 @@
           "date": "2026-12-17",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 17",
-          "start_time": "11:10 am",
+          "start_time": "12:10 pm",
           "end_time": "4:00 pm",
-          "time_range": "11:10 am - 4:00 pm",
-          "display": "11:10 am - 4:00 pm",
-          "display_full": "Thursday, Dec 17: 11:10 am - 4:00 pm"
+          "time_range": "12:10 pm - 4:00 pm",
+          "display": "12:10 pm - 4:00 pm",
+          "display_full": "Thursday, Dec 17: 12:10 pm - 4:00 pm"
         },
         {
           "date": "2026-12-18",
@@ -1278,6 +1440,16 @@
           "time_range": "8:00 am - 4:00 pm",
           "display": "8:00 am - 4:00 pm",
           "display_full": "Friday, Dec 18: 8:00 am - 4:00 pm"
+        },
+        {
+          "date": "2026-12-21",
+          "day_name": "Monday",
+          "date_label": "Monday, Dec 21",
+          "start_time": "8:00 am",
+          "end_time": "4:00 pm",
+          "time_range": "8:00 am - 4:00 pm",
+          "display": "8:00 am - 4:00 pm",
+          "display_full": "Monday, Dec 21: 8:00 am - 4:00 pm"
         }
       ],
       "patches": [
@@ -1285,11 +1457,11 @@
           "date": "2026-12-17",
           "day_name": "Thursday",
           "date_label": "Thursday, Dec 17",
-          "start_time": "11:10 am",
+          "start_time": "12:10 pm",
           "end_time": "4:00 pm",
-          "time_range": "11:10 am - 4:00 pm",
-          "display": "11:10 am - 4:00 pm",
-          "display_full": "Thursday, Dec 17: 11:10 am - 4:00 pm"
+          "time_range": "12:10 pm - 4:00 pm",
+          "display": "12:10 pm - 4:00 pm",
+          "display_full": "Thursday, Dec 17: 12:10 pm - 4:00 pm"
         },
         {
           "date": "2026-12-18",
@@ -1300,10 +1472,20 @@
           "time_range": "8:00 am - 4:00 pm",
           "display": "8:00 am - 4:00 pm",
           "display_full": "Friday, Dec 18: 8:00 am - 4:00 pm"
+        },
+        {
+          "date": "2026-12-21",
+          "day_name": "Monday",
+          "date_label": "Monday, Dec 21",
+          "start_time": "8:00 am",
+          "end_time": "4:00 pm",
+          "time_range": "8:00 am - 4:00 pm",
+          "display": "8:00 am - 4:00 pm",
+          "display_full": "Monday, Dec 21: 8:00 am - 4:00 pm"
         }
       ],
       "scrape_status": "ok",
-      "availability": "Thursday, Dec 17 from 11:10 am - 4:00 pm"
+      "availability": "Thursday, Dec 17 from 12:10 pm - 4:00 pm"
     },
     "Dr. Umair Siddiqui": {
       "doctor_id": 218037,
