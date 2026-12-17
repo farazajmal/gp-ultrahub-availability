@@ -1095,11 +1095,11 @@
           "date": "2026-12-18",
           "day_name": "Friday",
           "date_label": "Friday, Dec 18",
-          "start_time": "10:00 am",
+          "start_time": "10:10 am",
           "end_time": "3:40 pm",
-          "time_range": "10:00 am - 3:40 pm",
-          "display": "10:00 am - 3:40 pm",
-          "display_full": "Friday, Dec 18: 10:00 am - 3:40 pm"
+          "time_range": "10:10 am - 3:40 pm",
+          "display": "10:10 am - 3:40 pm",
+          "display_full": "Friday, Dec 18: 10:10 am - 3:40 pm"
         },
         {
           "date": "2026-12-21",
@@ -1117,11 +1117,11 @@
           "date": "2026-12-18",
           "day_name": "Friday",
           "date_label": "Friday, Dec 18",
-          "start_time": "10:00 am",
+          "start_time": "10:10 am",
           "end_time": "3:40 pm",
-          "time_range": "10:00 am - 3:40 pm",
-          "display": "10:00 am - 3:40 pm",
-          "display_full": "Friday, Dec 18: 10:00 am - 3:40 pm"
+          "time_range": "10:10 am - 3:40 pm",
+          "display": "10:10 am - 3:40 pm",
+          "display_full": "Friday, Dec 18: 10:10 am - 3:40 pm"
         },
         {
           "date": "2026-12-21",
@@ -1135,7 +1135,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 18 from 10:00 am - 3:40 pm"
+      "availability": "Friday, Dec 18 from 10:10 am - 3:40 pm"
     },
     "Dr. Aasma Sheraz": {
       "doctor_id": 242874,
@@ -1263,11 +1263,11 @@
           "date": "2026-12-18",
           "day_name": "Friday",
           "date_label": "Friday, Dec 18",
-          "start_time": "8:10 am",
+          "start_time": "9:10 am",
           "end_time": "4:00 pm",
-          "time_range": "8:10 am - 4:00 pm",
-          "display": "8:10 am - 4:00 pm",
-          "display_full": "Friday, Dec 18: 8:10 am - 4:00 pm"
+          "time_range": "9:10 am - 4:00 pm",
+          "display": "9:10 am - 4:00 pm",
+          "display_full": "Friday, Dec 18: 9:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-21",
@@ -1285,11 +1285,11 @@
           "date": "2026-12-18",
           "day_name": "Friday",
           "date_label": "Friday, Dec 18",
-          "start_time": "8:10 am",
+          "start_time": "9:10 am",
           "end_time": "4:00 pm",
-          "time_range": "8:10 am - 4:00 pm",
-          "display": "8:10 am - 4:00 pm",
-          "display_full": "Friday, Dec 18: 8:10 am - 4:00 pm"
+          "time_range": "9:10 am - 4:00 pm",
+          "display": "9:10 am - 4:00 pm",
+          "display_full": "Friday, Dec 18: 9:10 am - 4:00 pm"
         },
         {
           "date": "2026-12-21",
@@ -1303,7 +1303,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 18 from 8:10 am - 4:00 pm"
+      "availability": "Friday, Dec 18 from 9:10 am - 4:00 pm"
     },
     "Dr. Umair Siddiqui": {
       "doctor_id": 218037,
