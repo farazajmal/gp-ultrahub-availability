@@ -887,11 +887,11 @@
           "date": "2026-12-18",
           "day_name": "Friday",
           "date_label": "Friday, Dec 18",
-          "start_time": "7:15 am",
+          "start_time": "11:15 am",
           "end_time": "1:45 pm",
-          "time_range": "7:15 am - 1:45 pm",
-          "display": "7:15 am - 1:45 pm",
-          "display_full": "Friday, Dec 18: 7:15 am - 1:45 pm"
+          "time_range": "11:15 am - 1:45 pm",
+          "display": "11:15 am - 1:45 pm",
+          "display_full": "Friday, Dec 18: 11:15 am - 1:45 pm"
         },
         {
           "date": "2026-12-19",
@@ -929,11 +929,11 @@
           "date": "2026-12-18",
           "day_name": "Friday",
           "date_label": "Friday, Dec 18",
-          "start_time": "7:15 am",
+          "start_time": "11:15 am",
           "end_time": "1:45 pm",
-          "time_range": "7:15 am - 1:45 pm",
-          "display": "7:15 am - 1:45 pm",
-          "display_full": "Friday, Dec 18: 7:15 am - 1:45 pm"
+          "time_range": "11:15 am - 1:45 pm",
+          "display": "11:15 am - 1:45 pm",
+          "display_full": "Friday, Dec 18: 11:15 am - 1:45 pm"
         },
         {
           "date": "2026-12-19",
@@ -967,7 +967,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 18 from 7:15 am - 1:45 pm"
+      "availability": "Friday, Dec 18 from 11:15 am - 1:45 pm"
     }
   },
   "Burnett Heads": {
@@ -1238,10 +1238,10 @@
           "day_name": "Friday",
           "date_label": "Friday, Dec 18",
           "start_time": "10:10 am",
-          "end_time": "3:40 pm",
-          "time_range": "10:10 am - 3:40 pm",
-          "display": "10:10 am - 3:40 pm",
-          "display_full": "Friday, Dec 18: 10:10 am - 3:40 pm"
+          "end_time": "3:30 pm",
+          "time_range": "10:10 am - 3:30 pm",
+          "display": "10:10 am - 3:30 pm",
+          "display_full": "Friday, Dec 18: 10:10 am - 3:30 pm"
         },
         {
           "date": "2026-12-21",
@@ -1270,10 +1270,10 @@
           "day_name": "Friday",
           "date_label": "Friday, Dec 18",
           "start_time": "10:10 am",
-          "end_time": "3:40 pm",
-          "time_range": "10:10 am - 3:40 pm",
-          "display": "10:10 am - 3:40 pm",
-          "display_full": "Friday, Dec 18: 10:10 am - 3:40 pm"
+          "end_time": "3:30 pm",
+          "time_range": "10:10 am - 3:30 pm",
+          "display": "10:10 am - 3:30 pm",
+          "display_full": "Friday, Dec 18: 10:10 am - 3:30 pm"
         },
         {
           "date": "2026-12-21",
@@ -1297,7 +1297,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 18 from 10:10 am - 3:40 pm"
+      "availability": "Friday, Dec 18 from 10:10 am - 3:30 pm"
     },
     "Dr. Aasma Sheraz": {
       "doctor_id": 242874,
@@ -1350,11 +1350,11 @@
           "date": "2026-12-18",
           "day_name": "Friday",
           "date_label": "Friday, Dec 18",
-          "start_time": "12:40 pm",
+          "start_time": "12:50 pm",
           "end_time": "6:40 pm",
-          "time_range": "12:40 pm - 6:40 pm",
-          "display": "12:40 pm - 6:40 pm",
-          "display_full": "Friday, Dec 18: 12:40 pm - 6:40 pm"
+          "time_range": "12:50 pm - 6:40 pm",
+          "display": "12:50 pm - 6:40 pm",
+          "display_full": "Friday, Dec 18: 12:50 pm - 6:40 pm"
         },
         {
           "date": "2026-12-21",
@@ -1382,11 +1382,11 @@
           "date": "2026-12-18",
           "day_name": "Friday",
           "date_label": "Friday, Dec 18",
-          "start_time": "12:40 pm",
+          "start_time": "12:50 pm",
           "end_time": "6:40 pm",
-          "time_range": "12:40 pm - 6:40 pm",
-          "display": "12:40 pm - 6:40 pm",
-          "display_full": "Friday, Dec 18: 12:40 pm - 6:40 pm"
+          "time_range": "12:50 pm - 6:40 pm",
+          "display": "12:50 pm - 6:40 pm",
+          "display_full": "Friday, Dec 18: 12:50 pm - 6:40 pm"
         },
         {
           "date": "2026-12-21",
@@ -1410,7 +1410,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Friday, Dec 18 from 12:40 pm - 6:40 pm"
+      "availability": "Friday, Dec 18 from 12:50 pm - 6:40 pm"
     },
     "Dr. Jahangir Khan": {
       "doctor_id": 228958,
