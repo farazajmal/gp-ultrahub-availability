@@ -456,11 +456,11 @@
           "date": "2026-12-20",
           "day_name": "Sunday",
           "date_label": "Sunday, Dec 20",
-          "start_time": "3:00 pm",
+          "start_time": "3:15 pm",
           "end_time": "3:15 pm",
-          "time_range": "3:00 pm - 3:15 pm",
-          "display": "3:00 pm - 3:15 pm",
-          "display_full": "Sunday, Dec 20: 3:00 pm - 3:15 pm"
+          "time_range": "3:15 pm",
+          "display": "3:15 pm",
+          "display_full": "Sunday, Dec 20: 3:15 pm"
         },
         {
           "date": "2026-12-21",
@@ -498,11 +498,11 @@
           "date": "2026-12-20",
           "day_name": "Sunday",
           "date_label": "Sunday, Dec 20",
-          "start_time": "3:00 pm",
+          "start_time": "3:15 pm",
           "end_time": "3:15 pm",
-          "time_range": "3:00 pm - 3:15 pm",
-          "display": "3:00 pm - 3:15 pm",
-          "display_full": "Sunday, Dec 20: 3:00 pm - 3:15 pm"
+          "time_range": "3:15 pm",
+          "display": "3:15 pm",
+          "display_full": "Sunday, Dec 20: 3:15 pm"
         },
         {
           "date": "2026-12-21",
@@ -536,7 +536,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Sunday, Dec 20 from 3:00 pm - 3:15 pm"
+      "availability": "Sunday, Dec 20 from 3:15 pm"
     }
   },
   "Calliope": {
@@ -843,21 +843,21 @@
           "date": "2026-12-19",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 19",
-          "start_time": "11:45 am",
+          "start_time": "11:00 am",
           "end_time": "3:45 pm",
-          "time_range": "11:45 am - 3:45 pm",
-          "display": "11:45 am - 3:45 pm",
-          "display_full": "Saturday, Dec 19: 11:45 am - 3:45 pm"
+          "time_range": "11:00 am - 3:45 pm",
+          "display": "11:00 am - 3:45 pm",
+          "display_full": "Saturday, Dec 19: 11:00 am - 3:45 pm"
         },
         {
           "date": "2026-12-21",
           "day_name": "Monday",
           "date_label": "Monday, Dec 21",
           "start_time": "7:45 am",
-          "end_time": "2:15 pm",
-          "time_range": "7:45 am - 2:15 pm",
-          "display": "7:45 am - 2:15 pm",
-          "display_full": "Monday, Dec 21: 7:45 am - 2:15 pm"
+          "end_time": "2:00 pm",
+          "time_range": "7:45 am - 2:00 pm",
+          "display": "7:45 am - 2:00 pm",
+          "display_full": "Monday, Dec 21: 7:45 am - 2:00 pm"
         },
         {
           "date": "2026-12-22",
@@ -885,21 +885,21 @@
           "date": "2026-12-19",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 19",
-          "start_time": "11:45 am",
+          "start_time": "11:00 am",
           "end_time": "3:45 pm",
-          "time_range": "11:45 am - 3:45 pm",
-          "display": "11:45 am - 3:45 pm",
-          "display_full": "Saturday, Dec 19: 11:45 am - 3:45 pm"
+          "time_range": "11:00 am - 3:45 pm",
+          "display": "11:00 am - 3:45 pm",
+          "display_full": "Saturday, Dec 19: 11:00 am - 3:45 pm"
         },
         {
           "date": "2026-12-21",
           "day_name": "Monday",
           "date_label": "Monday, Dec 21",
           "start_time": "7:45 am",
-          "end_time": "2:15 pm",
-          "time_range": "7:45 am - 2:15 pm",
-          "display": "7:45 am - 2:15 pm",
-          "display_full": "Monday, Dec 21: 7:45 am - 2:15 pm"
+          "end_time": "2:00 pm",
+          "time_range": "7:45 am - 2:00 pm",
+          "display": "7:45 am - 2:00 pm",
+          "display_full": "Monday, Dec 21: 7:45 am - 2:00 pm"
         },
         {
           "date": "2026-12-22",
@@ -923,7 +923,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Saturday, Dec 19 from 11:45 am - 3:45 pm"
+      "availability": "Saturday, Dec 19 from 11:00 am - 3:45 pm"
     }
   },
   "Burnett Heads": {
@@ -1021,10 +1021,10 @@
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 23",
           "start_time": "2:15 pm",
-          "end_time": "4:15 pm",
-          "time_range": "2:15 pm - 4:15 pm",
-          "display": "2:15 pm - 4:15 pm",
-          "display_full": "Wednesday, Dec 23: 2:15 pm - 4:15 pm"
+          "end_time": "3:45 pm",
+          "time_range": "2:15 pm - 3:45 pm",
+          "display": "2:15 pm - 3:45 pm",
+          "display_full": "Wednesday, Dec 23: 2:15 pm - 3:45 pm"
         }
       ],
       "patches": [
@@ -1053,10 +1053,10 @@
           "day_name": "Wednesday",
           "date_label": "Wednesday, Dec 23",
           "start_time": "2:15 pm",
-          "end_time": "4:15 pm",
-          "time_range": "2:15 pm - 4:15 pm",
-          "display": "2:15 pm - 4:15 pm",
-          "display_full": "Wednesday, Dec 23: 2:15 pm - 4:15 pm"
+          "end_time": "3:45 pm",
+          "time_range": "2:15 pm - 3:45 pm",
+          "display": "2:15 pm - 3:45 pm",
+          "display_full": "Wednesday, Dec 23: 2:15 pm - 3:45 pm"
         }
       ],
       "scrape_status": "ok",
