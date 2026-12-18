@@ -78,6 +78,16 @@
           "time_range": "7:30 am - 2:45 pm",
           "display": "7:30 am - 2:45 pm",
           "display_full": "Tuesday, Dec 22: 7:30 am - 2:45 pm"
+        },
+        {
+          "date": "2026-12-23",
+          "day_name": "Wednesday",
+          "date_label": "Wednesday, Dec 23",
+          "start_time": "12:15 pm",
+          "end_time": "6:45 pm",
+          "time_range": "12:15 pm - 6:45 pm",
+          "display": "12:15 pm - 6:45 pm",
+          "display_full": "Wednesday, Dec 23: 12:15 pm - 6:45 pm"
         }
       ],
       "patches": [
@@ -100,6 +110,16 @@
           "time_range": "7:30 am - 2:45 pm",
           "display": "7:30 am - 2:45 pm",
           "display_full": "Tuesday, Dec 22: 7:30 am - 2:45 pm"
+        },
+        {
+          "date": "2026-12-23",
+          "day_name": "Wednesday",
+          "date_label": "Wednesday, Dec 23",
+          "start_time": "12:15 pm",
+          "end_time": "6:45 pm",
+          "time_range": "12:15 pm - 6:45 pm",
+          "display": "12:15 pm - 6:45 pm",
+          "display_full": "Wednesday, Dec 23: 12:15 pm - 6:45 pm"
         }
       ],
       "scrape_status": "ok",
@@ -183,6 +203,16 @@
           "time_range": "8:45 am - 3:15 pm",
           "display": "8:45 am - 3:15 pm",
           "display_full": "Tuesday, Dec 22: 8:45 am - 3:15 pm"
+        },
+        {
+          "date": "2026-12-23",
+          "day_name": "Wednesday",
+          "date_label": "Wednesday, Dec 23",
+          "start_time": "9:15 am",
+          "end_time": "4:15 pm",
+          "time_range": "9:15 am - 4:15 pm",
+          "display": "9:15 am - 4:15 pm",
+          "display_full": "Wednesday, Dec 23: 9:15 am - 4:15 pm"
         }
       ],
       "patches": [
@@ -205,6 +235,16 @@
           "time_range": "8:45 am - 3:15 pm",
           "display": "8:45 am - 3:15 pm",
           "display_full": "Tuesday, Dec 22: 8:45 am - 3:15 pm"
+        },
+        {
+          "date": "2026-12-23",
+          "day_name": "Wednesday",
+          "date_label": "Wednesday, Dec 23",
+          "start_time": "9:15 am",
+          "end_time": "4:15 pm",
+          "time_range": "9:15 am - 4:15 pm",
+          "display": "9:15 am - 4:15 pm",
+          "display_full": "Wednesday, Dec 23: 9:15 am - 4:15 pm"
         }
       ],
       "scrape_status": "ok",
@@ -384,6 +424,16 @@
           "time_range": "11:30 am - 6:30 pm",
           "display": "11:30 am - 6:30 pm",
           "display_full": "Tuesday, Dec 22: 11:30 am - 6:30 pm"
+        },
+        {
+          "date": "2026-12-23",
+          "day_name": "Wednesday",
+          "date_label": "Wednesday, Dec 23",
+          "start_time": "7:00 am",
+          "end_time": "1:45 pm",
+          "time_range": "7:00 am - 1:45 pm",
+          "display": "7:00 am - 1:45 pm",
+          "display_full": "Wednesday, Dec 23: 7:00 am - 1:45 pm"
         }
       ],
       "patches": [
@@ -416,6 +466,16 @@
           "time_range": "11:30 am - 6:30 pm",
           "display": "11:30 am - 6:30 pm",
           "display_full": "Tuesday, Dec 22: 11:30 am - 6:30 pm"
+        },
+        {
+          "date": "2026-12-23",
+          "day_name": "Wednesday",
+          "date_label": "Wednesday, Dec 23",
+          "start_time": "7:00 am",
+          "end_time": "1:45 pm",
+          "time_range": "7:00 am - 1:45 pm",
+          "display": "7:00 am - 1:45 pm",
+          "display_full": "Wednesday, Dec 23: 7:00 am - 1:45 pm"
         }
       ],
       "scrape_status": "ok",
@@ -564,6 +624,16 @@
           "time_range": "11:30 am - 4:45 pm",
           "display": "11:30 am - 4:45 pm",
           "display_full": "Tuesday, Dec 22: 11:30 am - 4:45 pm"
+        },
+        {
+          "date": "2026-12-23",
+          "day_name": "Wednesday",
+          "date_label": "Wednesday, Dec 23",
+          "start_time": "7:00 am",
+          "end_time": "2:15 pm",
+          "time_range": "7:00 am - 2:15 pm",
+          "display": "7:00 am - 2:15 pm",
+          "display_full": "Wednesday, Dec 23: 7:00 am - 2:15 pm"
         }
       ],
       "patches": [
@@ -586,6 +656,16 @@
           "time_range": "11:30 am - 4:45 pm",
           "display": "11:30 am - 4:45 pm",
           "display_full": "Tuesday, Dec 22: 11:30 am - 4:45 pm"
+        },
+        {
+          "date": "2026-12-23",
+          "day_name": "Wednesday",
+          "date_label": "Wednesday, Dec 23",
+          "start_time": "7:00 am",
+          "end_time": "2:15 pm",
+          "time_range": "7:00 am - 2:15 pm",
+          "display": "7:00 am - 2:15 pm",
+          "display_full": "Wednesday, Dec 23: 7:00 am - 2:15 pm"
         }
       ],
       "scrape_status": "ok",
@@ -703,6 +783,16 @@
           "time_range": "7:00 am - 2:15 pm",
           "display": "7:00 am - 2:15 pm",
           "display_full": "Tuesday, Dec 22: 7:00 am - 2:15 pm"
+        },
+        {
+          "date": "2026-12-23",
+          "day_name": "Wednesday",
+          "date_label": "Wednesday, Dec 23",
+          "start_time": "10:15 am",
+          "end_time": "5:15 pm",
+          "time_range": "10:15 am - 5:15 pm",
+          "display": "10:15 am - 5:15 pm",
+          "display_full": "Wednesday, Dec 23: 10:15 am - 5:15 pm"
         }
       ],
       "patches": [
@@ -735,6 +825,16 @@
           "time_range": "7:00 am - 2:15 pm",
           "display": "7:00 am - 2:15 pm",
           "display_full": "Tuesday, Dec 22: 7:00 am - 2:15 pm"
+        },
+        {
+          "date": "2026-12-23",
+          "day_name": "Wednesday",
+          "date_label": "Wednesday, Dec 23",
+          "start_time": "10:15 am",
+          "end_time": "5:15 pm",
+          "time_range": "10:15 am - 5:15 pm",
+          "display": "10:15 am - 5:15 pm",
+          "display_full": "Wednesday, Dec 23: 10:15 am - 5:15 pm"
         }
       ],
       "scrape_status": "ok",
@@ -809,6 +909,16 @@
           "time_range": "2:45 pm - 3:30 pm",
           "display": "2:45 pm - 3:30 pm",
           "display_full": "Tuesday, Dec 22: 2:45 pm - 3:30 pm"
+        },
+        {
+          "date": "2026-12-23",
+          "day_name": "Wednesday",
+          "date_label": "Wednesday, Dec 23",
+          "start_time": "2:15 pm",
+          "end_time": "4:15 pm",
+          "time_range": "2:15 pm - 4:15 pm",
+          "display": "2:15 pm - 4:15 pm",
+          "display_full": "Wednesday, Dec 23: 2:15 pm - 4:15 pm"
         }
       ],
       "patches": [
@@ -821,6 +931,16 @@
           "time_range": "2:45 pm - 3:30 pm",
           "display": "2:45 pm - 3:30 pm",
           "display_full": "Tuesday, Dec 22: 2:45 pm - 3:30 pm"
+        },
+        {
+          "date": "2026-12-23",
+          "day_name": "Wednesday",
+          "date_label": "Wednesday, Dec 23",
+          "start_time": "2:15 pm",
+          "end_time": "4:15 pm",
+          "time_range": "2:15 pm - 4:15 pm",
+          "display": "2:15 pm - 4:15 pm",
+          "display_full": "Wednesday, Dec 23: 2:15 pm - 4:15 pm"
         }
       ],
       "scrape_status": "ok",
@@ -870,6 +990,16 @@
           "time_range": "12:15 pm - 4:15 pm",
           "display": "12:15 pm - 4:15 pm",
           "display_full": "Tuesday, Dec 22: 12:15 pm - 4:15 pm"
+        },
+        {
+          "date": "2026-12-23",
+          "day_name": "Wednesday",
+          "date_label": "Wednesday, Dec 23",
+          "start_time": "8:30 am",
+          "end_time": "4:15 pm",
+          "time_range": "8:30 am - 4:15 pm",
+          "display": "8:30 am - 4:15 pm",
+          "display_full": "Wednesday, Dec 23: 8:30 am - 4:15 pm"
         }
       ],
       "patches": [
@@ -882,6 +1012,16 @@
           "time_range": "12:15 pm - 4:15 pm",
           "display": "12:15 pm - 4:15 pm",
           "display_full": "Tuesday, Dec 22: 12:15 pm - 4:15 pm"
+        },
+        {
+          "date": "2026-12-23",
+          "day_name": "Wednesday",
+          "date_label": "Wednesday, Dec 23",
+          "start_time": "8:30 am",
+          "end_time": "4:15 pm",
+          "time_range": "8:30 am - 4:15 pm",
+          "display": "8:30 am - 4:15 pm",
+          "display_full": "Wednesday, Dec 23: 8:30 am - 4:15 pm"
         }
       ],
       "scrape_status": "ok",
@@ -970,6 +1110,16 @@
           "time_range": "11:50 am - 6:40 pm",
           "display": "11:50 am - 6:40 pm",
           "display_full": "Tuesday, Dec 22: 11:50 am - 6:40 pm"
+        },
+        {
+          "date": "2026-12-23",
+          "day_name": "Wednesday",
+          "date_label": "Wednesday, Dec 23",
+          "start_time": "11:10 am",
+          "end_time": "6:40 pm",
+          "time_range": "11:10 am - 6:40 pm",
+          "display": "11:10 am - 6:40 pm",
+          "display_full": "Wednesday, Dec 23: 11:10 am - 6:40 pm"
         }
       ],
       "patches": [
@@ -992,6 +1142,16 @@
           "time_range": "11:50 am - 6:40 pm",
           "display": "11:50 am - 6:40 pm",
           "display_full": "Tuesday, Dec 22: 11:50 am - 6:40 pm"
+        },
+        {
+          "date": "2026-12-23",
+          "day_name": "Wednesday",
+          "date_label": "Wednesday, Dec 23",
+          "start_time": "11:10 am",
+          "end_time": "6:40 pm",
+          "time_range": "11:10 am - 6:40 pm",
+          "display": "11:10 am - 6:40 pm",
+          "display_full": "Wednesday, Dec 23: 11:10 am - 6:40 pm"
         }
       ],
       "scrape_status": "ok",
@@ -1053,6 +1213,16 @@
           "time_range": "8:20 am - 3:40 pm",
           "display": "8:20 am - 3:40 pm",
           "display_full": "Tuesday, Dec 22: 8:20 am - 3:40 pm"
+        },
+        {
+          "date": "2026-12-23",
+          "day_name": "Wednesday",
+          "date_label": "Wednesday, Dec 23",
+          "start_time": "8:10 am",
+          "end_time": "3:40 pm",
+          "time_range": "8:10 am - 3:40 pm",
+          "display": "8:10 am - 3:40 pm",
+          "display_full": "Wednesday, Dec 23: 8:10 am - 3:40 pm"
         }
       ],
       "patches": [
@@ -1075,6 +1245,16 @@
           "time_range": "8:20 am - 3:40 pm",
           "display": "8:20 am - 3:40 pm",
           "display_full": "Tuesday, Dec 22: 8:20 am - 3:40 pm"
+        },
+        {
+          "date": "2026-12-23",
+          "day_name": "Wednesday",
+          "date_label": "Wednesday, Dec 23",
+          "start_time": "8:10 am",
+          "end_time": "3:40 pm",
+          "time_range": "8:10 am - 3:40 pm",
+          "display": "8:10 am - 3:40 pm",
+          "display_full": "Wednesday, Dec 23: 8:10 am - 3:40 pm"
         }
       ],
       "scrape_status": "ok",
@@ -1121,6 +1301,16 @@
           "time_range": "8:00 am - 4:00 pm",
           "display": "8:00 am - 4:00 pm",
           "display_full": "Tuesday, Dec 22: 8:00 am - 4:00 pm"
+        },
+        {
+          "date": "2026-12-23",
+          "day_name": "Wednesday",
+          "date_label": "Wednesday, Dec 23",
+          "start_time": "8:00 am",
+          "end_time": "4:00 pm",
+          "time_range": "8:00 am - 4:00 pm",
+          "display": "8:00 am - 4:00 pm",
+          "display_full": "Wednesday, Dec 23: 8:00 am - 4:00 pm"
         }
       ],
       "patches": [
@@ -1143,6 +1333,16 @@
           "time_range": "8:00 am - 4:00 pm",
           "display": "8:00 am - 4:00 pm",
           "display_full": "Tuesday, Dec 22: 8:00 am - 4:00 pm"
+        },
+        {
+          "date": "2026-12-23",
+          "day_name": "Wednesday",
+          "date_label": "Wednesday, Dec 23",
+          "start_time": "8:00 am",
+          "end_time": "4:00 pm",
+          "time_range": "8:00 am - 4:00 pm",
+          "display": "8:00 am - 4:00 pm",
+          "display_full": "Wednesday, Dec 23: 8:00 am - 4:00 pm"
         }
       ],
       "scrape_status": "ok",
