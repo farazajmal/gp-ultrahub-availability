@@ -189,10 +189,10 @@
           "day_name": "Monday",
           "date_label": "Monday, Dec 21",
           "start_time": "10:15 am",
-          "end_time": "1:30 pm",
-          "time_range": "10:15 am - 1:30 pm",
-          "display": "10:15 am - 1:30 pm",
-          "display_full": "Monday, Dec 21: 10:15 am - 1:30 pm"
+          "end_time": "1:15 pm",
+          "time_range": "10:15 am - 1:15 pm",
+          "display": "10:15 am - 1:15 pm",
+          "display_full": "Monday, Dec 21: 10:15 am - 1:15 pm"
         },
         {
           "date": "2026-12-22",
@@ -221,10 +221,10 @@
           "day_name": "Monday",
           "date_label": "Monday, Dec 21",
           "start_time": "10:15 am",
-          "end_time": "1:30 pm",
-          "time_range": "10:15 am - 1:30 pm",
-          "display": "10:15 am - 1:30 pm",
-          "display_full": "Monday, Dec 21: 10:15 am - 1:30 pm"
+          "end_time": "1:15 pm",
+          "time_range": "10:15 am - 1:15 pm",
+          "display": "10:15 am - 1:15 pm",
+          "display_full": "Monday, Dec 21: 10:15 am - 1:15 pm"
         },
         {
           "date": "2026-12-22",
@@ -248,7 +248,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 21 from 10:15 am - 1:30 pm"
+      "availability": "Monday, Dec 21 from 10:15 am - 1:15 pm"
     },
     "Dr. Nasim Ullah": {
       "doctor_id": 246027,
