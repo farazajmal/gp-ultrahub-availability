@@ -680,21 +680,21 @@
           "date": "2026-12-21",
           "day_name": "Monday",
           "date_label": "Monday, Dec 21",
-          "start_time": "4:30 pm",
+          "start_time": "4:45 pm",
           "end_time": "5:00 pm",
-          "time_range": "4:30 pm - 5:00 pm",
-          "display": "4:30 pm - 5:00 pm",
-          "display_full": "Monday, Dec 21: 4:30 pm - 5:00 pm"
+          "time_range": "4:45 pm - 5:00 pm",
+          "display": "4:45 pm - 5:00 pm",
+          "display_full": "Monday, Dec 21: 4:45 pm - 5:00 pm"
         },
         {
           "date": "2026-12-22",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 22",
-          "start_time": "11:30 am",
+          "start_time": "10:15 am",
           "end_time": "4:45 pm",
-          "time_range": "11:30 am - 4:45 pm",
-          "display": "11:30 am - 4:45 pm",
-          "display_full": "Tuesday, Dec 22: 11:30 am - 4:45 pm"
+          "time_range": "10:15 am - 4:45 pm",
+          "display": "10:15 am - 4:45 pm",
+          "display_full": "Tuesday, Dec 22: 10:15 am - 4:45 pm"
         },
         {
           "date": "2026-12-23",
@@ -712,21 +712,21 @@
           "date": "2026-12-21",
           "day_name": "Monday",
           "date_label": "Monday, Dec 21",
-          "start_time": "4:30 pm",
+          "start_time": "4:45 pm",
           "end_time": "5:00 pm",
-          "time_range": "4:30 pm - 5:00 pm",
-          "display": "4:30 pm - 5:00 pm",
-          "display_full": "Monday, Dec 21: 4:30 pm - 5:00 pm"
+          "time_range": "4:45 pm - 5:00 pm",
+          "display": "4:45 pm - 5:00 pm",
+          "display_full": "Monday, Dec 21: 4:45 pm - 5:00 pm"
         },
         {
           "date": "2026-12-22",
           "day_name": "Tuesday",
           "date_label": "Tuesday, Dec 22",
-          "start_time": "11:30 am",
+          "start_time": "10:15 am",
           "end_time": "4:45 pm",
-          "time_range": "11:30 am - 4:45 pm",
-          "display": "11:30 am - 4:45 pm",
-          "display_full": "Tuesday, Dec 22: 11:30 am - 4:45 pm"
+          "time_range": "10:15 am - 4:45 pm",
+          "display": "10:15 am - 4:45 pm",
+          "display_full": "Tuesday, Dec 22: 10:15 am - 4:45 pm"
         },
         {
           "date": "2026-12-23",
@@ -740,7 +740,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 21 from 4:30 pm - 5:00 pm"
+      "availability": "Monday, Dec 21 from 4:45 pm - 5:00 pm"
     },
     "Dr. Saiqa Syeda": {
       "doctor_id": 129248,
@@ -843,11 +843,11 @@
           "date": "2026-12-19",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 19",
-          "start_time": "11:00 am",
+          "start_time": "12:00 pm",
           "end_time": "3:45 pm",
-          "time_range": "11:00 am - 3:45 pm",
-          "display": "11:00 am - 3:45 pm",
-          "display_full": "Saturday, Dec 19: 11:00 am - 3:45 pm"
+          "time_range": "12:00 pm - 3:45 pm",
+          "display": "12:00 pm - 3:45 pm",
+          "display_full": "Saturday, Dec 19: 12:00 pm - 3:45 pm"
         },
         {
           "date": "2026-12-21",
@@ -885,11 +885,11 @@
           "date": "2026-12-19",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 19",
-          "start_time": "11:00 am",
+          "start_time": "12:00 pm",
           "end_time": "3:45 pm",
-          "time_range": "11:00 am - 3:45 pm",
-          "display": "11:00 am - 3:45 pm",
-          "display_full": "Saturday, Dec 19: 11:00 am - 3:45 pm"
+          "time_range": "12:00 pm - 3:45 pm",
+          "display": "12:00 pm - 3:45 pm",
+          "display_full": "Saturday, Dec 19: 12:00 pm - 3:45 pm"
         },
         {
           "date": "2026-12-21",
@@ -923,7 +923,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Saturday, Dec 19 from 11:00 am - 3:45 pm"
+      "availability": "Saturday, Dec 19 from 12:00 pm - 3:45 pm"
     }
   },
   "Burnett Heads": {
