@@ -820,24 +820,14 @@
       "booking_url": "https://www.hotdoc.com.au/medical-centres/calliope-QLD-4680/outback-gp/doctors/dr-beenish-zafar",
       "availability_patches": [
         {
-          "date": "2026-12-19",
-          "day_name": "Saturday",
-          "date_label": "Saturday, Dec 19",
-          "start_time": "1:30 pm",
-          "end_time": "1:45 pm",
-          "time_range": "1:30 pm - 1:45 pm",
-          "display": "1:30 pm - 1:45 pm",
-          "display_full": "Saturday, Dec 19: 1:30 pm - 1:45 pm"
-        },
-        {
           "date": "2026-12-21",
           "day_name": "Monday",
           "date_label": "Monday, Dec 21",
           "start_time": "11:15 am",
-          "end_time": "1:45 pm",
-          "time_range": "11:15 am - 1:45 pm",
-          "display": "11:15 am - 1:45 pm",
-          "display_full": "Monday, Dec 21: 11:15 am - 1:45 pm"
+          "end_time": "1:30 pm",
+          "time_range": "11:15 am - 1:30 pm",
+          "display": "11:15 am - 1:30 pm",
+          "display_full": "Monday, Dec 21: 11:15 am - 1:30 pm"
         },
         {
           "date": "2026-12-22",
@@ -862,24 +852,14 @@
       ],
       "patches": [
         {
-          "date": "2026-12-19",
-          "day_name": "Saturday",
-          "date_label": "Saturday, Dec 19",
-          "start_time": "1:30 pm",
-          "end_time": "1:45 pm",
-          "time_range": "1:30 pm - 1:45 pm",
-          "display": "1:30 pm - 1:45 pm",
-          "display_full": "Saturday, Dec 19: 1:30 pm - 1:45 pm"
-        },
-        {
           "date": "2026-12-21",
           "day_name": "Monday",
           "date_label": "Monday, Dec 21",
           "start_time": "11:15 am",
-          "end_time": "1:45 pm",
-          "time_range": "11:15 am - 1:45 pm",
-          "display": "11:15 am - 1:45 pm",
-          "display_full": "Monday, Dec 21: 11:15 am - 1:45 pm"
+          "end_time": "1:30 pm",
+          "time_range": "11:15 am - 1:30 pm",
+          "display": "11:15 am - 1:30 pm",
+          "display_full": "Monday, Dec 21: 11:15 am - 1:30 pm"
         },
         {
           "date": "2026-12-22",
@@ -903,7 +883,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Saturday, Dec 19 from 1:30 pm - 1:45 pm"
+      "availability": "Monday, Dec 21 from 11:15 am - 1:30 pm"
     }
   },
   "Burnett Heads": {
