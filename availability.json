@@ -75,11 +75,11 @@
           "date": "2026-12-21",
           "day_name": "Monday",
           "date_label": "Monday, Dec 21",
-          "start_time": "9:45 am",
+          "start_time": "10:30 am",
           "end_time": "2:45 pm",
-          "time_range": "9:45 am - 2:45 pm",
-          "display": "9:45 am - 2:45 pm",
-          "display_full": "Monday, Dec 21: 9:45 am - 2:45 pm"
+          "time_range": "10:30 am - 2:45 pm",
+          "display": "10:30 am - 2:45 pm",
+          "display_full": "Monday, Dec 21: 10:30 am - 2:45 pm"
         },
         {
           "date": "2026-12-22",
@@ -107,11 +107,11 @@
           "date": "2026-12-21",
           "day_name": "Monday",
           "date_label": "Monday, Dec 21",
-          "start_time": "9:45 am",
+          "start_time": "10:30 am",
           "end_time": "2:45 pm",
-          "time_range": "9:45 am - 2:45 pm",
-          "display": "9:45 am - 2:45 pm",
-          "display_full": "Monday, Dec 21: 9:45 am - 2:45 pm"
+          "time_range": "10:30 am - 2:45 pm",
+          "display": "10:30 am - 2:45 pm",
+          "display_full": "Monday, Dec 21: 10:30 am - 2:45 pm"
         },
         {
           "date": "2026-12-22",
@@ -135,7 +135,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 21 from 9:45 am - 2:45 pm"
+      "availability": "Monday, Dec 21 from 10:30 am - 2:45 pm"
     },
     "Practice Nurse": {
       "doctor_id": 198821,
@@ -823,11 +823,11 @@
           "date": "2026-12-19",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 19",
-          "start_time": "12:30 pm",
-          "end_time": "3:45 pm",
-          "time_range": "12:30 pm - 3:45 pm",
-          "display": "12:30 pm - 3:45 pm",
-          "display_full": "Saturday, Dec 19: 12:30 pm - 3:45 pm"
+          "start_time": "1:30 pm",
+          "end_time": "1:45 pm",
+          "time_range": "1:30 pm - 1:45 pm",
+          "display": "1:30 pm - 1:45 pm",
+          "display_full": "Saturday, Dec 19: 1:30 pm - 1:45 pm"
         },
         {
           "date": "2026-12-21",
@@ -865,11 +865,11 @@
           "date": "2026-12-19",
           "day_name": "Saturday",
           "date_label": "Saturday, Dec 19",
-          "start_time": "12:30 pm",
-          "end_time": "3:45 pm",
-          "time_range": "12:30 pm - 3:45 pm",
-          "display": "12:30 pm - 3:45 pm",
-          "display_full": "Saturday, Dec 19: 12:30 pm - 3:45 pm"
+          "start_time": "1:30 pm",
+          "end_time": "1:45 pm",
+          "time_range": "1:30 pm - 1:45 pm",
+          "display": "1:30 pm - 1:45 pm",
+          "display_full": "Saturday, Dec 19: 1:30 pm - 1:45 pm"
         },
         {
           "date": "2026-12-21",
@@ -903,7 +903,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Saturday, Dec 19 from 12:30 pm - 3:45 pm"
+      "availability": "Saturday, Dec 19 from 1:30 pm - 1:45 pm"
     }
   },
   "Burnett Heads": {
@@ -1326,11 +1326,11 @@
           "date": "2026-12-21",
           "day_name": "Monday",
           "date_label": "Monday, Dec 21",
-          "start_time": "12:20 pm",
+          "start_time": "1:00 pm",
           "end_time": "3:40 pm",
-          "time_range": "12:20 pm - 3:40 pm",
-          "display": "12:20 pm - 3:40 pm",
-          "display_full": "Monday, Dec 21: 12:20 pm - 3:40 pm"
+          "time_range": "1:00 pm - 3:40 pm",
+          "display": "1:00 pm - 3:40 pm",
+          "display_full": "Monday, Dec 21: 1:00 pm - 3:40 pm"
         },
         {
           "date": "2026-12-22",
@@ -1358,11 +1358,11 @@
           "date": "2026-12-21",
           "day_name": "Monday",
           "date_label": "Monday, Dec 21",
-          "start_time": "12:20 pm",
+          "start_time": "1:00 pm",
           "end_time": "3:40 pm",
-          "time_range": "12:20 pm - 3:40 pm",
-          "display": "12:20 pm - 3:40 pm",
-          "display_full": "Monday, Dec 21: 12:20 pm - 3:40 pm"
+          "time_range": "1:00 pm - 3:40 pm",
+          "display": "1:00 pm - 3:40 pm",
+          "display_full": "Monday, Dec 21: 1:00 pm - 3:40 pm"
         },
         {
           "date": "2026-12-22",
@@ -1386,7 +1386,7 @@
         }
       ],
       "scrape_status": "ok",
-      "availability": "Monday, Dec 21 from 12:20 pm - 3:40 pm"
+      "availability": "Monday, Dec 21 from 1:00 pm - 3:40 pm"
     },
     "Dr. Jahangir Khan": {
       "doctor_id": 228958,
